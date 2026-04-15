@@ -1,0 +1,27 @@
+{
+  "site": "https://thecreativemindsstudios.com/",
+  "generatedAt": "2026-02-20T01:53:18.453Z",
+  "findingsFingerprint": "703e0f0270eccffa",
+  "pagesScanned": 50,
+  "violationsCaptured": 53,
+  "rules": [
+    {
+      "ruleId": "aria-required-children",
+      "impact": "critical",
+      "pagesAffected": 2,
+      "totalOccurrences": 2
+    },
+    {
+      "ruleId": "color-contrast",
+      "impact": "serious",
+      "pagesAffected": 50,
+      "totalOccurrences": 2103
+    },
+    {
+      "ruleId": "link-in-text-block",
+      "impact": "serious",
+      "pagesAffected": 1,
+      "totalOccurrences": 2
+    }
+  ]
+}

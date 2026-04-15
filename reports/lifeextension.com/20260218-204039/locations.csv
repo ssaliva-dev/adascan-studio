@@ -1,0 +1,2 @@
+severity,rule_id,page_url,state_label,selector_path,occurrences,rule_summary,fix_guidance,failure_summary,html_snippet,rule_help_url
+"serious","html-has-lang","https://lifeextension.com/","","html","1","<html> element must have a lang attribute","Resolve: <html> element must have a lang attribute. Apply fixes in reusable templates where possible.","Fix any of the following: The <html> element does not have a lang attribute","<html>","https://dequeuniversity.com/rules/axe/4.11/html-has-lang?application=axeAPI"

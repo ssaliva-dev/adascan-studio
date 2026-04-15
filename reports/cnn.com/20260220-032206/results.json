@@ -1,0 +1,310 @@
+{
+  "metadata": {
+    "site": "https://cnn.com/",
+    "origin": "https://cnn.com",
+    "sitemapTried": "https://cnn.com/sitemap.xml",
+    "discoveryMode": "crawl",
+    "standard": "WCAG 2.2 AA",
+    "startedAt": "2026-02-20T03:22:03.395Z",
+    "finishedAt": "2026-02-20T03:22:06.312Z",
+    "maxPages": 50,
+    "concurrency": 3,
+    "effectiveConcurrency": 1,
+    "timeoutMs": 30000,
+    "ignoreRobots": false,
+    "deterministic": true,
+    "findingsFingerprint": "5c79ed3fdf56e5c0",
+    "journeyScan": true,
+    "maxStatesPerPage": 3,
+    "automatedCoverageEstimate": 42,
+    "confidencePotentialWithManual": 64,
+    "toolVersions": {
+      "node": "v24.13.0",
+      "playwright": "1.58.2",
+      "axe-core": "4.11.1",
+      "fast-xml-parser": "4.5.3"
+    }
+  },
+  "pages": [
+    {
+      "url": "https://cnn.com/",
+      "title": null,
+      "statusCode": 200,
+      "loadMs": 442,
+      "error": null,
+      "statesScanned": 0,
+      "stateViolations": 0
+    }
+  ],
+  "violations": [
+    {
+      "url": "https://cnn.com/",
+      "ruleId": "document-title",
+      "impact": "serious",
+      "help": "Documents must have <title> element to aid in navigation",
+      "description": "Ensure each HTML document contains a non-empty <title> element",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.11/document-title?application=axeAPI",
+      "tags": [
+        "act",
+        "cat.text-alternatives",
+        "en-301-549",
+        "en-9.2.4.2",
+        "rgaa-8.5.1",
+        "rgaav4",
+        "tt12.a",
+        "ttv5",
+        "wcag242",
+        "wcag2a"
+      ],
+      "nodes": [
+        {
+          "target": [
+            "html"
+          ],
+          "html": "<html>",
+          "failureSummary": "Fix any of the following: Document does not have a non-empty <title> element",
+          "impact": "serious"
+        }
+      ]
+    },
+    {
+      "url": "https://cnn.com/",
+      "ruleId": "html-has-lang",
+      "impact": "serious",
+      "help": "<html> element must have a lang attribute",
+      "description": "Ensure every HTML document has a lang attribute",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.11/html-has-lang?application=axeAPI",
+      "tags": [
+        "act",
+        "cat.language",
+        "en-301-549",
+        "en-9.3.1.1",
+        "rgaa-8.3.1",
+        "rgaav4",
+        "tt11.a",
+        "ttv5",
+        "wcag2a",
+        "wcag311"
+      ],
+      "nodes": [
+        {
+          "target": [
+            "html"
+          ],
+          "html": "<html>",
+          "failureSummary": "Fix any of the following: The <html> element does not have a lang attribute",
+          "impact": "serious"
+        }
+      ]
+    }
+  ],
+  "groupedIssues": [
+    {
+      "ruleId": "document-title",
+      "impact": "serious",
+      "help": "Documents must have <title> element to aid in navigation",
+      "description": "Ensure each HTML document contains a non-empty <title> element",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.11/document-title?application=axeAPI",
+      "tags": [
+        "act",
+        "cat.text-alternatives",
+        "en-301-549",
+        "en-9.2.4.2",
+        "rgaa-8.5.1",
+        "rgaav4",
+        "tt12.a",
+        "ttv5",
+        "wcag242",
+        "wcag2a"
+      ],
+      "wcagTags": [
+        "wcag242",
+        "wcag2a"
+      ],
+      "totalOccurrences": 1,
+      "pagesAffected": 1,
+      "pageCoverage": 1,
+      "topPages": [
+        {
+          "url": "https://cnn.com/",
+          "occurrences": 1
+        }
+      ],
+      "occurrences": [
+        {
+          "url": "https://cnn.com/",
+          "selectors": [
+            "html"
+          ],
+          "html": "<html>",
+          "failureSummary": "Fix any of the following: Document does not have a non-empty <title> element"
+        }
+      ]
+    },
+    {
+      "ruleId": "html-has-lang",
+      "impact": "serious",
+      "help": "<html> element must have a lang attribute",
+      "description": "Ensure every HTML document has a lang attribute",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.11/html-has-lang?application=axeAPI",
+      "tags": [
+        "act",
+        "cat.language",
+        "en-301-549",
+        "en-9.3.1.1",
+        "rgaa-8.3.1",
+        "rgaav4",
+        "tt11.a",
+        "ttv5",
+        "wcag2a",
+        "wcag311"
+      ],
+      "wcagTags": [
+        "wcag2a",
+        "wcag311"
+      ],
+      "totalOccurrences": 1,
+      "pagesAffected": 1,
+      "pageCoverage": 1,
+      "topPages": [
+        {
+          "url": "https://cnn.com/",
+          "occurrences": 1
+        }
+      ],
+      "occurrences": [
+        {
+          "url": "https://cnn.com/",
+          "selectors": [
+            "html"
+          ],
+          "html": "<html>",
+          "failureSummary": "Fix any of the following: The <html> element does not have a lang attribute"
+        }
+      ]
+    }
+  ],
+  "score": 94,
+  "fixOnce": [],
+  "fixFirst": [
+    {
+      "ruleId": "document-title",
+      "impact": "serious",
+      "pagesAffected": 1,
+      "totalOccurrences": 1,
+      "priorityScore": 6,
+      "guidance": "Resolve: Documents must have <title> element to aid in navigation. Apply fixes in reusable templates where possible.",
+      "help": "Documents must have <title> element to aid in navigation",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.11/document-title?application=axeAPI"
+    },
+    {
+      "ruleId": "html-has-lang",
+      "impact": "serious",
+      "pagesAffected": 1,
+      "totalOccurrences": 1,
+      "priorityScore": 6,
+      "guidance": "Resolve: <html> element must have a lang attribute. Apply fixes in reusable templates where possible.",
+      "help": "<html> element must have a lang attribute",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.11/html-has-lang?application=axeAPI"
+    }
+  ],
+  "journeySummary": {
+    "pagesWithStateScans": 0,
+    "statesScanned": 0,
+    "stateViolations": 0
+  },
+  "waiverSummary": {
+    "enabled": false,
+    "sourcePath": null,
+    "rulesLoaded": 0,
+    "rulesExpired": 0,
+    "suppressedViolations": 0,
+    "suppressedOccurrences": 0,
+    "matchedRuleIds": []
+  },
+  "coverageSummary": {
+    "discoveryMode": "crawl",
+    "sitemapUrlsDiscovered": 0,
+    "crawlLinksDiscovered": 0,
+    "pagesQueued": 1,
+    "pagesScanned": 1,
+    "pagesErrored": 0,
+    "pagesBlockedByRobots": 0,
+    "queueExhausted": true,
+    "maxPagesReached": false
+  },
+  "manualChecklist": [
+    {
+      "id": "keyboard-nav",
+      "title": "Keyboard-only Navigation",
+      "why": "Automation cannot fully validate natural tab order and workflow usability.",
+      "howToTest": "Tab through top navigation, menus, forms, and CTA buttons on key pages. Confirm logical order and no keyboard traps.",
+      "sampleUrls": [
+        "https://cnn.com/"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "screen-reader",
+      "title": "Screen Reader Smoke Test",
+      "why": "Semantic correctness does not guarantee understandable spoken output.",
+      "howToTest": "Using NVDA/JAWS/VoiceOver, verify page title, heading structure, landmark announcements, link names, and form labels.",
+      "sampleUrls": [
+        "https://cnn.com/"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "focus-visible",
+      "title": "Visible Focus Indicator",
+      "why": "Focus visibility quality often requires visual/manual verification.",
+      "howToTest": "Tab through interactive components and verify focus ring contrast, persistence, and clarity on all themes/components.",
+      "sampleUrls": [
+        "https://cnn.com/"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "forms-errors",
+      "title": "Forms, Validation, and Error Recovery",
+      "why": "Error messaging quality and recovery paths are not fully machine-detectable.",
+      "howToTest": "Submit forms with invalid input and verify clear error text, field association, focus movement, and correction flow.",
+      "sampleUrls": [
+        "https://cnn.com/"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "dynamic-content",
+      "title": "Dynamic UI States (menus/modals/accordions)",
+      "why": "Interaction states may still have accessibility issues beyond initial page load.",
+      "howToTest": "Open/close menus, modals, tabs, and accordions. Verify focus trap/return, escape behavior, and state announcements.",
+      "sampleUrls": [
+        "https://cnn.com/"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "meaning-quality",
+      "title": "Content Meaning Quality",
+      "why": "Alt text accuracy, instruction clarity, and wording quality require human judgment.",
+      "howToTest": "Review images, link text, headings, and instructions for clarity, context, and avoidance of ambiguous wording.",
+      "sampleUrls": [
+        "https://cnn.com/"
+      ],
+      "status": "pending"
+    }
+  ],
+  "scanDelta": {
+    "status": "compared",
+    "previousRunId": "20260217-154854",
+    "previousFinishedAt": "2026-02-17T20:48:54.578Z",
+    "introducedRules": [
+      "document-title",
+      "html-has-lang"
+    ],
+    "resolvedRules": [],
+    "changedRules": [],
+    "unchangedRules": 0
+  }
+}

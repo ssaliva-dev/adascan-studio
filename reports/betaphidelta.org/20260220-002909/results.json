@@ -1,0 +1,1078 @@
+{
+  "metadata": {
+    "site": "https://betaphidelta.org/",
+    "origin": "https://betaphidelta.org",
+    "sitemapTried": "https://betaphidelta.org/sitemap.xml",
+    "discoveryMode": "crawl",
+    "standard": "WCAG 2.2 AA",
+    "startedAt": "2026-02-20T00:28:44.004Z",
+    "finishedAt": "2026-02-20T00:29:09.995Z",
+    "maxPages": 50,
+    "concurrency": 3,
+    "effectiveConcurrency": 1,
+    "timeoutMs": 30000,
+    "ignoreRobots": false,
+    "deterministic": true,
+    "findingsFingerprint": "0deff8fb1352f9c6",
+    "journeyScan": true,
+    "maxStatesPerPage": 3,
+    "automatedCoverageEstimate": 48,
+    "confidencePotentialWithManual": 70,
+    "toolVersions": {
+      "node": "v24.13.0",
+      "playwright": "1.58.2",
+      "axe-core": "4.11.1",
+      "fast-xml-parser": "4.5.3"
+    }
+  },
+  "pages": [
+    {
+      "url": "https://betaphidelta.org/",
+      "title": "Home | Beta Phi Delta Frate",
+      "statusCode": 200,
+      "loadMs": 705,
+      "error": null,
+      "statesScanned": 0,
+      "stateViolations": 0
+    },
+    {
+      "url": "https://info640907.wixsite.com/beta-phi-delta-frate",
+      "title": "Home | Beta Phi Delta Frate",
+      "statusCode": 200,
+      "loadMs": 193,
+      "error": null,
+      "statesScanned": 0,
+      "stateViolations": 0
+    },
+    {
+      "url": "https://info640907.wixsite.com/beta-phi-delta-frate/about-1",
+      "title": "Board Of Directors | Beta Phi Delta Frate",
+      "statusCode": 200,
+      "loadMs": 863,
+      "error": null,
+      "statesScanned": 0,
+      "stateViolations": 0
+    },
+    {
+      "url": "https://info640907.wixsite.com/beta-phi-delta-frate/about-2",
+      "title": "About Us | Beta Phi Delta Frate",
+      "statusCode": 200,
+      "loadMs": 792,
+      "error": null,
+      "statesScanned": 0,
+      "stateViolations": 0
+    },
+    {
+      "url": "https://info640907.wixsite.com/beta-phi-delta-frate/about-3",
+      "title": "2024 Scholarship Recipiant Randy Brayboy | Beta Phi Delta Frate",
+      "statusCode": 200,
+      "loadMs": 951,
+      "error": null,
+      "statesScanned": 0,
+      "stateViolations": 0
+    },
+    {
+      "url": "https://info640907.wixsite.com/beta-phi-delta-frate/about-4",
+      "title": "2025 Scholarship Recipiant Sariyah Broc | Beta Phi Delta Frate",
+      "statusCode": 200,
+      "loadMs": 665,
+      "error": null,
+      "statesScanned": 0,
+      "stateViolations": 0
+    },
+    {
+      "url": "https://info640907.wixsite.com/beta-phi-delta-frate/about-4-1",
+      "title": "Otto Gordo Jr Hydration Program | Beta Phi Delta Frate",
+      "statusCode": 200,
+      "loadMs": 825,
+      "error": null,
+      "statesScanned": 0,
+      "stateViolations": 0
+    },
+    {
+      "url": "https://info640907.wixsite.com/beta-phi-delta-frate/about-5-1",
+      "title": "Chuck Rainey IV | Beta Phi Delta Frate",
+      "statusCode": 200,
+      "loadMs": 931,
+      "error": null,
+      "statesScanned": 0,
+      "stateViolations": 0
+    },
+    {
+      "url": "https://info640907.wixsite.com/beta-phi-delta-frate/about-5-4",
+      "title": "Sean Saliva | Beta Phi Delta Frate",
+      "statusCode": 200,
+      "loadMs": 807,
+      "error": null,
+      "statesScanned": 0,
+      "stateViolations": 0
+    },
+    {
+      "url": "https://info640907.wixsite.com/beta-phi-delta-frate/about-5-5",
+      "title": "Celebrating Leroy \"Daddy Gibbs\" | Beta Phi Delta Frate",
+      "statusCode": 200,
+      "loadMs": 651,
+      "error": null,
+      "statesScanned": 0,
+      "stateViolations": 0
+    },
+    {
+      "url": "https://info640907.wixsite.com/beta-phi-delta-frate/about-5-6",
+      "title": "About | Beta Phi Delta Frate",
+      "statusCode": 200,
+      "loadMs": 903,
+      "error": null,
+      "statesScanned": 0,
+      "stateViolations": 0
+    },
+    {
+      "url": "https://info640907.wixsite.com/beta-phi-delta-frate/about-8",
+      "title": "2023 Scholarship Recipiant Kenya Morris | Beta Phi Delta Frate",
+      "statusCode": 200,
+      "loadMs": 1046,
+      "error": null,
+      "statesScanned": 0,
+      "stateViolations": 0
+    },
+    {
+      "url": "https://info640907.wixsite.com/beta-phi-delta-frate/copy-of-2024-scholorship-recipiant-ra",
+      "title": "2024 Scholarship Recipiant Jaleel Reynol | Beta Phi Delta Frate",
+      "statusCode": 200,
+      "loadMs": 805,
+      "error": null,
+      "statesScanned": 0,
+      "stateViolations": 0
+    },
+    {
+      "url": "https://info640907.wixsite.com/beta-phi-delta-frate/copy-of-2025-scholarship-recipiant-s",
+      "title": "2025 Scholarship Recipiant Andrew Griffi | Beta Phi Delta Frate",
+      "statusCode": 200,
+      "loadMs": 1097,
+      "error": null,
+      "statesScanned": 0,
+      "stateViolations": 0
+    },
+    {
+      "url": "https://info640907.wixsite.com/beta-phi-delta-frate/down-for-maintenance",
+      "title": "Beta Phi Delta Frate",
+      "statusCode": 200,
+      "loadMs": 600,
+      "error": null,
+      "statesScanned": 0,
+      "stateViolations": 0
+    },
+    {
+      "url": "https://info640907.wixsite.com/beta-phi-delta-frate/team-1",
+      "title": "Scholarship Award Recipiants | Beta Phi Delta Frate",
+      "statusCode": 200,
+      "loadMs": 905,
+      "error": null,
+      "statesScanned": 0,
+      "stateViolations": 0
+    }
+  ],
+  "violations": [
+    {
+      "url": "https://betaphidelta.org/",
+      "ruleId": "color-contrast",
+      "impact": "serious",
+      "help": "Elements must meet minimum color contrast ratio thresholds",
+      "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.11/color-contrast?application=axeAPI",
+      "tags": [
+        "act",
+        "cat.color",
+        "en-301-549",
+        "en-9.1.4.3",
+        "rgaa-3.2.1",
+        "rgaav4",
+        "tt13.c",
+        "ttv5",
+        "wcag143",
+        "wcag2aa"
+      ],
+      "nodes": [
+        {
+          "target": [
+            "._ollQ6"
+          ],
+          "html": "<span data-hook=\"freemium-button\" class=\"_ollQ6 onAlzG\">Get Started</span>",
+          "failureSummary": "Fix any of the following: Element has insufficient color contrast of 4.32 (foreground color: #166aea, background color: #eff1f2, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1",
+          "impact": "serious"
+        }
+      ]
+    },
+    {
+      "url": "https://info640907.wixsite.com/beta-phi-delta-frate/about-1",
+      "ruleId": "color-contrast",
+      "impact": "serious",
+      "help": "Elements must meet minimum color contrast ratio thresholds",
+      "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.11/color-contrast?application=axeAPI",
+      "tags": [
+        "act",
+        "cat.color",
+        "en-301-549",
+        "en-9.1.4.3",
+        "rgaa-3.2.1",
+        "rgaav4",
+        "tt13.c",
+        "ttv5",
+        "wcag143",
+        "wcag2aa"
+      ],
+      "nodes": [
+        {
+          "target": [
+            "._ollQ6"
+          ],
+          "html": "<span data-hook=\"freemium-button\" class=\"_ollQ6 onAlzG\">Get Started</span>",
+          "failureSummary": "Fix any of the following: Element has insufficient color contrast of 4.32 (foreground color: #166aea, background color: #eff1f2, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1",
+          "impact": "serious"
+        }
+      ]
+    },
+    {
+      "url": "https://info640907.wixsite.com/beta-phi-delta-frate/about-2",
+      "ruleId": "color-contrast",
+      "impact": "serious",
+      "help": "Elements must meet minimum color contrast ratio thresholds",
+      "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.11/color-contrast?application=axeAPI",
+      "tags": [
+        "act",
+        "cat.color",
+        "en-301-549",
+        "en-9.1.4.3",
+        "rgaa-3.2.1",
+        "rgaav4",
+        "tt13.c",
+        "ttv5",
+        "wcag143",
+        "wcag2aa"
+      ],
+      "nodes": [
+        {
+          "target": [
+            "._ollQ6"
+          ],
+          "html": "<span data-hook=\"freemium-button\" class=\"_ollQ6 onAlzG\">Get Started</span>",
+          "failureSummary": "Fix any of the following: Element has insufficient color contrast of 4.32 (foreground color: #166aea, background color: #eff1f2, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1",
+          "impact": "serious"
+        }
+      ]
+    },
+    {
+      "url": "https://info640907.wixsite.com/beta-phi-delta-frate/about-3",
+      "ruleId": "color-contrast",
+      "impact": "serious",
+      "help": "Elements must meet minimum color contrast ratio thresholds",
+      "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.11/color-contrast?application=axeAPI",
+      "tags": [
+        "act",
+        "cat.color",
+        "en-301-549",
+        "en-9.1.4.3",
+        "rgaa-3.2.1",
+        "rgaav4",
+        "tt13.c",
+        "ttv5",
+        "wcag143",
+        "wcag2aa"
+      ],
+      "nodes": [
+        {
+          "target": [
+            "._ollQ6"
+          ],
+          "html": "<span data-hook=\"freemium-button\" class=\"_ollQ6 onAlzG\">Get Started</span>",
+          "failureSummary": "Fix any of the following: Element has insufficient color contrast of 4.32 (foreground color: #166aea, background color: #eff1f2, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1",
+          "impact": "serious"
+        }
+      ]
+    },
+    {
+      "url": "https://info640907.wixsite.com/beta-phi-delta-frate/about-4-1",
+      "ruleId": "color-contrast",
+      "impact": "serious",
+      "help": "Elements must meet minimum color contrast ratio thresholds",
+      "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.11/color-contrast?application=axeAPI",
+      "tags": [
+        "act",
+        "cat.color",
+        "en-301-549",
+        "en-9.1.4.3",
+        "rgaa-3.2.1",
+        "rgaav4",
+        "tt13.c",
+        "ttv5",
+        "wcag143",
+        "wcag2aa"
+      ],
+      "nodes": [
+        {
+          "target": [
+            "._ollQ6"
+          ],
+          "html": "<span data-hook=\"freemium-button\" class=\"_ollQ6 onAlzG\">Get Started</span>",
+          "failureSummary": "Fix any of the following: Element has insufficient color contrast of 4.32 (foreground color: #166aea, background color: #eff1f2, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1",
+          "impact": "serious"
+        }
+      ]
+    },
+    {
+      "url": "https://info640907.wixsite.com/beta-phi-delta-frate/about-4",
+      "ruleId": "color-contrast",
+      "impact": "serious",
+      "help": "Elements must meet minimum color contrast ratio thresholds",
+      "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.11/color-contrast?application=axeAPI",
+      "tags": [
+        "act",
+        "cat.color",
+        "en-301-549",
+        "en-9.1.4.3",
+        "rgaa-3.2.1",
+        "rgaav4",
+        "tt13.c",
+        "ttv5",
+        "wcag143",
+        "wcag2aa"
+      ],
+      "nodes": [
+        {
+          "target": [
+            "._ollQ6"
+          ],
+          "html": "<span data-hook=\"freemium-button\" class=\"_ollQ6 onAlzG\">Get Started</span>",
+          "failureSummary": "Fix any of the following: Element has insufficient color contrast of 4.32 (foreground color: #166aea, background color: #eff1f2, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1",
+          "impact": "serious"
+        }
+      ]
+    },
+    {
+      "url": "https://info640907.wixsite.com/beta-phi-delta-frate/about-5-1",
+      "ruleId": "color-contrast",
+      "impact": "serious",
+      "help": "Elements must meet minimum color contrast ratio thresholds",
+      "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.11/color-contrast?application=axeAPI",
+      "tags": [
+        "act",
+        "cat.color",
+        "en-301-549",
+        "en-9.1.4.3",
+        "rgaa-3.2.1",
+        "rgaav4",
+        "tt13.c",
+        "ttv5",
+        "wcag143",
+        "wcag2aa"
+      ],
+      "nodes": [
+        {
+          "target": [
+            "._ollQ6"
+          ],
+          "html": "<span data-hook=\"freemium-button\" class=\"_ollQ6 onAlzG\">Get Started</span>",
+          "failureSummary": "Fix any of the following: Element has insufficient color contrast of 4.32 (foreground color: #166aea, background color: #eff1f2, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1",
+          "impact": "serious"
+        }
+      ]
+    },
+    {
+      "url": "https://info640907.wixsite.com/beta-phi-delta-frate/about-5-4",
+      "ruleId": "color-contrast",
+      "impact": "serious",
+      "help": "Elements must meet minimum color contrast ratio thresholds",
+      "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.11/color-contrast?application=axeAPI",
+      "tags": [
+        "act",
+        "cat.color",
+        "en-301-549",
+        "en-9.1.4.3",
+        "rgaa-3.2.1",
+        "rgaav4",
+        "tt13.c",
+        "ttv5",
+        "wcag143",
+        "wcag2aa"
+      ],
+      "nodes": [
+        {
+          "target": [
+            "._ollQ6"
+          ],
+          "html": "<span data-hook=\"freemium-button\" class=\"_ollQ6 onAlzG\">Get Started</span>",
+          "failureSummary": "Fix any of the following: Element has insufficient color contrast of 4.32 (foreground color: #166aea, background color: #eff1f2, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1",
+          "impact": "serious"
+        }
+      ]
+    },
+    {
+      "url": "https://info640907.wixsite.com/beta-phi-delta-frate/about-5-5",
+      "ruleId": "color-contrast",
+      "impact": "serious",
+      "help": "Elements must meet minimum color contrast ratio thresholds",
+      "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.11/color-contrast?application=axeAPI",
+      "tags": [
+        "act",
+        "cat.color",
+        "en-301-549",
+        "en-9.1.4.3",
+        "rgaa-3.2.1",
+        "rgaav4",
+        "tt13.c",
+        "ttv5",
+        "wcag143",
+        "wcag2aa"
+      ],
+      "nodes": [
+        {
+          "target": [
+            "._ollQ6"
+          ],
+          "html": "<span data-hook=\"freemium-button\" class=\"_ollQ6 onAlzG\">Get Started</span>",
+          "failureSummary": "Fix any of the following: Element has insufficient color contrast of 4.32 (foreground color: #166aea, background color: #eff1f2, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1",
+          "impact": "serious"
+        }
+      ]
+    },
+    {
+      "url": "https://info640907.wixsite.com/beta-phi-delta-frate/about-5-6",
+      "ruleId": "color-contrast",
+      "impact": "serious",
+      "help": "Elements must meet minimum color contrast ratio thresholds",
+      "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.11/color-contrast?application=axeAPI",
+      "tags": [
+        "act",
+        "cat.color",
+        "en-301-549",
+        "en-9.1.4.3",
+        "rgaa-3.2.1",
+        "rgaav4",
+        "tt13.c",
+        "ttv5",
+        "wcag143",
+        "wcag2aa"
+      ],
+      "nodes": [
+        {
+          "target": [
+            "._ollQ6"
+          ],
+          "html": "<span data-hook=\"freemium-button\" class=\"_ollQ6 onAlzG\">Get Started</span>",
+          "failureSummary": "Fix any of the following: Element has insufficient color contrast of 4.32 (foreground color: #166aea, background color: #eff1f2, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1",
+          "impact": "serious"
+        }
+      ]
+    },
+    {
+      "url": "https://info640907.wixsite.com/beta-phi-delta-frate/about-8",
+      "ruleId": "color-contrast",
+      "impact": "serious",
+      "help": "Elements must meet minimum color contrast ratio thresholds",
+      "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.11/color-contrast?application=axeAPI",
+      "tags": [
+        "act",
+        "cat.color",
+        "en-301-549",
+        "en-9.1.4.3",
+        "rgaa-3.2.1",
+        "rgaav4",
+        "tt13.c",
+        "ttv5",
+        "wcag143",
+        "wcag2aa"
+      ],
+      "nodes": [
+        {
+          "target": [
+            "._ollQ6"
+          ],
+          "html": "<span data-hook=\"freemium-button\" class=\"_ollQ6 onAlzG\">Get Started</span>",
+          "failureSummary": "Fix any of the following: Element has insufficient color contrast of 4.32 (foreground color: #166aea, background color: #eff1f2, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1",
+          "impact": "serious"
+        }
+      ]
+    },
+    {
+      "url": "https://info640907.wixsite.com/beta-phi-delta-frate/copy-of-2024-scholorship-recipiant-ra",
+      "ruleId": "color-contrast",
+      "impact": "serious",
+      "help": "Elements must meet minimum color contrast ratio thresholds",
+      "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.11/color-contrast?application=axeAPI",
+      "tags": [
+        "act",
+        "cat.color",
+        "en-301-549",
+        "en-9.1.4.3",
+        "rgaa-3.2.1",
+        "rgaav4",
+        "tt13.c",
+        "ttv5",
+        "wcag143",
+        "wcag2aa"
+      ],
+      "nodes": [
+        {
+          "target": [
+            "._ollQ6"
+          ],
+          "html": "<span data-hook=\"freemium-button\" class=\"_ollQ6 onAlzG\">Get Started</span>",
+          "failureSummary": "Fix any of the following: Element has insufficient color contrast of 4.32 (foreground color: #166aea, background color: #eff1f2, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1",
+          "impact": "serious"
+        }
+      ]
+    },
+    {
+      "url": "https://info640907.wixsite.com/beta-phi-delta-frate/copy-of-2025-scholarship-recipiant-s",
+      "ruleId": "color-contrast",
+      "impact": "serious",
+      "help": "Elements must meet minimum color contrast ratio thresholds",
+      "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.11/color-contrast?application=axeAPI",
+      "tags": [
+        "act",
+        "cat.color",
+        "en-301-549",
+        "en-9.1.4.3",
+        "rgaa-3.2.1",
+        "rgaav4",
+        "tt13.c",
+        "ttv5",
+        "wcag143",
+        "wcag2aa"
+      ],
+      "nodes": [
+        {
+          "target": [
+            "._ollQ6"
+          ],
+          "html": "<span data-hook=\"freemium-button\" class=\"_ollQ6 onAlzG\">Get Started</span>",
+          "failureSummary": "Fix any of the following: Element has insufficient color contrast of 4.32 (foreground color: #166aea, background color: #eff1f2, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1",
+          "impact": "serious"
+        }
+      ]
+    },
+    {
+      "url": "https://info640907.wixsite.com/beta-phi-delta-frate/team-1",
+      "ruleId": "color-contrast",
+      "impact": "serious",
+      "help": "Elements must meet minimum color contrast ratio thresholds",
+      "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.11/color-contrast?application=axeAPI",
+      "tags": [
+        "act",
+        "cat.color",
+        "en-301-549",
+        "en-9.1.4.3",
+        "rgaa-3.2.1",
+        "rgaav4",
+        "tt13.c",
+        "ttv5",
+        "wcag143",
+        "wcag2aa"
+      ],
+      "nodes": [
+        {
+          "target": [
+            "._ollQ6"
+          ],
+          "html": "<span data-hook=\"freemium-button\" class=\"_ollQ6 onAlzG\">Get Started</span>",
+          "failureSummary": "Fix any of the following: Element has insufficient color contrast of 4.32 (foreground color: #166aea, background color: #eff1f2, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1",
+          "impact": "serious"
+        }
+      ]
+    },
+    {
+      "url": "https://info640907.wixsite.com/beta-phi-delta-frate",
+      "ruleId": "color-contrast",
+      "impact": "serious",
+      "help": "Elements must meet minimum color contrast ratio thresholds",
+      "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.11/color-contrast?application=axeAPI",
+      "tags": [
+        "act",
+        "cat.color",
+        "en-301-549",
+        "en-9.1.4.3",
+        "rgaa-3.2.1",
+        "rgaav4",
+        "tt13.c",
+        "ttv5",
+        "wcag143",
+        "wcag2aa"
+      ],
+      "nodes": [
+        {
+          "target": [
+            "._ollQ6"
+          ],
+          "html": "<span data-hook=\"freemium-button\" class=\"_ollQ6 onAlzG\">Get Started</span>",
+          "failureSummary": "Fix any of the following: Element has insufficient color contrast of 4.32 (foreground color: #166aea, background color: #eff1f2, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1",
+          "impact": "serious"
+        }
+      ]
+    },
+    {
+      "url": "https://info640907.wixsite.com/beta-phi-delta-frate/about-4-1",
+      "ruleId": "frame-title",
+      "impact": "serious",
+      "help": "Frames must have an accessible name",
+      "description": "Ensure <iframe> and <frame> elements have an accessible name",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.11/frame-title?application=axeAPI",
+      "tags": [
+        "cat.text-alternatives",
+        "en-301-549",
+        "en-9.4.1.2",
+        "rgaa-2.1.1",
+        "rgaav4",
+        "section508",
+        "section508.22.i",
+        "tt12.d",
+        "ttv5",
+        "wcag2a",
+        "wcag412"
+      ],
+      "nodes": [
+        {
+          "target": [
+            "iframe"
+          ],
+          "html": "<iframe class=\"Lihsrz\" data-src=\"\" scrolling=\"no\" src=\"https://static.parastorage.com/services/santa/1.13152.0/node_modules/@wix/santa-galleries/target/Masonry/Masonry.html?compId=comp-maot1sjt&amp;deviceType=desktop&amp;locale=en&amp;viewMode=site\"></iframe>",
+          "failureSummary": "Fix any of the following: Element has no title attribute aria-label attribute does not exist or is empty aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty Element's default semantics were not overridden with role=\"none\" or role=\"presentation\"",
+          "impact": "serious"
+        }
+      ]
+    },
+    {
+      "url": "https://info640907.wixsite.com/beta-phi-delta-frate/about-4-1",
+      "ruleId": "link-name",
+      "impact": "serious",
+      "help": "Links must have discernible text",
+      "description": "Ensure links have discernible text",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.11/link-name?application=axeAPI",
+      "tags": [
+        "act",
+        "cat.name-role-value",
+        "en-301-549",
+        "en-9.2.4.4",
+        "en-9.4.1.2",
+        "rgaa-6.2.1",
+        "rgaav4",
+        "section508",
+        "section508.22.a",
+        "tt6.a",
+        "ttv5",
+        "wcag244",
+        "wcag2a",
+        "wcag412"
+      ],
+      "nodes": [
+        {
+          "target": [
+            "h6 > a[href=\"mailto:info@betaphidelta.org\"][target=\"_self\"]"
+          ],
+          "html": "<a href=\"mailto:info@betaphidelta.org\" target=\"_self\" class=\"wixui-rich-text__text\"></a>",
+          "failureSummary": "Fix all of the following: Element is in tab order and does not have accessible text Fix any of the following: Element does not have text that is visible to screen readers aria-label attribute does not exist or is empty aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty Element has no title attribute",
+          "impact": "serious"
+        }
+      ]
+    }
+  ],
+  "groupedIssues": [
+    {
+      "ruleId": "color-contrast",
+      "impact": "serious",
+      "help": "Elements must meet minimum color contrast ratio thresholds",
+      "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.11/color-contrast?application=axeAPI",
+      "tags": [
+        "act",
+        "cat.color",
+        "en-301-549",
+        "en-9.1.4.3",
+        "rgaa-3.2.1",
+        "rgaav4",
+        "tt13.c",
+        "ttv5",
+        "wcag143",
+        "wcag2aa"
+      ],
+      "wcagTags": [
+        "wcag143",
+        "wcag2aa"
+      ],
+      "totalOccurrences": 15,
+      "pagesAffected": 15,
+      "pageCoverage": 0.9375,
+      "topPages": [
+        {
+          "url": "https://betaphidelta.org/",
+          "occurrences": 1
+        },
+        {
+          "url": "https://info640907.wixsite.com/beta-phi-delta-frate",
+          "occurrences": 1
+        },
+        {
+          "url": "https://info640907.wixsite.com/beta-phi-delta-frate/about-1",
+          "occurrences": 1
+        },
+        {
+          "url": "https://info640907.wixsite.com/beta-phi-delta-frate/about-2",
+          "occurrences": 1
+        },
+        {
+          "url": "https://info640907.wixsite.com/beta-phi-delta-frate/about-3",
+          "occurrences": 1
+        }
+      ],
+      "occurrences": [
+        {
+          "url": "https://betaphidelta.org/",
+          "selectors": [
+            "._ollQ6"
+          ],
+          "html": "<span data-hook=\"freemium-button\" class=\"_ollQ6 onAlzG\">Get Started</span>",
+          "failureSummary": "Fix any of the following: Element has insufficient color contrast of 4.32 (foreground color: #166aea, background color: #eff1f2, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1"
+        },
+        {
+          "url": "https://info640907.wixsite.com/beta-phi-delta-frate",
+          "selectors": [
+            "._ollQ6"
+          ],
+          "html": "<span data-hook=\"freemium-button\" class=\"_ollQ6 onAlzG\">Get Started</span>",
+          "failureSummary": "Fix any of the following: Element has insufficient color contrast of 4.32 (foreground color: #166aea, background color: #eff1f2, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1"
+        },
+        {
+          "url": "https://info640907.wixsite.com/beta-phi-delta-frate/about-1",
+          "selectors": [
+            "._ollQ6"
+          ],
+          "html": "<span data-hook=\"freemium-button\" class=\"_ollQ6 onAlzG\">Get Started</span>",
+          "failureSummary": "Fix any of the following: Element has insufficient color contrast of 4.32 (foreground color: #166aea, background color: #eff1f2, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1"
+        },
+        {
+          "url": "https://info640907.wixsite.com/beta-phi-delta-frate/about-2",
+          "selectors": [
+            "._ollQ6"
+          ],
+          "html": "<span data-hook=\"freemium-button\" class=\"_ollQ6 onAlzG\">Get Started</span>",
+          "failureSummary": "Fix any of the following: Element has insufficient color contrast of 4.32 (foreground color: #166aea, background color: #eff1f2, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1"
+        },
+        {
+          "url": "https://info640907.wixsite.com/beta-phi-delta-frate/about-3",
+          "selectors": [
+            "._ollQ6"
+          ],
+          "html": "<span data-hook=\"freemium-button\" class=\"_ollQ6 onAlzG\">Get Started</span>",
+          "failureSummary": "Fix any of the following: Element has insufficient color contrast of 4.32 (foreground color: #166aea, background color: #eff1f2, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1"
+        },
+        {
+          "url": "https://info640907.wixsite.com/beta-phi-delta-frate/about-4",
+          "selectors": [
+            "._ollQ6"
+          ],
+          "html": "<span data-hook=\"freemium-button\" class=\"_ollQ6 onAlzG\">Get Started</span>",
+          "failureSummary": "Fix any of the following: Element has insufficient color contrast of 4.32 (foreground color: #166aea, background color: #eff1f2, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1"
+        },
+        {
+          "url": "https://info640907.wixsite.com/beta-phi-delta-frate/about-4-1",
+          "selectors": [
+            "._ollQ6"
+          ],
+          "html": "<span data-hook=\"freemium-button\" class=\"_ollQ6 onAlzG\">Get Started</span>",
+          "failureSummary": "Fix any of the following: Element has insufficient color contrast of 4.32 (foreground color: #166aea, background color: #eff1f2, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1"
+        },
+        {
+          "url": "https://info640907.wixsite.com/beta-phi-delta-frate/about-5-1",
+          "selectors": [
+            "._ollQ6"
+          ],
+          "html": "<span data-hook=\"freemium-button\" class=\"_ollQ6 onAlzG\">Get Started</span>",
+          "failureSummary": "Fix any of the following: Element has insufficient color contrast of 4.32 (foreground color: #166aea, background color: #eff1f2, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1"
+        },
+        {
+          "url": "https://info640907.wixsite.com/beta-phi-delta-frate/about-5-4",
+          "selectors": [
+            "._ollQ6"
+          ],
+          "html": "<span data-hook=\"freemium-button\" class=\"_ollQ6 onAlzG\">Get Started</span>",
+          "failureSummary": "Fix any of the following: Element has insufficient color contrast of 4.32 (foreground color: #166aea, background color: #eff1f2, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1"
+        },
+        {
+          "url": "https://info640907.wixsite.com/beta-phi-delta-frate/about-5-5",
+          "selectors": [
+            "._ollQ6"
+          ],
+          "html": "<span data-hook=\"freemium-button\" class=\"_ollQ6 onAlzG\">Get Started</span>",
+          "failureSummary": "Fix any of the following: Element has insufficient color contrast of 4.32 (foreground color: #166aea, background color: #eff1f2, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1"
+        },
+        {
+          "url": "https://info640907.wixsite.com/beta-phi-delta-frate/about-5-6",
+          "selectors": [
+            "._ollQ6"
+          ],
+          "html": "<span data-hook=\"freemium-button\" class=\"_ollQ6 onAlzG\">Get Started</span>",
+          "failureSummary": "Fix any of the following: Element has insufficient color contrast of 4.32 (foreground color: #166aea, background color: #eff1f2, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1"
+        },
+        {
+          "url": "https://info640907.wixsite.com/beta-phi-delta-frate/about-8",
+          "selectors": [
+            "._ollQ6"
+          ],
+          "html": "<span data-hook=\"freemium-button\" class=\"_ollQ6 onAlzG\">Get Started</span>",
+          "failureSummary": "Fix any of the following: Element has insufficient color contrast of 4.32 (foreground color: #166aea, background color: #eff1f2, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1"
+        },
+        {
+          "url": "https://info640907.wixsite.com/beta-phi-delta-frate/copy-of-2024-scholorship-recipiant-ra",
+          "selectors": [
+            "._ollQ6"
+          ],
+          "html": "<span data-hook=\"freemium-button\" class=\"_ollQ6 onAlzG\">Get Started</span>",
+          "failureSummary": "Fix any of the following: Element has insufficient color contrast of 4.32 (foreground color: #166aea, background color: #eff1f2, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1"
+        },
+        {
+          "url": "https://info640907.wixsite.com/beta-phi-delta-frate/copy-of-2025-scholarship-recipiant-s",
+          "selectors": [
+            "._ollQ6"
+          ],
+          "html": "<span data-hook=\"freemium-button\" class=\"_ollQ6 onAlzG\">Get Started</span>",
+          "failureSummary": "Fix any of the following: Element has insufficient color contrast of 4.32 (foreground color: #166aea, background color: #eff1f2, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1"
+        },
+        {
+          "url": "https://info640907.wixsite.com/beta-phi-delta-frate/team-1",
+          "selectors": [
+            "._ollQ6"
+          ],
+          "html": "<span data-hook=\"freemium-button\" class=\"_ollQ6 onAlzG\">Get Started</span>",
+          "failureSummary": "Fix any of the following: Element has insufficient color contrast of 4.32 (foreground color: #166aea, background color: #eff1f2, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1"
+        }
+      ]
+    },
+    {
+      "ruleId": "frame-title",
+      "impact": "serious",
+      "help": "Frames must have an accessible name",
+      "description": "Ensure <iframe> and <frame> elements have an accessible name",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.11/frame-title?application=axeAPI",
+      "tags": [
+        "cat.text-alternatives",
+        "en-301-549",
+        "en-9.4.1.2",
+        "rgaa-2.1.1",
+        "rgaav4",
+        "section508",
+        "section508.22.i",
+        "tt12.d",
+        "ttv5",
+        "wcag2a",
+        "wcag412"
+      ],
+      "wcagTags": [
+        "wcag2a",
+        "wcag412"
+      ],
+      "totalOccurrences": 1,
+      "pagesAffected": 1,
+      "pageCoverage": 0.0625,
+      "topPages": [
+        {
+          "url": "https://info640907.wixsite.com/beta-phi-delta-frate/about-4-1",
+          "occurrences": 1
+        }
+      ],
+      "occurrences": [
+        {
+          "url": "https://info640907.wixsite.com/beta-phi-delta-frate/about-4-1",
+          "selectors": [
+            "iframe"
+          ],
+          "html": "<iframe class=\"Lihsrz\" data-src=\"\" scrolling=\"no\" src=\"https://static.parastorage.com/services/santa/1.13152.0/node_modules/@wix/santa-galleries/target/Masonry/Masonry.html?compId=comp-maot1sjt&amp;deviceType=desktop&amp;locale=en&amp;viewMode=site\"></iframe>",
+          "failureSummary": "Fix any of the following: Element has no title attribute aria-label attribute does not exist or is empty aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty Element's default semantics were not overridden with role=\"none\" or role=\"presentation\""
+        }
+      ]
+    },
+    {
+      "ruleId": "link-name",
+      "impact": "serious",
+      "help": "Links must have discernible text",
+      "description": "Ensure links have discernible text",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.11/link-name?application=axeAPI",
+      "tags": [
+        "act",
+        "cat.name-role-value",
+        "en-301-549",
+        "en-9.2.4.4",
+        "en-9.4.1.2",
+        "rgaa-6.2.1",
+        "rgaav4",
+        "section508",
+        "section508.22.a",
+        "tt6.a",
+        "ttv5",
+        "wcag244",
+        "wcag2a",
+        "wcag412"
+      ],
+      "wcagTags": [
+        "wcag244",
+        "wcag2a",
+        "wcag412"
+      ],
+      "totalOccurrences": 1,
+      "pagesAffected": 1,
+      "pageCoverage": 0.0625,
+      "topPages": [
+        {
+          "url": "https://info640907.wixsite.com/beta-phi-delta-frate/about-4-1",
+          "occurrences": 1
+        }
+      ],
+      "occurrences": [
+        {
+          "url": "https://info640907.wixsite.com/beta-phi-delta-frate/about-4-1",
+          "selectors": [
+            "h6 > a[href=\"mailto:info@betaphidelta.org\"][target=\"_self\"]"
+          ],
+          "html": "<a href=\"mailto:info@betaphidelta.org\" target=\"_self\" class=\"wixui-rich-text__text\"></a>",
+          "failureSummary": "Fix all of the following: Element is in tab order and does not have accessible text Fix any of the following: Element does not have text that is visible to screen readers aria-label attribute does not exist or is empty aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty Element has no title attribute"
+        }
+      ]
+    }
+  ],
+  "score": 87,
+  "fixOnce": [],
+  "fixFirst": [
+    {
+      "ruleId": "color-contrast",
+      "impact": "serious",
+      "pagesAffected": 15,
+      "totalOccurrences": 15,
+      "priorityScore": 1350,
+      "guidance": "Adjust text/background color pairs in shared styles so contrast passes across all reusable components.",
+      "help": "Elements must meet minimum color contrast ratio thresholds",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.11/color-contrast?application=axeAPI"
+    },
+    {
+      "ruleId": "frame-title",
+      "impact": "serious",
+      "pagesAffected": 1,
+      "totalOccurrences": 1,
+      "priorityScore": 6,
+      "guidance": "Resolve: Frames must have an accessible name. Apply fixes in reusable templates where possible.",
+      "help": "Frames must have an accessible name",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.11/frame-title?application=axeAPI"
+    },
+    {
+      "ruleId": "link-name",
+      "impact": "serious",
+      "pagesAffected": 1,
+      "totalOccurrences": 1,
+      "priorityScore": 6,
+      "guidance": "Ensure link text is descriptive and unique for repeated link components.",
+      "help": "Links must have discernible text",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.11/link-name?application=axeAPI"
+    }
+  ],
+  "journeySummary": {
+    "pagesWithStateScans": 0,
+    "statesScanned": 0,
+    "stateViolations": 0
+  },
+  "manualChecklist": [
+    {
+      "id": "keyboard-nav",
+      "title": "Keyboard-only Navigation",
+      "why": "Automation cannot fully validate natural tab order and workflow usability.",
+      "howToTest": "Tab through top navigation, menus, forms, and CTA buttons on key pages. Confirm logical order and no keyboard traps.",
+      "sampleUrls": [
+        "https://betaphidelta.org/",
+        "https://info640907.wixsite.com/beta-phi-delta-frate",
+        "https://info640907.wixsite.com/beta-phi-delta-frate/about-1",
+        "https://info640907.wixsite.com/beta-phi-delta-frate/about-2",
+        "https://info640907.wixsite.com/beta-phi-delta-frate/about-3"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "screen-reader",
+      "title": "Screen Reader Smoke Test",
+      "why": "Semantic correctness does not guarantee understandable spoken output.",
+      "howToTest": "Using NVDA/JAWS/VoiceOver, verify page title, heading structure, landmark announcements, link names, and form labels.",
+      "sampleUrls": [
+        "https://betaphidelta.org/",
+        "https://info640907.wixsite.com/beta-phi-delta-frate",
+        "https://info640907.wixsite.com/beta-phi-delta-frate/about-1",
+        "https://info640907.wixsite.com/beta-phi-delta-frate/about-2",
+        "https://info640907.wixsite.com/beta-phi-delta-frate/about-3"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "focus-visible",
+      "title": "Visible Focus Indicator",
+      "why": "Focus visibility quality often requires visual/manual verification.",
+      "howToTest": "Tab through interactive components and verify focus ring contrast, persistence, and clarity on all themes/components.",
+      "sampleUrls": [
+        "https://betaphidelta.org/",
+        "https://info640907.wixsite.com/beta-phi-delta-frate",
+        "https://info640907.wixsite.com/beta-phi-delta-frate/about-1",
+        "https://info640907.wixsite.com/beta-phi-delta-frate/about-2",
+        "https://info640907.wixsite.com/beta-phi-delta-frate/about-3"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "forms-errors",
+      "title": "Forms, Validation, and Error Recovery",
+      "why": "Error messaging quality and recovery paths are not fully machine-detectable.",
+      "howToTest": "Submit forms with invalid input and verify clear error text, field association, focus movement, and correction flow.",
+      "sampleUrls": [
+        "https://betaphidelta.org/",
+        "https://info640907.wixsite.com/beta-phi-delta-frate",
+        "https://info640907.wixsite.com/beta-phi-delta-frate/about-1",
+        "https://info640907.wixsite.com/beta-phi-delta-frate/about-2",
+        "https://info640907.wixsite.com/beta-phi-delta-frate/about-3"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "dynamic-content",
+      "title": "Dynamic UI States (menus/modals/accordions)",
+      "why": "Interaction states may still have accessibility issues beyond initial page load.",
+      "howToTest": "Open/close menus, modals, tabs, and accordions. Verify focus trap/return, escape behavior, and state announcements.",
+      "sampleUrls": [
+        "https://betaphidelta.org/",
+        "https://info640907.wixsite.com/beta-phi-delta-frate",
+        "https://info640907.wixsite.com/beta-phi-delta-frate/about-1",
+        "https://info640907.wixsite.com/beta-phi-delta-frate/about-2",
+        "https://info640907.wixsite.com/beta-phi-delta-frate/about-3"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "meaning-quality",
+      "title": "Content Meaning Quality",
+      "why": "Alt text accuracy, instruction clarity, and wording quality require human judgment.",
+      "howToTest": "Review images, link text, headings, and instructions for clarity, context, and avoidance of ambiguous wording.",
+      "sampleUrls": [
+        "https://betaphidelta.org/",
+        "https://info640907.wixsite.com/beta-phi-delta-frate",
+        "https://info640907.wixsite.com/beta-phi-delta-frate/about-1",
+        "https://info640907.wixsite.com/beta-phi-delta-frate/about-2",
+        "https://info640907.wixsite.com/beta-phi-delta-frate/about-3"
+      ],
+      "status": "pending"
+    }
+  ]
+}

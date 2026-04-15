@@ -1,0 +1,25 @@
+{
+  "name": "adascan-studio",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Node.js + TypeScript CLI accessibility scanner using Playwright and axe-core",
+  "scripts": {
+    "scan": "tsx src/cli.ts",
+    "dashboard": "tsx src/dashboard.ts",
+    "serve:reports": "tsx src/serve.ts",
+    "refresh:report-css": "tsx src/refresh-report-css.ts",
+    "build": "tsc -p tsconfig.json",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "axe-core": "^4.10.2",
+    "fast-xml-parser": "^4.5.1",
+    "playwright": "^1.52.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.2",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.2",
+    "vitest": "^2.1.8"
+  }
+}

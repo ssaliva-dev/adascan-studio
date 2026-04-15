@@ -1,0 +1,18 @@
+{
+  "waivers": [
+    {
+      "waiverId": "global-region-landmarks",
+      "ruleId": "region",
+      "reason": "Legacy layout landmark refactor in progress.",
+      "expiresAt": "2026-12-31T23:59:59Z"
+    },
+    {
+      "waiverId": "header-nav-contrast",
+      "ruleId": "color-contrast",
+      "urlContains": "/blog",
+      "selectorContains": "header",
+      "reason": "Temporary theme issue tracked in design backlog.",
+      "expiresAt": "2026-06-30T23:59:59Z"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+services:
+  scanner:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: adascan-studio:local
+    working_dir: /app
+    volumes:
+      - ./reports:/app/reports
+    extra_hosts:
+      - "host.docker.internal:host-gateway"
+    command: npm run scan -- --site https://example.com --outDir /app/reports
+
+  dashboard:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: adascan-studio:local
+    working_dir: /app
+    ports:
+      - "4173:4173"
+    environment:
+      - ADASCAN_AUTH_USER=${ADASCAN_AUTH_USER:-admin}
+      - ADASCAN_AUTH_PASS=${ADASCAN_AUTH_PASS:-}
+      - ADASCAN_AUTH_SESSION_SECRET=${ADASCAN_AUTH_SESSION_SECRET:-}
+      - ADASCAN_AUTH_SESSION_HOURS=${ADASCAN_AUTH_SESSION_HOURS:-12}
+    volumes:
+      - ./reports:/app/reports
+    command: npm run dashboard -- --host 0.0.0.0 --port 4173 --dir /app/reports --scanWorkers 1 --plan starter

@@ -1,0 +1,108 @@
+severity,rule_id,page_url,state_label,selector_path,occurrences,rule_summary,fix_guidance,failure_summary,html_snippet,rule_help_url
+"serious","color-contrast","https://www.johnsonindustries.com/","",".uk-panel:nth-child(2) > .panel-content > p","1","Elements must meet minimum color contrast ratio thresholds","Adjust text/background color pairs in shared styles so contrast passes across all reusable components.","Fix any of the following:
+  Element has insufficient color contrast of 2.94 (foreground color: #f3f3f3, background color: #1897d4, font size: 8.3pt (11px), font weight: normal). Expected contrast ratio of 4.5:1","<p style=""margin: 0px;"">CALL TODAY:<strong>&nbsp;(606) 639-2029</strong></p>","https://dequeuniversity.com/rules/axe/4.11/color-contrast?application=axeAPI"
+"serious","color-contrast","https://www.johnsonindustries.com/","","p > strong","1","Elements must meet minimum color contrast ratio thresholds","Adjust text/background color pairs in shared styles so contrast passes across all reusable components.","Fix any of the following:
+  Element has insufficient color contrast of 2.94 (foreground color: #f3f3f3, background color: #1897d4, font size: 8.3pt (11px), font weight: bold). Expected contrast ratio of 4.5:1","<strong>&nbsp;(606) 639-2029</strong>","https://dequeuniversity.com/rules/axe/4.11/color-contrast?application=axeAPI"
+"serious","html-has-lang","https://www.johnsonindustries.com/af","","html","1","<html> element must have a lang attribute","Resolve: <html> element must have a lang attribute. Apply fixes in reusable templates where possible.","Fix any of the following:
+  The <html> element does not have a lang attribute","<html>","https://dequeuniversity.com/rules/axe/4.11/html-has-lang?application=axeAPI"
+"serious","html-has-lang","https://www.johnsonindustries.com/ar","","html","1","<html> element must have a lang attribute","Resolve: <html> element must have a lang attribute. Apply fixes in reusable templates where possible.","Fix any of the following:
+  The <html> element does not have a lang attribute","<html>","https://dequeuniversity.com/rules/axe/4.11/html-has-lang?application=axeAPI"
+"serious","html-has-lang","https://www.johnsonindustries.com/az","","html","1","<html> element must have a lang attribute","Resolve: <html> element must have a lang attribute. Apply fixes in reusable templates where possible.","Fix any of the following:
+  The <html> element does not have a lang attribute","<html>","https://dequeuniversity.com/rules/axe/4.11/html-has-lang?application=axeAPI"
+"serious","html-has-lang","https://www.johnsonindustries.com/be","","html","1","<html> element must have a lang attribute","Resolve: <html> element must have a lang attribute. Apply fixes in reusable templates where possible.","Fix any of the following:
+  The <html> element does not have a lang attribute","<html>","https://dequeuniversity.com/rules/axe/4.11/html-has-lang?application=axeAPI"
+"serious","html-has-lang","https://www.johnsonindustries.com/bg","","html","1","<html> element must have a lang attribute","Resolve: <html> element must have a lang attribute. Apply fixes in reusable templates where possible.","Fix any of the following:
+  The <html> element does not have a lang attribute","<html>","https://dequeuniversity.com/rules/axe/4.11/html-has-lang?application=axeAPI"
+"serious","html-has-lang","https://www.johnsonindustries.com/ca","","html","1","<html> element must have a lang attribute","Resolve: <html> element must have a lang attribute. Apply fixes in reusable templates where possible.","Fix any of the following:
+  The <html> element does not have a lang attribute","<html>","https://dequeuniversity.com/rules/axe/4.11/html-has-lang?application=axeAPI"
+"serious","html-has-lang","https://www.johnsonindustries.com/cs","","html","1","<html> element must have a lang attribute","Resolve: <html> element must have a lang attribute. Apply fixes in reusable templates where possible.","Fix any of the following:
+  The <html> element does not have a lang attribute","<html>","https://dequeuniversity.com/rules/axe/4.11/html-has-lang?application=axeAPI"
+"serious","html-has-lang","https://www.johnsonindustries.com/da","","html","1","<html> element must have a lang attribute","Resolve: <html> element must have a lang attribute. Apply fixes in reusable templates where possible.","Fix any of the following:
+  The <html> element does not have a lang attribute","<html>","https://dequeuniversity.com/rules/axe/4.11/html-has-lang?application=axeAPI"
+"serious","html-has-lang","https://www.johnsonindustries.com/de","","html","1","<html> element must have a lang attribute","Resolve: <html> element must have a lang attribute. Apply fixes in reusable templates where possible.","Fix any of the following:
+  The <html> element does not have a lang attribute","<html>","https://dequeuniversity.com/rules/axe/4.11/html-has-lang?application=axeAPI"
+"serious","html-has-lang","https://www.johnsonindustries.com/el","","html","1","<html> element must have a lang attribute","Resolve: <html> element must have a lang attribute. Apply fixes in reusable templates where possible.","Fix any of the following:
+  The <html> element does not have a lang attribute","<html>","https://dequeuniversity.com/rules/axe/4.11/html-has-lang?application=axeAPI"
+"serious","html-has-lang","https://www.johnsonindustries.com/es","","html","1","<html> element must have a lang attribute","Resolve: <html> element must have a lang attribute. Apply fixes in reusable templates where possible.","Fix any of the following:
+  The <html> element does not have a lang attribute","<html>","https://dequeuniversity.com/rules/axe/4.11/html-has-lang?application=axeAPI"
+"serious","html-has-lang","https://www.johnsonindustries.com/et","","html","1","<html> element must have a lang attribute","Resolve: <html> element must have a lang attribute. Apply fixes in reusable templates where possible.","Fix any of the following:
+  The <html> element does not have a lang attribute","<html>","https://dequeuniversity.com/rules/axe/4.11/html-has-lang?application=axeAPI"
+"serious","html-has-lang","https://www.johnsonindustries.com/eu","","html","1","<html> element must have a lang attribute","Resolve: <html> element must have a lang attribute. Apply fixes in reusable templates where possible.","Fix any of the following:
+  The <html> element does not have a lang attribute","<html>","https://dequeuniversity.com/rules/axe/4.11/html-has-lang?application=axeAPI"
+"serious","html-has-lang","https://www.johnsonindustries.com/fa","","html","1","<html> element must have a lang attribute","Resolve: <html> element must have a lang attribute. Apply fixes in reusable templates where possible.","Fix any of the following:
+  The <html> element does not have a lang attribute","<html>","https://dequeuniversity.com/rules/axe/4.11/html-has-lang?application=axeAPI"
+"serious","html-has-lang","https://www.johnsonindustries.com/fi","","html","1","<html> element must have a lang attribute","Resolve: <html> element must have a lang attribute. Apply fixes in reusable templates where possible.","Fix any of the following:
+  The <html> element does not have a lang attribute","<html>","https://dequeuniversity.com/rules/axe/4.11/html-has-lang?application=axeAPI"
+"serious","html-has-lang","https://www.johnsonindustries.com/fr","","html","1","<html> element must have a lang attribute","Resolve: <html> element must have a lang attribute. Apply fixes in reusable templates where possible.","Fix any of the following:
+  The <html> element does not have a lang attribute","<html>","https://dequeuniversity.com/rules/axe/4.11/html-has-lang?application=axeAPI"
+"serious","html-has-lang","https://www.johnsonindustries.com/ga","","html","1","<html> element must have a lang attribute","Resolve: <html> element must have a lang attribute. Apply fixes in reusable templates where possible.","Fix any of the following:
+  The <html> element does not have a lang attribute","<html>","https://dequeuniversity.com/rules/axe/4.11/html-has-lang?application=axeAPI"
+"serious","html-has-lang","https://www.johnsonindustries.com/gl","","html","1","<html> element must have a lang attribute","Resolve: <html> element must have a lang attribute. Apply fixes in reusable templates where possible.","Fix any of the following:
+  The <html> element does not have a lang attribute","<html>","https://dequeuniversity.com/rules/axe/4.11/html-has-lang?application=axeAPI"
+"serious","html-has-lang","https://www.johnsonindustries.com/hi","","html","1","<html> element must have a lang attribute","Resolve: <html> element must have a lang attribute. Apply fixes in reusable templates where possible.","Fix any of the following:
+  The <html> element does not have a lang attribute","<html>","https://dequeuniversity.com/rules/axe/4.11/html-has-lang?application=axeAPI"
+"serious","html-has-lang","https://www.johnsonindustries.com/hr","","html","1","<html> element must have a lang attribute","Resolve: <html> element must have a lang attribute. Apply fixes in reusable templates where possible.","Fix any of the following:
+  The <html> element does not have a lang attribute","<html>","https://dequeuniversity.com/rules/axe/4.11/html-has-lang?application=axeAPI"
+"serious","html-has-lang","https://www.johnsonindustries.com/ht","","html","1","<html> element must have a lang attribute","Resolve: <html> element must have a lang attribute. Apply fixes in reusable templates where possible.","Fix any of the following:
+  The <html> element does not have a lang attribute","<html>","https://dequeuniversity.com/rules/axe/4.11/html-has-lang?application=axeAPI"
+"serious","html-has-lang","https://www.johnsonindustries.com/hu","","html","1","<html> element must have a lang attribute","Resolve: <html> element must have a lang attribute. Apply fixes in reusable templates where possible.","Fix any of the following:
+  The <html> element does not have a lang attribute","<html>","https://dequeuniversity.com/rules/axe/4.11/html-has-lang?application=axeAPI"
+"serious","html-has-lang","https://www.johnsonindustries.com/hy","","html","1","<html> element must have a lang attribute","Resolve: <html> element must have a lang attribute. Apply fixes in reusable templates where possible.","Fix any of the following:
+  The <html> element does not have a lang attribute","<html>","https://dequeuniversity.com/rules/axe/4.11/html-has-lang?application=axeAPI"
+"serious","html-has-lang","https://www.johnsonindustries.com/id","","html","1","<html> element must have a lang attribute","Resolve: <html> element must have a lang attribute. Apply fixes in reusable templates where possible.","Fix any of the following:
+  The <html> element does not have a lang attribute","<html>","https://dequeuniversity.com/rules/axe/4.11/html-has-lang?application=axeAPI"
+"serious","html-has-lang","https://www.johnsonindustries.com/is","","html","1","<html> element must have a lang attribute","Resolve: <html> element must have a lang attribute. Apply fixes in reusable templates where possible.","Fix any of the following:
+  The <html> element does not have a lang attribute","<html>","https://dequeuniversity.com/rules/axe/4.11/html-has-lang?application=axeAPI"
+"serious","html-has-lang","https://www.johnsonindustries.com/it","","html","1","<html> element must have a lang attribute","Resolve: <html> element must have a lang attribute. Apply fixes in reusable templates where possible.","Fix any of the following:
+  The <html> element does not have a lang attribute","<html>","https://dequeuniversity.com/rules/axe/4.11/html-has-lang?application=axeAPI"
+"serious","html-has-lang","https://www.johnsonindustries.com/iw","","html","1","<html> element must have a lang attribute","Resolve: <html> element must have a lang attribute. Apply fixes in reusable templates where possible.","Fix any of the following:
+  The <html> element does not have a lang attribute","<html>","https://dequeuniversity.com/rules/axe/4.11/html-has-lang?application=axeAPI"
+"serious","html-has-lang","https://www.johnsonindustries.com/ja","","html","1","<html> element must have a lang attribute","Resolve: <html> element must have a lang attribute. Apply fixes in reusable templates where possible.","Fix any of the following:
+  The <html> element does not have a lang attribute","<html>","https://dequeuniversity.com/rules/axe/4.11/html-has-lang?application=axeAPI"
+"serious","html-has-lang","https://www.johnsonindustries.com/ka","","html","1","<html> element must have a lang attribute","Resolve: <html> element must have a lang attribute. Apply fixes in reusable templates where possible.","Fix any of the following:
+  The <html> element does not have a lang attribute","<html>","https://dequeuniversity.com/rules/axe/4.11/html-has-lang?application=axeAPI"
+"serious","html-has-lang","https://www.johnsonindustries.com/ko","","html","1","<html> element must have a lang attribute","Resolve: <html> element must have a lang attribute. Apply fixes in reusable templates where possible.","Fix any of the following:
+  The <html> element does not have a lang attribute","<html>","https://dequeuniversity.com/rules/axe/4.11/html-has-lang?application=axeAPI"
+"serious","html-has-lang","https://www.johnsonindustries.com/lt","","html","1","<html> element must have a lang attribute","Resolve: <html> element must have a lang attribute. Apply fixes in reusable templates where possible.","Fix any of the following:
+  The <html> element does not have a lang attribute","<html>","https://dequeuniversity.com/rules/axe/4.11/html-has-lang?application=axeAPI"
+"serious","html-has-lang","https://www.johnsonindustries.com/lv","","html","1","<html> element must have a lang attribute","Resolve: <html> element must have a lang attribute. Apply fixes in reusable templates where possible.","Fix any of the following:
+  The <html> element does not have a lang attribute","<html>","https://dequeuniversity.com/rules/axe/4.11/html-has-lang?application=axeAPI"
+"serious","html-has-lang","https://www.johnsonindustries.com/mk","","html","1","<html> element must have a lang attribute","Resolve: <html> element must have a lang attribute. Apply fixes in reusable templates where possible.","Fix any of the following:
+  The <html> element does not have a lang attribute","<html>","https://dequeuniversity.com/rules/axe/4.11/html-has-lang?application=axeAPI"
+"serious","html-has-lang","https://www.johnsonindustries.com/ms","","html","1","<html> element must have a lang attribute","Resolve: <html> element must have a lang attribute. Apply fixes in reusable templates where possible.","Fix any of the following:
+  The <html> element does not have a lang attribute","<html>","https://dequeuniversity.com/rules/axe/4.11/html-has-lang?application=axeAPI"
+"serious","html-has-lang","https://www.johnsonindustries.com/mt","","html","1","<html> element must have a lang attribute","Resolve: <html> element must have a lang attribute. Apply fixes in reusable templates where possible.","Fix any of the following:
+  The <html> element does not have a lang attribute","<html>","https://dequeuniversity.com/rules/axe/4.11/html-has-lang?application=axeAPI"
+"serious","html-has-lang","https://www.johnsonindustries.com/nl","","html","1","<html> element must have a lang attribute","Resolve: <html> element must have a lang attribute. Apply fixes in reusable templates where possible.","Fix any of the following:
+  The <html> element does not have a lang attribute","<html>","https://dequeuniversity.com/rules/axe/4.11/html-has-lang?application=axeAPI"
+"serious","html-has-lang","https://www.johnsonindustries.com/no","","html","1","<html> element must have a lang attribute","Resolve: <html> element must have a lang attribute. Apply fixes in reusable templates where possible.","Fix any of the following:
+  The <html> element does not have a lang attribute","<html>","https://dequeuniversity.com/rules/axe/4.11/html-has-lang?application=axeAPI"
+"serious","html-has-lang","https://www.johnsonindustries.com/pl","","html","1","<html> element must have a lang attribute","Resolve: <html> element must have a lang attribute. Apply fixes in reusable templates where possible.","Fix any of the following:
+  The <html> element does not have a lang attribute","<html>","https://dequeuniversity.com/rules/axe/4.11/html-has-lang?application=axeAPI"
+"serious","html-has-lang","https://www.johnsonindustries.com/ro","","html","1","<html> element must have a lang attribute","Resolve: <html> element must have a lang attribute. Apply fixes in reusable templates where possible.","Fix any of the following:
+  The <html> element does not have a lang attribute","<html>","https://dequeuniversity.com/rules/axe/4.11/html-has-lang?application=axeAPI"
+"serious","html-has-lang","https://www.johnsonindustries.com/ru","","html","1","<html> element must have a lang attribute","Resolve: <html> element must have a lang attribute. Apply fixes in reusable templates where possible.","Fix any of the following:
+  The <html> element does not have a lang attribute","<html>","https://dequeuniversity.com/rules/axe/4.11/html-has-lang?application=axeAPI"
+"serious","html-has-lang","https://www.johnsonindustries.com/sk","","html","1","<html> element must have a lang attribute","Resolve: <html> element must have a lang attribute. Apply fixes in reusable templates where possible.","Fix any of the following:
+  The <html> element does not have a lang attribute","<html>","https://dequeuniversity.com/rules/axe/4.11/html-has-lang?application=axeAPI"
+"serious","html-has-lang","https://www.johnsonindustries.com/sl","","html","1","<html> element must have a lang attribute","Resolve: <html> element must have a lang attribute. Apply fixes in reusable templates where possible.","Fix any of the following:
+  The <html> element does not have a lang attribute","<html>","https://dequeuniversity.com/rules/axe/4.11/html-has-lang?application=axeAPI"
+"serious","html-has-lang","https://www.johnsonindustries.com/sq","","html","1","<html> element must have a lang attribute","Resolve: <html> element must have a lang attribute. Apply fixes in reusable templates where possible.","Fix any of the following:
+  The <html> element does not have a lang attribute","<html>","https://dequeuniversity.com/rules/axe/4.11/html-has-lang?application=axeAPI"
+"serious","html-has-lang","https://www.johnsonindustries.com/sr","","html","1","<html> element must have a lang attribute","Resolve: <html> element must have a lang attribute. Apply fixes in reusable templates where possible.","Fix any of the following:
+  The <html> element does not have a lang attribute","<html>","https://dequeuniversity.com/rules/axe/4.11/html-has-lang?application=axeAPI"
+"serious","html-has-lang","https://www.johnsonindustries.com/sw","","html","1","<html> element must have a lang attribute","Resolve: <html> element must have a lang attribute. Apply fixes in reusable templates where possible.","Fix any of the following:
+  The <html> element does not have a lang attribute","<html>","https://dequeuniversity.com/rules/axe/4.11/html-has-lang?application=axeAPI"
+"serious","html-has-lang","https://www.johnsonindustries.com/tl","","html","1","<html> element must have a lang attribute","Resolve: <html> element must have a lang attribute. Apply fixes in reusable templates where possible.","Fix any of the following:
+  The <html> element does not have a lang attribute","<html>","https://dequeuniversity.com/rules/axe/4.11/html-has-lang?application=axeAPI"
+"serious","html-has-lang","https://www.johnsonindustries.com/zh-CN","","html","1","<html> element must have a lang attribute","Resolve: <html> element must have a lang attribute. Apply fixes in reusable templates where possible.","Fix any of the following:
+  The <html> element does not have a lang attribute","<html>","https://dequeuniversity.com/rules/axe/4.11/html-has-lang?application=axeAPI"
+"serious","html-has-lang","https://www.johnsonindustries.com/zh-TW","","html","1","<html> element must have a lang attribute","Resolve: <html> element must have a lang attribute. Apply fixes in reusable templates where possible.","Fix any of the following:
+  The <html> element does not have a lang attribute","<html>","https://dequeuniversity.com/rules/axe/4.11/html-has-lang?application=axeAPI"
+"serious","link-name","https://www.johnsonindustries.com/","",".tm-totop-scroller","1","Links must have discernible text","Ensure link text is descriptive and unique for repeated link components.","Fix all of the following:
+  Element is in tab order and does not have accessible text
+
+Fix any of the following:
+  Element does not have text that is visible to screen readers
+  aria-label attribute does not exist or is empty
+  aria-labelledby attribute does n...","<a class=""tm-totop-scroller"" data-uk-smooth-scroll="""" href=""#""></a>","https://dequeuniversity.com/rules/axe/4.11/link-name?application=axeAPI"

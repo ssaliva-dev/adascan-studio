@@ -1,0 +1,3122 @@
+{
+  "metadata": {
+    "site": "https://wwe.com/",
+    "origin": "https://wwe.com",
+    "sitemapTried": "https://wwe.com/sitemap.xml",
+    "discoveryMode": "crawl",
+    "standard": "WCAG 2.2 AA",
+    "startedAt": "2026-02-21T01:51:22.082Z",
+    "finishedAt": "2026-02-21T01:52:33.648Z",
+    "maxPages": 50,
+    "concurrency": 3,
+    "effectiveConcurrency": 1,
+    "timeoutMs": 30000,
+    "ignoreRobots": false,
+    "deterministic": true,
+    "findingsFingerprint": "8e34b98fab13363d",
+    "journeyScan": true,
+    "maxStatesPerPage": 3,
+    "automatedCoverageEstimate": 58,
+    "confidencePotentialWithManual": 80,
+    "toolVersions": {
+      "node": "v24.13.0",
+      "playwright": "1.58.2",
+      "axe-core": "4.11.1",
+      "fast-xml-parser": "4.5.3"
+    }
+  },
+  "pages": [
+    {
+      "url": "https://wwe.com/",
+      "title": "WWE News, Results, Photos & Video - Official Site | WWE",
+      "statusCode": 200,
+      "loadMs": 1152,
+      "error": null,
+      "statesScanned": 0,
+      "stateViolations": 0
+    },
+    {
+      "url": "https://www.ticketmaster.com/event/0100635FC1A1BF4B",
+      "title": null,
+      "statusCode": 401,
+      "loadMs": 163,
+      "error": "HTTP 401",
+      "statesScanned": 0,
+      "stateViolations": 0
+    },
+    {
+      "url": "https://www.ticketmaster.com/event/05006366CC7FB75A",
+      "title": null,
+      "statusCode": 401,
+      "loadMs": 166,
+      "error": "HTTP 401",
+      "statesScanned": 0,
+      "stateViolations": 0
+    },
+    {
+      "url": "https://www.ticketmaster.com/event/06006366AE9FD490",
+      "title": null,
+      "statusCode": 401,
+      "loadMs": 178,
+      "error": "HTTP 401",
+      "statesScanned": 0,
+      "stateViolations": 0
+    },
+    {
+      "url": "https://www.ticketmaster.com/event/0D00644CD4BF1019",
+      "title": null,
+      "statusCode": 401,
+      "loadMs": 213,
+      "error": "HTTP 401",
+      "statesScanned": 0,
+      "stateViolations": 0
+    },
+    {
+      "url": "https://www.ticketmaster.com/event/0F0064269FE25BF5",
+      "title": null,
+      "statusCode": 401,
+      "loadMs": 244,
+      "error": "HTTP 401",
+      "statesScanned": 0,
+      "stateViolations": 0
+    },
+    {
+      "url": "https://www.ticketmaster.com/event/0F006426AC886641",
+      "title": null,
+      "statusCode": 401,
+      "loadMs": 184,
+      "error": "HTTP 401",
+      "statesScanned": 0,
+      "stateViolations": 0
+    },
+    {
+      "url": "https://www.ticketmaster.com/event/16006366F3FBBBE2",
+      "title": null,
+      "statusCode": 401,
+      "loadMs": 213,
+      "error": "HTTP 401",
+      "statesScanned": 0,
+      "stateViolations": 0
+    },
+    {
+      "url": "https://www.ticketmaster.com/event/16006396BFD68226",
+      "title": null,
+      "statusCode": 401,
+      "loadMs": 204,
+      "error": "HTTP 401",
+      "statesScanned": 0,
+      "stateViolations": 0
+    },
+    {
+      "url": "https://www.ticketmaster.com/event/19006427D4386610",
+      "title": null,
+      "statusCode": 401,
+      "loadMs": 222,
+      "error": "HTTP 401",
+      "statesScanned": 0,
+      "stateViolations": 0
+    },
+    {
+      "url": "https://www.ticketmaster.com/event/1C006394FEE5F1DD",
+      "title": null,
+      "statusCode": 401,
+      "loadMs": 192,
+      "error": "HTTP 401",
+      "statesScanned": 0,
+      "stateViolations": 0
+    },
+    {
+      "url": "https://www.ticketmaster.com/event/1C00642698666CD6",
+      "title": null,
+      "statusCode": 401,
+      "loadMs": 142,
+      "error": "HTTP 401",
+      "statesScanned": 0,
+      "stateViolations": 0
+    },
+    {
+      "url": "https://www.ticketmaster.com/event/2D006366DDE7FB97",
+      "title": null,
+      "statusCode": 401,
+      "loadMs": 173,
+      "error": "HTTP 401",
+      "statesScanned": 0,
+      "stateViolations": 0
+    },
+    {
+      "url": "https://www.ticketmaster.com/event/3A006379CB1496C4",
+      "title": null,
+      "statusCode": 401,
+      "loadMs": 175,
+      "error": "HTTP 401",
+      "statesScanned": 0,
+      "stateViolations": 0
+    },
+    {
+      "url": "https://www.wwe.com/",
+      "title": "WWE News, Results, Photos & Video - Official Site | WWE",
+      "statusCode": 200,
+      "loadMs": 429,
+      "error": null,
+      "statesScanned": 0,
+      "stateViolations": 0
+    },
+    {
+      "url": "https://www.wwe.com/article/first-ever-wwe-premium-live-event-in-italy-confirmed-for-sunday-may-31",
+      "title": "WWE announces Clash in Italy headed to Turin on Sunday, May 31 | WWE",
+      "statusCode": 200,
+      "loadMs": 403,
+      "error": null,
+      "statesScanned": 0,
+      "stateViolations": 0
+    },
+    {
+      "url": "https://www.wwe.com/article/where-to-watch-raw-smackdown-nxt-ple-netflix-usa-cw-peacock",
+      "title": "Where to Watch WWE Premium Live Events, Raw, SmackDown, NXT and more | WWE",
+      "statusCode": 200,
+      "loadMs": 394,
+      "error": null,
+      "statesScanned": 0,
+      "stateViolations": 0
+    },
+    {
+      "url": "https://www.wwe.com/article/wwe-elimination-chamber-store-takes-over-chicago",
+      "title": "The WWE Elimination Chamber Store returns to Chicago Feb. 26-March 1 | WWE",
+      "statusCode": 200,
+      "loadMs": 1028,
+      "error": null,
+      "statesScanned": 0,
+      "stateViolations": 0
+    },
+    {
+      "url": "https://www.wwe.com/article/wwe-upcoming-events",
+      "title": "What to watch on WWE this week | WWE",
+      "statusCode": 200,
+      "loadMs": 401,
+      "error": null,
+      "statesScanned": 0,
+      "stateViolations": 0
+    },
+    {
+      "url": "https://www.wwe.com/ec2026",
+      "title": null,
+      "statusCode": 200,
+      "loadMs": 322,
+      "error": null,
+      "statesScanned": 0,
+      "stateViolations": 0
+    },
+    {
+      "url": "https://www.wwe.com/event/aaa-lucha-libre-worldwide",
+      "title": "AAA Lucha Libre Worldwide | WWE",
+      "statusCode": 200,
+      "loadMs": 416,
+      "error": null,
+      "statesScanned": 0,
+      "stateViolations": 0
+    },
+    {
+      "url": "https://www.wwe.com/event/aaa-on-fox",
+      "title": "AAA Lucha Libre Worldwide | WWE",
+      "statusCode": 200,
+      "loadMs": 408,
+      "error": null,
+      "statesScanned": 0,
+      "stateViolations": 0
+    },
+    {
+      "url": "https://www.wwe.com/event/aaa-on-fox-0",
+      "title": "AAA Lucha Libre Worldwide | WWE",
+      "statusCode": 200,
+      "loadMs": 375,
+      "error": null,
+      "statesScanned": 0,
+      "stateViolations": 0
+    },
+    {
+      "url": "https://www.wwe.com/event/backlash-tampa",
+      "title": "Backlash Tampa | WWE",
+      "statusCode": 200,
+      "loadMs": 365,
+      "error": null,
+      "statesScanned": 0,
+      "stateViolations": 0
+    },
+    {
+      "url": "https://www.wwe.com/event/clash-in-italy",
+      "title": "Clash in Italy | WWE",
+      "statusCode": 200,
+      "loadMs": 448,
+      "error": null,
+      "statesScanned": 0,
+      "stateViolations": 0
+    },
+    {
+      "url": "https://www.wwe.com/event/elimination-chamber-chicago",
+      "title": "Elimination Chamber Chicago | WWE",
+      "statusCode": 200,
+      "loadMs": 427,
+      "error": null,
+      "statesScanned": 0,
+      "stateViolations": 0
+    },
+    {
+      "url": "https://www.wwe.com/event/european-summer-tour",
+      "title": "European Summer Tour | WWE",
+      "statusCode": 200,
+      "loadMs": 494,
+      "error": null,
+      "statesScanned": 0,
+      "stateViolations": 0
+    },
+    {
+      "url": "https://www.wwe.com/event/european-summer-tour-0",
+      "title": "European Summer Tour | WWE",
+      "statusCode": 200,
+      "loadMs": 453,
+      "error": null,
+      "statesScanned": 0,
+      "stateViolations": 0
+    },
+    {
+      "url": "https://www.wwe.com/event/european-summer-tour-1",
+      "title": "European Summer Tour | WWE",
+      "statusCode": 200,
+      "loadMs": 436,
+      "error": null,
+      "statesScanned": 0,
+      "stateViolations": 0
+    },
+    {
+      "url": "https://www.wwe.com/event/european-summer-tour-2",
+      "title": "European Summer Tour | WWE",
+      "statusCode": 200,
+      "loadMs": 393,
+      "error": null,
+      "statesScanned": 0,
+      "stateViolations": 0
+    },
+    {
+      "url": "https://www.wwe.com/event/european-summer-tour-3",
+      "title": "European Summer Tour | WWE",
+      "statusCode": 200,
+      "loadMs": 374,
+      "error": null,
+      "statesScanned": 0,
+      "stateViolations": 0
+    },
+    {
+      "url": "https://www.wwe.com/event/friday-night-smackdown-43",
+      "title": "Friday Night SmackDown | WWE",
+      "statusCode": 200,
+      "loadMs": 427,
+      "error": null,
+      "statesScanned": 0,
+      "stateViolations": 0
+    },
+    {
+      "url": "https://www.wwe.com/event/friday-night-smackdown-44",
+      "title": "Friday Night SmackDown | WWE",
+      "statusCode": 200,
+      "loadMs": 434,
+      "error": null,
+      "statesScanned": 0,
+      "stateViolations": 0
+    },
+    {
+      "url": "https://www.wwe.com/event/friday-night-smackdown-48",
+      "title": "Friday Night SmackDown | WWE",
+      "statusCode": 200,
+      "loadMs": 427,
+      "error": null,
+      "statesScanned": 0,
+      "stateViolations": 0
+    },
+    {
+      "url": "https://www.wwe.com/event/friday-night-smackdown-49",
+      "title": "Friday Night SmackDown | WWE",
+      "statusCode": 200,
+      "loadMs": 423,
+      "error": null,
+      "statesScanned": 0,
+      "stateViolations": 0
+    },
+    {
+      "url": "https://www.wwe.com/event/friday-night-smackdown-50",
+      "title": "Friday Night SmackDown | WWE",
+      "statusCode": 200,
+      "loadMs": 422,
+      "error": null,
+      "statesScanned": 0,
+      "stateViolations": 0
+    },
+    {
+      "url": "https://www.wwe.com/event/friday-night-smackdown-51",
+      "title": "Friday Night SmackDown | WWE",
+      "statusCode": 200,
+      "loadMs": 511,
+      "error": null,
+      "statesScanned": 0,
+      "stateViolations": 0
+    },
+    {
+      "url": "https://www.wwe.com/event/friday-night-smackdown-53",
+      "title": "Friday Night SmackDown | WWE",
+      "statusCode": 200,
+      "loadMs": 490,
+      "error": null,
+      "statesScanned": 0,
+      "stateViolations": 0
+    },
+    {
+      "url": "https://www.wwe.com/event/friday-night-smackdown-55",
+      "title": "Friday Night SmackDown | WWE",
+      "statusCode": 200,
+      "loadMs": 425,
+      "error": null,
+      "statesScanned": 0,
+      "stateViolations": 0
+    },
+    {
+      "url": "https://www.wwe.com/event/friday-night-smackdown-62",
+      "title": "Friday Night SmackDown | WWE",
+      "statusCode": 200,
+      "loadMs": 392,
+      "error": null,
+      "statesScanned": 0,
+      "stateViolations": 0
+    },
+    {
+      "url": "https://www.wwe.com/event/friday-night-smackdown-63",
+      "title": "Friday Night SmackDown | WWE",
+      "statusCode": 200,
+      "loadMs": 375,
+      "error": null,
+      "statesScanned": 0,
+      "stateViolations": 0
+    },
+    {
+      "url": "https://www.wwe.com/event/monday-night-raw-22",
+      "title": "Monday Night RAW | WWE",
+      "statusCode": 200,
+      "loadMs": 436,
+      "error": null,
+      "statesScanned": 0,
+      "stateViolations": 0
+    },
+    {
+      "url": "https://www.wwe.com/event/monday-night-raw-29",
+      "title": "Monday Night RAW | WWE",
+      "statusCode": 200,
+      "loadMs": 432,
+      "error": null,
+      "statesScanned": 0,
+      "stateViolations": 0
+    },
+    {
+      "url": "https://www.wwe.com/event/monday-night-raw-37",
+      "title": "Monday Night RAW | WWE",
+      "statusCode": 200,
+      "loadMs": 426,
+      "error": null,
+      "statesScanned": 0,
+      "stateViolations": 0
+    },
+    {
+      "url": "https://www.wwe.com/event/monday-night-raw-42",
+      "title": "Monday Night RAW | WWE",
+      "statusCode": 200,
+      "loadMs": 439,
+      "error": null,
+      "statesScanned": 0,
+      "stateViolations": 0
+    },
+    {
+      "url": "https://www.wwe.com/event/monday-night-raw-45",
+      "title": "Monday Night RAW | WWE",
+      "statusCode": 200,
+      "loadMs": 424,
+      "error": null,
+      "statesScanned": 0,
+      "stateViolations": 0
+    },
+    {
+      "url": "https://www.wwe.com/event/monday-night-raw-46",
+      "title": "Monday Night RAW | WWE",
+      "statusCode": 200,
+      "loadMs": 391,
+      "error": null,
+      "statesScanned": 0,
+      "stateViolations": 0
+    },
+    {
+      "url": "https://www.wwe.com/event/monday-night-raw-48",
+      "title": "Monday Night RAW | WWE",
+      "statusCode": 200,
+      "loadMs": 378,
+      "error": null,
+      "statesScanned": 0,
+      "stateViolations": 0
+    },
+    {
+      "url": "https://www.wwe.com/event/monday-night-raw-49",
+      "title": "Monday Night RAW | WWE",
+      "statusCode": 200,
+      "loadMs": 442,
+      "error": null,
+      "statesScanned": 0,
+      "stateViolations": 0
+    },
+    {
+      "url": "https://www.wwe.com/events",
+      "title": "WWE Tickets | WWE Live Event Results | WWE",
+      "statusCode": 200,
+      "loadMs": 865,
+      "error": null,
+      "statesScanned": 0,
+      "stateViolations": 0
+    }
+  ],
+  "violations": [
+    {
+      "url": "https://www.wwe.com/event/aaa-lucha-libre-worldwide",
+      "ruleId": "color-contrast",
+      "impact": "serious",
+      "help": "Elements must meet minimum color contrast ratio thresholds",
+      "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.11/color-contrast?application=axeAPI",
+      "tags": [
+        "act",
+        "cat.color",
+        "en-301-549",
+        "en-9.1.4.3",
+        "rgaa-3.2.1",
+        "rgaav4",
+        "tt13.c",
+        "ttv5",
+        "wcag143",
+        "wcag2aa"
+      ],
+      "nodes": [
+        {
+          "target": [
+            ".no-featured-info"
+          ],
+          "html": "<h2 class=\"no-featured-info\">Featured Superstar information for this event is not yet available.</h2>",
+          "failureSummary": "Fix any of the following: Element has insufficient color contrast of 2.4 (foreground color: #a2a8ab, background color: #ffffff, font size: 19.5pt (26px), font weight: normal). Expected contrast ratio of 3:1",
+          "impact": "serious"
+        }
+      ]
+    },
+    {
+      "url": "https://www.wwe.com/event/aaa-on-fox-0",
+      "ruleId": "color-contrast",
+      "impact": "serious",
+      "help": "Elements must meet minimum color contrast ratio thresholds",
+      "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.11/color-contrast?application=axeAPI",
+      "tags": [
+        "act",
+        "cat.color",
+        "en-301-549",
+        "en-9.1.4.3",
+        "rgaa-3.2.1",
+        "rgaav4",
+        "tt13.c",
+        "ttv5",
+        "wcag143",
+        "wcag2aa"
+      ],
+      "nodes": [
+        {
+          "target": [
+            ".no-featured-info"
+          ],
+          "html": "<h2 class=\"no-featured-info\">Featured Superstar information for this event is not yet available.</h2>",
+          "failureSummary": "Fix any of the following: Element has insufficient color contrast of 2.4 (foreground color: #a2a8ab, background color: #ffffff, font size: 19.5pt (26px), font weight: normal). Expected contrast ratio of 3:1",
+          "impact": "serious"
+        }
+      ]
+    },
+    {
+      "url": "https://www.wwe.com/event/aaa-on-fox",
+      "ruleId": "color-contrast",
+      "impact": "serious",
+      "help": "Elements must meet minimum color contrast ratio thresholds",
+      "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.11/color-contrast?application=axeAPI",
+      "tags": [
+        "act",
+        "cat.color",
+        "en-301-549",
+        "en-9.1.4.3",
+        "rgaa-3.2.1",
+        "rgaav4",
+        "tt13.c",
+        "ttv5",
+        "wcag143",
+        "wcag2aa"
+      ],
+      "nodes": [
+        {
+          "target": [
+            ".no-featured-info"
+          ],
+          "html": "<h2 class=\"no-featured-info\">Featured Superstar information for this event is not yet available.</h2>",
+          "failureSummary": "Fix any of the following: Element has insufficient color contrast of 2.4 (foreground color: #a2a8ab, background color: #ffffff, font size: 19.5pt (26px), font weight: normal). Expected contrast ratio of 3:1",
+          "impact": "serious"
+        }
+      ]
+    },
+    {
+      "url": "https://www.wwe.com/event/backlash-tampa",
+      "ruleId": "color-contrast",
+      "impact": "serious",
+      "help": "Elements must meet minimum color contrast ratio thresholds",
+      "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.11/color-contrast?application=axeAPI",
+      "tags": [
+        "act",
+        "cat.color",
+        "en-301-549",
+        "en-9.1.4.3",
+        "rgaa-3.2.1",
+        "rgaav4",
+        "tt13.c",
+        "ttv5",
+        "wcag143",
+        "wcag2aa"
+      ],
+      "nodes": [
+        {
+          "target": [
+            ".no-featured-info"
+          ],
+          "html": "<h2 class=\"no-featured-info\">Featured Superstar information for this event is not yet available.</h2>",
+          "failureSummary": "Fix any of the following: Element has insufficient color contrast of 2.4 (foreground color: #a2a8ab, background color: #ffffff, font size: 19.5pt (26px), font weight: normal). Expected contrast ratio of 3:1",
+          "impact": "serious"
+        }
+      ]
+    },
+    {
+      "url": "https://www.wwe.com/event/clash-in-italy",
+      "ruleId": "color-contrast",
+      "impact": "serious",
+      "help": "Elements must meet minimum color contrast ratio thresholds",
+      "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.11/color-contrast?application=axeAPI",
+      "tags": [
+        "act",
+        "cat.color",
+        "en-301-549",
+        "en-9.1.4.3",
+        "rgaa-3.2.1",
+        "rgaav4",
+        "tt13.c",
+        "ttv5",
+        "wcag143",
+        "wcag2aa"
+      ],
+      "nodes": [
+        {
+          "target": [
+            ".no-featured-info"
+          ],
+          "html": "<h2 class=\"no-featured-info\">Featured Superstar information for this event is not yet available.</h2>",
+          "failureSummary": "Fix any of the following: Element has insufficient color contrast of 2.4 (foreground color: #a2a8ab, background color: #ffffff, font size: 19.5pt (26px), font weight: normal). Expected contrast ratio of 3:1",
+          "impact": "serious"
+        }
+      ]
+    },
+    {
+      "url": "https://www.wwe.com/event/elimination-chamber-chicago",
+      "ruleId": "color-contrast",
+      "impact": "serious",
+      "help": "Elements must meet minimum color contrast ratio thresholds",
+      "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.11/color-contrast?application=axeAPI",
+      "tags": [
+        "act",
+        "cat.color",
+        "en-301-549",
+        "en-9.1.4.3",
+        "rgaa-3.2.1",
+        "rgaav4",
+        "tt13.c",
+        "ttv5",
+        "wcag143",
+        "wcag2aa"
+      ],
+      "nodes": [
+        {
+          "target": [
+            ".events--featured-superstars-wrapper > h2"
+          ],
+          "html": "<h2>Featured Superstars</h2>",
+          "failureSummary": "Fix any of the following: Element has insufficient color contrast of 2.4 (foreground color: #a2a8ab, background color: #ffffff, font size: 19.5pt (26px), font weight: normal). Expected contrast ratio of 3:1",
+          "impact": "serious"
+        }
+      ]
+    },
+    {
+      "url": "https://www.wwe.com/event/european-summer-tour-0",
+      "ruleId": "color-contrast",
+      "impact": "serious",
+      "help": "Elements must meet minimum color contrast ratio thresholds",
+      "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.11/color-contrast?application=axeAPI",
+      "tags": [
+        "act",
+        "cat.color",
+        "en-301-549",
+        "en-9.1.4.3",
+        "rgaa-3.2.1",
+        "rgaav4",
+        "tt13.c",
+        "ttv5",
+        "wcag143",
+        "wcag2aa"
+      ],
+      "nodes": [
+        {
+          "target": [
+            ".no-featured-info"
+          ],
+          "html": "<h2 class=\"no-featured-info\">Featured Superstar information for this event is not yet available.</h2>",
+          "failureSummary": "Fix any of the following: Element has insufficient color contrast of 2.4 (foreground color: #a2a8ab, background color: #ffffff, font size: 19.5pt (26px), font weight: normal). Expected contrast ratio of 3:1",
+          "impact": "serious"
+        }
+      ]
+    },
+    {
+      "url": "https://www.wwe.com/event/european-summer-tour-1",
+      "ruleId": "color-contrast",
+      "impact": "serious",
+      "help": "Elements must meet minimum color contrast ratio thresholds",
+      "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.11/color-contrast?application=axeAPI",
+      "tags": [
+        "act",
+        "cat.color",
+        "en-301-549",
+        "en-9.1.4.3",
+        "rgaa-3.2.1",
+        "rgaav4",
+        "tt13.c",
+        "ttv5",
+        "wcag143",
+        "wcag2aa"
+      ],
+      "nodes": [
+        {
+          "target": [
+            ".no-featured-info"
+          ],
+          "html": "<h2 class=\"no-featured-info\">Featured Superstar information for this event is not yet available.</h2>",
+          "failureSummary": "Fix any of the following: Element has insufficient color contrast of 2.4 (foreground color: #a2a8ab, background color: #ffffff, font size: 19.5pt (26px), font weight: normal). Expected contrast ratio of 3:1",
+          "impact": "serious"
+        }
+      ]
+    },
+    {
+      "url": "https://www.wwe.com/event/european-summer-tour-2",
+      "ruleId": "color-contrast",
+      "impact": "serious",
+      "help": "Elements must meet minimum color contrast ratio thresholds",
+      "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.11/color-contrast?application=axeAPI",
+      "tags": [
+        "act",
+        "cat.color",
+        "en-301-549",
+        "en-9.1.4.3",
+        "rgaa-3.2.1",
+        "rgaav4",
+        "tt13.c",
+        "ttv5",
+        "wcag143",
+        "wcag2aa"
+      ],
+      "nodes": [
+        {
+          "target": [
+            ".no-featured-info"
+          ],
+          "html": "<h2 class=\"no-featured-info\">Featured Superstar information for this event is not yet available.</h2>",
+          "failureSummary": "Fix any of the following: Element has insufficient color contrast of 2.4 (foreground color: #a2a8ab, background color: #ffffff, font size: 19.5pt (26px), font weight: normal). Expected contrast ratio of 3:1",
+          "impact": "serious"
+        }
+      ]
+    },
+    {
+      "url": "https://www.wwe.com/event/european-summer-tour-3",
+      "ruleId": "color-contrast",
+      "impact": "serious",
+      "help": "Elements must meet minimum color contrast ratio thresholds",
+      "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.11/color-contrast?application=axeAPI",
+      "tags": [
+        "act",
+        "cat.color",
+        "en-301-549",
+        "en-9.1.4.3",
+        "rgaa-3.2.1",
+        "rgaav4",
+        "tt13.c",
+        "ttv5",
+        "wcag143",
+        "wcag2aa"
+      ],
+      "nodes": [
+        {
+          "target": [
+            ".no-featured-info"
+          ],
+          "html": "<h2 class=\"no-featured-info\">Featured Superstar information for this event is not yet available.</h2>",
+          "failureSummary": "Fix any of the following: Element has insufficient color contrast of 2.4 (foreground color: #a2a8ab, background color: #ffffff, font size: 19.5pt (26px), font weight: normal). Expected contrast ratio of 3:1",
+          "impact": "serious"
+        }
+      ]
+    },
+    {
+      "url": "https://www.wwe.com/event/european-summer-tour",
+      "ruleId": "color-contrast",
+      "impact": "serious",
+      "help": "Elements must meet minimum color contrast ratio thresholds",
+      "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.11/color-contrast?application=axeAPI",
+      "tags": [
+        "act",
+        "cat.color",
+        "en-301-549",
+        "en-9.1.4.3",
+        "rgaa-3.2.1",
+        "rgaav4",
+        "tt13.c",
+        "ttv5",
+        "wcag143",
+        "wcag2aa"
+      ],
+      "nodes": [
+        {
+          "target": [
+            ".no-featured-info"
+          ],
+          "html": "<h2 class=\"no-featured-info\">Featured Superstar information for this event is not yet available.</h2>",
+          "failureSummary": "Fix any of the following: Element has insufficient color contrast of 2.4 (foreground color: #a2a8ab, background color: #ffffff, font size: 19.5pt (26px), font weight: normal). Expected contrast ratio of 3:1",
+          "impact": "serious"
+        }
+      ]
+    },
+    {
+      "url": "https://www.wwe.com/event/friday-night-smackdown-43",
+      "ruleId": "color-contrast",
+      "impact": "serious",
+      "help": "Elements must meet minimum color contrast ratio thresholds",
+      "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.11/color-contrast?application=axeAPI",
+      "tags": [
+        "act",
+        "cat.color",
+        "en-301-549",
+        "en-9.1.4.3",
+        "rgaa-3.2.1",
+        "rgaav4",
+        "tt13.c",
+        "ttv5",
+        "wcag143",
+        "wcag2aa"
+      ],
+      "nodes": [
+        {
+          "target": [
+            ".events--featured-superstars-wrapper > h2"
+          ],
+          "html": "<h2>Featured Superstars</h2>",
+          "failureSummary": "Fix any of the following: Element has insufficient color contrast of 2.4 (foreground color: #a2a8ab, background color: #ffffff, font size: 19.5pt (26px), font weight: normal). Expected contrast ratio of 3:1",
+          "impact": "serious"
+        }
+      ]
+    },
+    {
+      "url": "https://www.wwe.com/event/friday-night-smackdown-44",
+      "ruleId": "color-contrast",
+      "impact": "serious",
+      "help": "Elements must meet minimum color contrast ratio thresholds",
+      "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.11/color-contrast?application=axeAPI",
+      "tags": [
+        "act",
+        "cat.color",
+        "en-301-549",
+        "en-9.1.4.3",
+        "rgaa-3.2.1",
+        "rgaav4",
+        "tt13.c",
+        "ttv5",
+        "wcag143",
+        "wcag2aa"
+      ],
+      "nodes": [
+        {
+          "target": [
+            ".events--featured-superstars-wrapper > h2"
+          ],
+          "html": "<h2>Featured Superstars</h2>",
+          "failureSummary": "Fix any of the following: Element has insufficient color contrast of 2.4 (foreground color: #a2a8ab, background color: #ffffff, font size: 19.5pt (26px), font weight: normal). Expected contrast ratio of 3:1",
+          "impact": "serious"
+        }
+      ]
+    },
+    {
+      "url": "https://www.wwe.com/event/friday-night-smackdown-48",
+      "ruleId": "color-contrast",
+      "impact": "serious",
+      "help": "Elements must meet minimum color contrast ratio thresholds",
+      "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.11/color-contrast?application=axeAPI",
+      "tags": [
+        "act",
+        "cat.color",
+        "en-301-549",
+        "en-9.1.4.3",
+        "rgaa-3.2.1",
+        "rgaav4",
+        "tt13.c",
+        "ttv5",
+        "wcag143",
+        "wcag2aa"
+      ],
+      "nodes": [
+        {
+          "target": [
+            ".events--featured-superstars-wrapper > h2"
+          ],
+          "html": "<h2>Featured Superstars</h2>",
+          "failureSummary": "Fix any of the following: Element has insufficient color contrast of 2.4 (foreground color: #a2a8ab, background color: #ffffff, font size: 19.5pt (26px), font weight: normal). Expected contrast ratio of 3:1",
+          "impact": "serious"
+        }
+      ]
+    },
+    {
+      "url": "https://www.wwe.com/event/friday-night-smackdown-49",
+      "ruleId": "color-contrast",
+      "impact": "serious",
+      "help": "Elements must meet minimum color contrast ratio thresholds",
+      "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.11/color-contrast?application=axeAPI",
+      "tags": [
+        "act",
+        "cat.color",
+        "en-301-549",
+        "en-9.1.4.3",
+        "rgaa-3.2.1",
+        "rgaav4",
+        "tt13.c",
+        "ttv5",
+        "wcag143",
+        "wcag2aa"
+      ],
+      "nodes": [
+        {
+          "target": [
+            ".events--featured-superstars-wrapper > h2"
+          ],
+          "html": "<h2>Featured Superstars</h2>",
+          "failureSummary": "Fix any of the following: Element has insufficient color contrast of 2.4 (foreground color: #a2a8ab, background color: #ffffff, font size: 19.5pt (26px), font weight: normal). Expected contrast ratio of 3:1",
+          "impact": "serious"
+        }
+      ]
+    },
+    {
+      "url": "https://www.wwe.com/event/friday-night-smackdown-50",
+      "ruleId": "color-contrast",
+      "impact": "serious",
+      "help": "Elements must meet minimum color contrast ratio thresholds",
+      "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.11/color-contrast?application=axeAPI",
+      "tags": [
+        "act",
+        "cat.color",
+        "en-301-549",
+        "en-9.1.4.3",
+        "rgaa-3.2.1",
+        "rgaav4",
+        "tt13.c",
+        "ttv5",
+        "wcag143",
+        "wcag2aa"
+      ],
+      "nodes": [
+        {
+          "target": [
+            ".events--featured-superstars-wrapper > h2"
+          ],
+          "html": "<h2>Featured Superstars</h2>",
+          "failureSummary": "Fix any of the following: Element has insufficient color contrast of 2.4 (foreground color: #a2a8ab, background color: #ffffff, font size: 19.5pt (26px), font weight: normal). Expected contrast ratio of 3:1",
+          "impact": "serious"
+        }
+      ]
+    },
+    {
+      "url": "https://www.wwe.com/event/friday-night-smackdown-51",
+      "ruleId": "color-contrast",
+      "impact": "serious",
+      "help": "Elements must meet minimum color contrast ratio thresholds",
+      "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.11/color-contrast?application=axeAPI",
+      "tags": [
+        "act",
+        "cat.color",
+        "en-301-549",
+        "en-9.1.4.3",
+        "rgaa-3.2.1",
+        "rgaav4",
+        "tt13.c",
+        "ttv5",
+        "wcag143",
+        "wcag2aa"
+      ],
+      "nodes": [
+        {
+          "target": [
+            ".events--featured-superstars-wrapper > h2"
+          ],
+          "html": "<h2>Featured Superstars</h2>",
+          "failureSummary": "Fix any of the following: Element has insufficient color contrast of 2.4 (foreground color: #a2a8ab, background color: #ffffff, font size: 19.5pt (26px), font weight: normal). Expected contrast ratio of 3:1",
+          "impact": "serious"
+        }
+      ]
+    },
+    {
+      "url": "https://www.wwe.com/event/friday-night-smackdown-53",
+      "ruleId": "color-contrast",
+      "impact": "serious",
+      "help": "Elements must meet minimum color contrast ratio thresholds",
+      "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.11/color-contrast?application=axeAPI",
+      "tags": [
+        "act",
+        "cat.color",
+        "en-301-549",
+        "en-9.1.4.3",
+        "rgaa-3.2.1",
+        "rgaav4",
+        "tt13.c",
+        "ttv5",
+        "wcag143",
+        "wcag2aa"
+      ],
+      "nodes": [
+        {
+          "target": [
+            ".events--featured-superstars-wrapper > h2"
+          ],
+          "html": "<h2>Featured Superstars</h2>",
+          "failureSummary": "Fix any of the following: Element has insufficient color contrast of 2.4 (foreground color: #a2a8ab, background color: #ffffff, font size: 19.5pt (26px), font weight: normal). Expected contrast ratio of 3:1",
+          "impact": "serious"
+        }
+      ]
+    },
+    {
+      "url": "https://www.wwe.com/event/friday-night-smackdown-55",
+      "ruleId": "color-contrast",
+      "impact": "serious",
+      "help": "Elements must meet minimum color contrast ratio thresholds",
+      "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.11/color-contrast?application=axeAPI",
+      "tags": [
+        "act",
+        "cat.color",
+        "en-301-549",
+        "en-9.1.4.3",
+        "rgaa-3.2.1",
+        "rgaav4",
+        "tt13.c",
+        "ttv5",
+        "wcag143",
+        "wcag2aa"
+      ],
+      "nodes": [
+        {
+          "target": [
+            ".events--featured-superstars-wrapper > h2"
+          ],
+          "html": "<h2>Featured Superstars</h2>",
+          "failureSummary": "Fix any of the following: Element has insufficient color contrast of 2.4 (foreground color: #a2a8ab, background color: #ffffff, font size: 19.5pt (26px), font weight: normal). Expected contrast ratio of 3:1",
+          "impact": "serious"
+        }
+      ]
+    },
+    {
+      "url": "https://www.wwe.com/event/friday-night-smackdown-62",
+      "ruleId": "color-contrast",
+      "impact": "serious",
+      "help": "Elements must meet minimum color contrast ratio thresholds",
+      "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.11/color-contrast?application=axeAPI",
+      "tags": [
+        "act",
+        "cat.color",
+        "en-301-549",
+        "en-9.1.4.3",
+        "rgaa-3.2.1",
+        "rgaav4",
+        "tt13.c",
+        "ttv5",
+        "wcag143",
+        "wcag2aa"
+      ],
+      "nodes": [
+        {
+          "target": [
+            ".no-featured-info"
+          ],
+          "html": "<h2 class=\"no-featured-info\">Featured Superstar information for this event is not yet available.</h2>",
+          "failureSummary": "Fix any of the following: Element has insufficient color contrast of 2.4 (foreground color: #a2a8ab, background color: #ffffff, font size: 19.5pt (26px), font weight: normal). Expected contrast ratio of 3:1",
+          "impact": "serious"
+        }
+      ]
+    },
+    {
+      "url": "https://www.wwe.com/event/friday-night-smackdown-63",
+      "ruleId": "color-contrast",
+      "impact": "serious",
+      "help": "Elements must meet minimum color contrast ratio thresholds",
+      "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.11/color-contrast?application=axeAPI",
+      "tags": [
+        "act",
+        "cat.color",
+        "en-301-549",
+        "en-9.1.4.3",
+        "rgaa-3.2.1",
+        "rgaav4",
+        "tt13.c",
+        "ttv5",
+        "wcag143",
+        "wcag2aa"
+      ],
+      "nodes": [
+        {
+          "target": [
+            ".no-featured-info"
+          ],
+          "html": "<h2 class=\"no-featured-info\">Featured Superstar information for this event is not yet available.</h2>",
+          "failureSummary": "Fix any of the following: Element has insufficient color contrast of 2.4 (foreground color: #a2a8ab, background color: #ffffff, font size: 19.5pt (26px), font weight: normal). Expected contrast ratio of 3:1",
+          "impact": "serious"
+        }
+      ]
+    },
+    {
+      "url": "https://www.wwe.com/event/monday-night-raw-22",
+      "ruleId": "color-contrast",
+      "impact": "serious",
+      "help": "Elements must meet minimum color contrast ratio thresholds",
+      "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.11/color-contrast?application=axeAPI",
+      "tags": [
+        "act",
+        "cat.color",
+        "en-301-549",
+        "en-9.1.4.3",
+        "rgaa-3.2.1",
+        "rgaav4",
+        "tt13.c",
+        "ttv5",
+        "wcag143",
+        "wcag2aa"
+      ],
+      "nodes": [
+        {
+          "target": [
+            ".events--featured-superstars-wrapper > h2"
+          ],
+          "html": "<h2>Featured Superstars</h2>",
+          "failureSummary": "Fix any of the following: Element has insufficient color contrast of 2.4 (foreground color: #a2a8ab, background color: #ffffff, font size: 19.5pt (26px), font weight: normal). Expected contrast ratio of 3:1",
+          "impact": "serious"
+        }
+      ]
+    },
+    {
+      "url": "https://www.wwe.com/event/monday-night-raw-29",
+      "ruleId": "color-contrast",
+      "impact": "serious",
+      "help": "Elements must meet minimum color contrast ratio thresholds",
+      "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.11/color-contrast?application=axeAPI",
+      "tags": [
+        "act",
+        "cat.color",
+        "en-301-549",
+        "en-9.1.4.3",
+        "rgaa-3.2.1",
+        "rgaav4",
+        "tt13.c",
+        "ttv5",
+        "wcag143",
+        "wcag2aa"
+      ],
+      "nodes": [
+        {
+          "target": [
+            ".events--featured-superstars-wrapper > h2"
+          ],
+          "html": "<h2>Featured Superstars</h2>",
+          "failureSummary": "Fix any of the following: Element has insufficient color contrast of 2.4 (foreground color: #a2a8ab, background color: #ffffff, font size: 19.5pt (26px), font weight: normal). Expected contrast ratio of 3:1",
+          "impact": "serious"
+        }
+      ]
+    },
+    {
+      "url": "https://www.wwe.com/event/monday-night-raw-37",
+      "ruleId": "color-contrast",
+      "impact": "serious",
+      "help": "Elements must meet minimum color contrast ratio thresholds",
+      "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.11/color-contrast?application=axeAPI",
+      "tags": [
+        "act",
+        "cat.color",
+        "en-301-549",
+        "en-9.1.4.3",
+        "rgaa-3.2.1",
+        "rgaav4",
+        "tt13.c",
+        "ttv5",
+        "wcag143",
+        "wcag2aa"
+      ],
+      "nodes": [
+        {
+          "target": [
+            ".events--featured-superstars-wrapper > h2"
+          ],
+          "html": "<h2>Featured Superstars</h2>",
+          "failureSummary": "Fix any of the following: Element has insufficient color contrast of 2.4 (foreground color: #a2a8ab, background color: #ffffff, font size: 19.5pt (26px), font weight: normal). Expected contrast ratio of 3:1",
+          "impact": "serious"
+        }
+      ]
+    },
+    {
+      "url": "https://www.wwe.com/event/monday-night-raw-42",
+      "ruleId": "color-contrast",
+      "impact": "serious",
+      "help": "Elements must meet minimum color contrast ratio thresholds",
+      "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.11/color-contrast?application=axeAPI",
+      "tags": [
+        "act",
+        "cat.color",
+        "en-301-549",
+        "en-9.1.4.3",
+        "rgaa-3.2.1",
+        "rgaav4",
+        "tt13.c",
+        "ttv5",
+        "wcag143",
+        "wcag2aa"
+      ],
+      "nodes": [
+        {
+          "target": [
+            ".events--featured-superstars-wrapper > h2"
+          ],
+          "html": "<h2>Featured Superstars</h2>",
+          "failureSummary": "Fix any of the following: Element has insufficient color contrast of 2.4 (foreground color: #a2a8ab, background color: #ffffff, font size: 19.5pt (26px), font weight: normal). Expected contrast ratio of 3:1",
+          "impact": "serious"
+        }
+      ]
+    },
+    {
+      "url": "https://www.wwe.com/event/monday-night-raw-45",
+      "ruleId": "color-contrast",
+      "impact": "serious",
+      "help": "Elements must meet minimum color contrast ratio thresholds",
+      "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.11/color-contrast?application=axeAPI",
+      "tags": [
+        "act",
+        "cat.color",
+        "en-301-549",
+        "en-9.1.4.3",
+        "rgaa-3.2.1",
+        "rgaav4",
+        "tt13.c",
+        "ttv5",
+        "wcag143",
+        "wcag2aa"
+      ],
+      "nodes": [
+        {
+          "target": [
+            ".events--featured-superstars-wrapper > h2"
+          ],
+          "html": "<h2>Featured Superstars</h2>",
+          "failureSummary": "Fix any of the following: Element has insufficient color contrast of 2.4 (foreground color: #a2a8ab, background color: #ffffff, font size: 19.5pt (26px), font weight: normal). Expected contrast ratio of 3:1",
+          "impact": "serious"
+        }
+      ]
+    },
+    {
+      "url": "https://www.wwe.com/event/monday-night-raw-46",
+      "ruleId": "color-contrast",
+      "impact": "serious",
+      "help": "Elements must meet minimum color contrast ratio thresholds",
+      "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.11/color-contrast?application=axeAPI",
+      "tags": [
+        "act",
+        "cat.color",
+        "en-301-549",
+        "en-9.1.4.3",
+        "rgaa-3.2.1",
+        "rgaav4",
+        "tt13.c",
+        "ttv5",
+        "wcag143",
+        "wcag2aa"
+      ],
+      "nodes": [
+        {
+          "target": [
+            ".events--featured-superstars-wrapper > h2"
+          ],
+          "html": "<h2>Featured Superstars</h2>",
+          "failureSummary": "Fix any of the following: Element has insufficient color contrast of 2.4 (foreground color: #a2a8ab, background color: #ffffff, font size: 19.5pt (26px), font weight: normal). Expected contrast ratio of 3:1",
+          "impact": "serious"
+        }
+      ]
+    },
+    {
+      "url": "https://www.wwe.com/event/monday-night-raw-48",
+      "ruleId": "color-contrast",
+      "impact": "serious",
+      "help": "Elements must meet minimum color contrast ratio thresholds",
+      "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.11/color-contrast?application=axeAPI",
+      "tags": [
+        "act",
+        "cat.color",
+        "en-301-549",
+        "en-9.1.4.3",
+        "rgaa-3.2.1",
+        "rgaav4",
+        "tt13.c",
+        "ttv5",
+        "wcag143",
+        "wcag2aa"
+      ],
+      "nodes": [
+        {
+          "target": [
+            ".events--featured-superstars-wrapper > h2"
+          ],
+          "html": "<h2>Featured Superstars</h2>",
+          "failureSummary": "Fix any of the following: Element has insufficient color contrast of 2.4 (foreground color: #a2a8ab, background color: #ffffff, font size: 19.5pt (26px), font weight: normal). Expected contrast ratio of 3:1",
+          "impact": "serious"
+        }
+      ]
+    },
+    {
+      "url": "https://www.wwe.com/event/monday-night-raw-49",
+      "ruleId": "color-contrast",
+      "impact": "serious",
+      "help": "Elements must meet minimum color contrast ratio thresholds",
+      "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.11/color-contrast?application=axeAPI",
+      "tags": [
+        "act",
+        "cat.color",
+        "en-301-549",
+        "en-9.1.4.3",
+        "rgaa-3.2.1",
+        "rgaav4",
+        "tt13.c",
+        "ttv5",
+        "wcag143",
+        "wcag2aa"
+      ],
+      "nodes": [
+        {
+          "target": [
+            ".events--featured-superstars-wrapper > h2"
+          ],
+          "html": "<h2>Featured Superstars</h2>",
+          "failureSummary": "Fix any of the following: Element has insufficient color contrast of 2.4 (foreground color: #a2a8ab, background color: #ffffff, font size: 19.5pt (26px), font weight: normal). Expected contrast ratio of 3:1",
+          "impact": "serious"
+        }
+      ]
+    },
+    {
+      "url": "https://www.ticketmaster.com/event/0100635FC1A1BF4B",
+      "ruleId": "document-title",
+      "impact": "serious",
+      "help": "Documents must have <title> element to aid in navigation",
+      "description": "Ensure each HTML document contains a non-empty <title> element",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.11/document-title?application=axeAPI",
+      "tags": [
+        "act",
+        "cat.text-alternatives",
+        "en-301-549",
+        "en-9.2.4.2",
+        "rgaa-8.5.1",
+        "rgaav4",
+        "tt12.a",
+        "ttv5",
+        "wcag242",
+        "wcag2a"
+      ],
+      "nodes": [
+        {
+          "target": [
+            "html"
+          ],
+          "html": "<html>",
+          "failureSummary": "Fix any of the following: Document does not have a non-empty <title> element",
+          "impact": "serious"
+        }
+      ]
+    },
+    {
+      "url": "https://www.ticketmaster.com/event/05006366CC7FB75A",
+      "ruleId": "document-title",
+      "impact": "serious",
+      "help": "Documents must have <title> element to aid in navigation",
+      "description": "Ensure each HTML document contains a non-empty <title> element",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.11/document-title?application=axeAPI",
+      "tags": [
+        "act",
+        "cat.text-alternatives",
+        "en-301-549",
+        "en-9.2.4.2",
+        "rgaa-8.5.1",
+        "rgaav4",
+        "tt12.a",
+        "ttv5",
+        "wcag242",
+        "wcag2a"
+      ],
+      "nodes": [
+        {
+          "target": [
+            "html"
+          ],
+          "html": "<html>",
+          "failureSummary": "Fix any of the following: Document does not have a non-empty <title> element",
+          "impact": "serious"
+        }
+      ]
+    },
+    {
+      "url": "https://www.ticketmaster.com/event/06006366AE9FD490",
+      "ruleId": "document-title",
+      "impact": "serious",
+      "help": "Documents must have <title> element to aid in navigation",
+      "description": "Ensure each HTML document contains a non-empty <title> element",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.11/document-title?application=axeAPI",
+      "tags": [
+        "act",
+        "cat.text-alternatives",
+        "en-301-549",
+        "en-9.2.4.2",
+        "rgaa-8.5.1",
+        "rgaav4",
+        "tt12.a",
+        "ttv5",
+        "wcag242",
+        "wcag2a"
+      ],
+      "nodes": [
+        {
+          "target": [
+            "html"
+          ],
+          "html": "<html>",
+          "failureSummary": "Fix any of the following: Document does not have a non-empty <title> element",
+          "impact": "serious"
+        }
+      ]
+    },
+    {
+      "url": "https://www.ticketmaster.com/event/0D00644CD4BF1019",
+      "ruleId": "document-title",
+      "impact": "serious",
+      "help": "Documents must have <title> element to aid in navigation",
+      "description": "Ensure each HTML document contains a non-empty <title> element",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.11/document-title?application=axeAPI",
+      "tags": [
+        "act",
+        "cat.text-alternatives",
+        "en-301-549",
+        "en-9.2.4.2",
+        "rgaa-8.5.1",
+        "rgaav4",
+        "tt12.a",
+        "ttv5",
+        "wcag242",
+        "wcag2a"
+      ],
+      "nodes": [
+        {
+          "target": [
+            "html"
+          ],
+          "html": "<html>",
+          "failureSummary": "Fix any of the following: Document does not have a non-empty <title> element",
+          "impact": "serious"
+        }
+      ]
+    },
+    {
+      "url": "https://www.ticketmaster.com/event/0F0064269FE25BF5",
+      "ruleId": "document-title",
+      "impact": "serious",
+      "help": "Documents must have <title> element to aid in navigation",
+      "description": "Ensure each HTML document contains a non-empty <title> element",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.11/document-title?application=axeAPI",
+      "tags": [
+        "act",
+        "cat.text-alternatives",
+        "en-301-549",
+        "en-9.2.4.2",
+        "rgaa-8.5.1",
+        "rgaav4",
+        "tt12.a",
+        "ttv5",
+        "wcag242",
+        "wcag2a"
+      ],
+      "nodes": [
+        {
+          "target": [
+            "html"
+          ],
+          "html": "<html>",
+          "failureSummary": "Fix any of the following: Document does not have a non-empty <title> element",
+          "impact": "serious"
+        }
+      ]
+    },
+    {
+      "url": "https://www.ticketmaster.com/event/0F006426AC886641",
+      "ruleId": "document-title",
+      "impact": "serious",
+      "help": "Documents must have <title> element to aid in navigation",
+      "description": "Ensure each HTML document contains a non-empty <title> element",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.11/document-title?application=axeAPI",
+      "tags": [
+        "act",
+        "cat.text-alternatives",
+        "en-301-549",
+        "en-9.2.4.2",
+        "rgaa-8.5.1",
+        "rgaav4",
+        "tt12.a",
+        "ttv5",
+        "wcag242",
+        "wcag2a"
+      ],
+      "nodes": [
+        {
+          "target": [
+            "html"
+          ],
+          "html": "<html>",
+          "failureSummary": "Fix any of the following: Document does not have a non-empty <title> element",
+          "impact": "serious"
+        }
+      ]
+    },
+    {
+      "url": "https://www.ticketmaster.com/event/16006366F3FBBBE2",
+      "ruleId": "document-title",
+      "impact": "serious",
+      "help": "Documents must have <title> element to aid in navigation",
+      "description": "Ensure each HTML document contains a non-empty <title> element",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.11/document-title?application=axeAPI",
+      "tags": [
+        "act",
+        "cat.text-alternatives",
+        "en-301-549",
+        "en-9.2.4.2",
+        "rgaa-8.5.1",
+        "rgaav4",
+        "tt12.a",
+        "ttv5",
+        "wcag242",
+        "wcag2a"
+      ],
+      "nodes": [
+        {
+          "target": [
+            "html"
+          ],
+          "html": "<html>",
+          "failureSummary": "Fix any of the following: Document does not have a non-empty <title> element",
+          "impact": "serious"
+        }
+      ]
+    },
+    {
+      "url": "https://www.ticketmaster.com/event/16006396BFD68226",
+      "ruleId": "document-title",
+      "impact": "serious",
+      "help": "Documents must have <title> element to aid in navigation",
+      "description": "Ensure each HTML document contains a non-empty <title> element",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.11/document-title?application=axeAPI",
+      "tags": [
+        "act",
+        "cat.text-alternatives",
+        "en-301-549",
+        "en-9.2.4.2",
+        "rgaa-8.5.1",
+        "rgaav4",
+        "tt12.a",
+        "ttv5",
+        "wcag242",
+        "wcag2a"
+      ],
+      "nodes": [
+        {
+          "target": [
+            "html"
+          ],
+          "html": "<html>",
+          "failureSummary": "Fix any of the following: Document does not have a non-empty <title> element",
+          "impact": "serious"
+        }
+      ]
+    },
+    {
+      "url": "https://www.ticketmaster.com/event/19006427D4386610",
+      "ruleId": "document-title",
+      "impact": "serious",
+      "help": "Documents must have <title> element to aid in navigation",
+      "description": "Ensure each HTML document contains a non-empty <title> element",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.11/document-title?application=axeAPI",
+      "tags": [
+        "act",
+        "cat.text-alternatives",
+        "en-301-549",
+        "en-9.2.4.2",
+        "rgaa-8.5.1",
+        "rgaav4",
+        "tt12.a",
+        "ttv5",
+        "wcag242",
+        "wcag2a"
+      ],
+      "nodes": [
+        {
+          "target": [
+            "html"
+          ],
+          "html": "<html>",
+          "failureSummary": "Fix any of the following: Document does not have a non-empty <title> element",
+          "impact": "serious"
+        }
+      ]
+    },
+    {
+      "url": "https://www.ticketmaster.com/event/1C006394FEE5F1DD",
+      "ruleId": "document-title",
+      "impact": "serious",
+      "help": "Documents must have <title> element to aid in navigation",
+      "description": "Ensure each HTML document contains a non-empty <title> element",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.11/document-title?application=axeAPI",
+      "tags": [
+        "act",
+        "cat.text-alternatives",
+        "en-301-549",
+        "en-9.2.4.2",
+        "rgaa-8.5.1",
+        "rgaav4",
+        "tt12.a",
+        "ttv5",
+        "wcag242",
+        "wcag2a"
+      ],
+      "nodes": [
+        {
+          "target": [
+            "html"
+          ],
+          "html": "<html>",
+          "failureSummary": "Fix any of the following: Document does not have a non-empty <title> element",
+          "impact": "serious"
+        }
+      ]
+    },
+    {
+      "url": "https://www.ticketmaster.com/event/1C00642698666CD6",
+      "ruleId": "document-title",
+      "impact": "serious",
+      "help": "Documents must have <title> element to aid in navigation",
+      "description": "Ensure each HTML document contains a non-empty <title> element",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.11/document-title?application=axeAPI",
+      "tags": [
+        "act",
+        "cat.text-alternatives",
+        "en-301-549",
+        "en-9.2.4.2",
+        "rgaa-8.5.1",
+        "rgaav4",
+        "tt12.a",
+        "ttv5",
+        "wcag242",
+        "wcag2a"
+      ],
+      "nodes": [
+        {
+          "target": [
+            "html"
+          ],
+          "html": "<html>",
+          "failureSummary": "Fix any of the following: Document does not have a non-empty <title> element",
+          "impact": "serious"
+        }
+      ]
+    },
+    {
+      "url": "https://www.ticketmaster.com/event/2D006366DDE7FB97",
+      "ruleId": "document-title",
+      "impact": "serious",
+      "help": "Documents must have <title> element to aid in navigation",
+      "description": "Ensure each HTML document contains a non-empty <title> element",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.11/document-title?application=axeAPI",
+      "tags": [
+        "act",
+        "cat.text-alternatives",
+        "en-301-549",
+        "en-9.2.4.2",
+        "rgaa-8.5.1",
+        "rgaav4",
+        "tt12.a",
+        "ttv5",
+        "wcag242",
+        "wcag2a"
+      ],
+      "nodes": [
+        {
+          "target": [
+            "html"
+          ],
+          "html": "<html>",
+          "failureSummary": "Fix any of the following: Document does not have a non-empty <title> element",
+          "impact": "serious"
+        }
+      ]
+    },
+    {
+      "url": "https://www.ticketmaster.com/event/3A006379CB1496C4",
+      "ruleId": "document-title",
+      "impact": "serious",
+      "help": "Documents must have <title> element to aid in navigation",
+      "description": "Ensure each HTML document contains a non-empty <title> element",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.11/document-title?application=axeAPI",
+      "tags": [
+        "act",
+        "cat.text-alternatives",
+        "en-301-549",
+        "en-9.2.4.2",
+        "rgaa-8.5.1",
+        "rgaav4",
+        "tt12.a",
+        "ttv5",
+        "wcag242",
+        "wcag2a"
+      ],
+      "nodes": [
+        {
+          "target": [
+            "html"
+          ],
+          "html": "<html>",
+          "failureSummary": "Fix any of the following: Document does not have a non-empty <title> element",
+          "impact": "serious"
+        }
+      ]
+    },
+    {
+      "url": "https://www.wwe.com/ec2026",
+      "ruleId": "document-title",
+      "impact": "serious",
+      "help": "Documents must have <title> element to aid in navigation",
+      "description": "Ensure each HTML document contains a non-empty <title> element",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.11/document-title?application=axeAPI",
+      "tags": [
+        "act",
+        "cat.text-alternatives",
+        "en-301-549",
+        "en-9.2.4.2",
+        "rgaa-8.5.1",
+        "rgaav4",
+        "tt12.a",
+        "ttv5",
+        "wcag242",
+        "wcag2a"
+      ],
+      "nodes": [
+        {
+          "target": [
+            "html"
+          ],
+          "html": "<html>",
+          "failureSummary": "Fix any of the following: Document does not have a non-empty <title> element",
+          "impact": "serious"
+        }
+      ]
+    },
+    {
+      "url": "https://www.ticketmaster.com/event/0100635FC1A1BF4B",
+      "ruleId": "html-has-lang",
+      "impact": "serious",
+      "help": "<html> element must have a lang attribute",
+      "description": "Ensure every HTML document has a lang attribute",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.11/html-has-lang?application=axeAPI",
+      "tags": [
+        "act",
+        "cat.language",
+        "en-301-549",
+        "en-9.3.1.1",
+        "rgaa-8.3.1",
+        "rgaav4",
+        "tt11.a",
+        "ttv5",
+        "wcag2a",
+        "wcag311"
+      ],
+      "nodes": [
+        {
+          "target": [
+            "html"
+          ],
+          "html": "<html>",
+          "failureSummary": "Fix any of the following: The <html> element does not have a lang attribute",
+          "impact": "serious"
+        }
+      ]
+    },
+    {
+      "url": "https://www.ticketmaster.com/event/05006366CC7FB75A",
+      "ruleId": "html-has-lang",
+      "impact": "serious",
+      "help": "<html> element must have a lang attribute",
+      "description": "Ensure every HTML document has a lang attribute",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.11/html-has-lang?application=axeAPI",
+      "tags": [
+        "act",
+        "cat.language",
+        "en-301-549",
+        "en-9.3.1.1",
+        "rgaa-8.3.1",
+        "rgaav4",
+        "tt11.a",
+        "ttv5",
+        "wcag2a",
+        "wcag311"
+      ],
+      "nodes": [
+        {
+          "target": [
+            "html"
+          ],
+          "html": "<html>",
+          "failureSummary": "Fix any of the following: The <html> element does not have a lang attribute",
+          "impact": "serious"
+        }
+      ]
+    },
+    {
+      "url": "https://www.ticketmaster.com/event/06006366AE9FD490",
+      "ruleId": "html-has-lang",
+      "impact": "serious",
+      "help": "<html> element must have a lang attribute",
+      "description": "Ensure every HTML document has a lang attribute",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.11/html-has-lang?application=axeAPI",
+      "tags": [
+        "act",
+        "cat.language",
+        "en-301-549",
+        "en-9.3.1.1",
+        "rgaa-8.3.1",
+        "rgaav4",
+        "tt11.a",
+        "ttv5",
+        "wcag2a",
+        "wcag311"
+      ],
+      "nodes": [
+        {
+          "target": [
+            "html"
+          ],
+          "html": "<html>",
+          "failureSummary": "Fix any of the following: The <html> element does not have a lang attribute",
+          "impact": "serious"
+        }
+      ]
+    },
+    {
+      "url": "https://www.ticketmaster.com/event/0D00644CD4BF1019",
+      "ruleId": "html-has-lang",
+      "impact": "serious",
+      "help": "<html> element must have a lang attribute",
+      "description": "Ensure every HTML document has a lang attribute",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.11/html-has-lang?application=axeAPI",
+      "tags": [
+        "act",
+        "cat.language",
+        "en-301-549",
+        "en-9.3.1.1",
+        "rgaa-8.3.1",
+        "rgaav4",
+        "tt11.a",
+        "ttv5",
+        "wcag2a",
+        "wcag311"
+      ],
+      "nodes": [
+        {
+          "target": [
+            "html"
+          ],
+          "html": "<html>",
+          "failureSummary": "Fix any of the following: The <html> element does not have a lang attribute",
+          "impact": "serious"
+        }
+      ]
+    },
+    {
+      "url": "https://www.ticketmaster.com/event/0F0064269FE25BF5",
+      "ruleId": "html-has-lang",
+      "impact": "serious",
+      "help": "<html> element must have a lang attribute",
+      "description": "Ensure every HTML document has a lang attribute",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.11/html-has-lang?application=axeAPI",
+      "tags": [
+        "act",
+        "cat.language",
+        "en-301-549",
+        "en-9.3.1.1",
+        "rgaa-8.3.1",
+        "rgaav4",
+        "tt11.a",
+        "ttv5",
+        "wcag2a",
+        "wcag311"
+      ],
+      "nodes": [
+        {
+          "target": [
+            "html"
+          ],
+          "html": "<html>",
+          "failureSummary": "Fix any of the following: The <html> element does not have a lang attribute",
+          "impact": "serious"
+        }
+      ]
+    },
+    {
+      "url": "https://www.ticketmaster.com/event/0F006426AC886641",
+      "ruleId": "html-has-lang",
+      "impact": "serious",
+      "help": "<html> element must have a lang attribute",
+      "description": "Ensure every HTML document has a lang attribute",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.11/html-has-lang?application=axeAPI",
+      "tags": [
+        "act",
+        "cat.language",
+        "en-301-549",
+        "en-9.3.1.1",
+        "rgaa-8.3.1",
+        "rgaav4",
+        "tt11.a",
+        "ttv5",
+        "wcag2a",
+        "wcag311"
+      ],
+      "nodes": [
+        {
+          "target": [
+            "html"
+          ],
+          "html": "<html>",
+          "failureSummary": "Fix any of the following: The <html> element does not have a lang attribute",
+          "impact": "serious"
+        }
+      ]
+    },
+    {
+      "url": "https://www.ticketmaster.com/event/16006366F3FBBBE2",
+      "ruleId": "html-has-lang",
+      "impact": "serious",
+      "help": "<html> element must have a lang attribute",
+      "description": "Ensure every HTML document has a lang attribute",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.11/html-has-lang?application=axeAPI",
+      "tags": [
+        "act",
+        "cat.language",
+        "en-301-549",
+        "en-9.3.1.1",
+        "rgaa-8.3.1",
+        "rgaav4",
+        "tt11.a",
+        "ttv5",
+        "wcag2a",
+        "wcag311"
+      ],
+      "nodes": [
+        {
+          "target": [
+            "html"
+          ],
+          "html": "<html>",
+          "failureSummary": "Fix any of the following: The <html> element does not have a lang attribute",
+          "impact": "serious"
+        }
+      ]
+    },
+    {
+      "url": "https://www.ticketmaster.com/event/16006396BFD68226",
+      "ruleId": "html-has-lang",
+      "impact": "serious",
+      "help": "<html> element must have a lang attribute",
+      "description": "Ensure every HTML document has a lang attribute",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.11/html-has-lang?application=axeAPI",
+      "tags": [
+        "act",
+        "cat.language",
+        "en-301-549",
+        "en-9.3.1.1",
+        "rgaa-8.3.1",
+        "rgaav4",
+        "tt11.a",
+        "ttv5",
+        "wcag2a",
+        "wcag311"
+      ],
+      "nodes": [
+        {
+          "target": [
+            "html"
+          ],
+          "html": "<html>",
+          "failureSummary": "Fix any of the following: The <html> element does not have a lang attribute",
+          "impact": "serious"
+        }
+      ]
+    },
+    {
+      "url": "https://www.ticketmaster.com/event/19006427D4386610",
+      "ruleId": "html-has-lang",
+      "impact": "serious",
+      "help": "<html> element must have a lang attribute",
+      "description": "Ensure every HTML document has a lang attribute",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.11/html-has-lang?application=axeAPI",
+      "tags": [
+        "act",
+        "cat.language",
+        "en-301-549",
+        "en-9.3.1.1",
+        "rgaa-8.3.1",
+        "rgaav4",
+        "tt11.a",
+        "ttv5",
+        "wcag2a",
+        "wcag311"
+      ],
+      "nodes": [
+        {
+          "target": [
+            "html"
+          ],
+          "html": "<html>",
+          "failureSummary": "Fix any of the following: The <html> element does not have a lang attribute",
+          "impact": "serious"
+        }
+      ]
+    },
+    {
+      "url": "https://www.ticketmaster.com/event/1C006394FEE5F1DD",
+      "ruleId": "html-has-lang",
+      "impact": "serious",
+      "help": "<html> element must have a lang attribute",
+      "description": "Ensure every HTML document has a lang attribute",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.11/html-has-lang?application=axeAPI",
+      "tags": [
+        "act",
+        "cat.language",
+        "en-301-549",
+        "en-9.3.1.1",
+        "rgaa-8.3.1",
+        "rgaav4",
+        "tt11.a",
+        "ttv5",
+        "wcag2a",
+        "wcag311"
+      ],
+      "nodes": [
+        {
+          "target": [
+            "html"
+          ],
+          "html": "<html>",
+          "failureSummary": "Fix any of the following: The <html> element does not have a lang attribute",
+          "impact": "serious"
+        }
+      ]
+    },
+    {
+      "url": "https://www.ticketmaster.com/event/1C00642698666CD6",
+      "ruleId": "html-has-lang",
+      "impact": "serious",
+      "help": "<html> element must have a lang attribute",
+      "description": "Ensure every HTML document has a lang attribute",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.11/html-has-lang?application=axeAPI",
+      "tags": [
+        "act",
+        "cat.language",
+        "en-301-549",
+        "en-9.3.1.1",
+        "rgaa-8.3.1",
+        "rgaav4",
+        "tt11.a",
+        "ttv5",
+        "wcag2a",
+        "wcag311"
+      ],
+      "nodes": [
+        {
+          "target": [
+            "html"
+          ],
+          "html": "<html>",
+          "failureSummary": "Fix any of the following: The <html> element does not have a lang attribute",
+          "impact": "serious"
+        }
+      ]
+    },
+    {
+      "url": "https://www.ticketmaster.com/event/2D006366DDE7FB97",
+      "ruleId": "html-has-lang",
+      "impact": "serious",
+      "help": "<html> element must have a lang attribute",
+      "description": "Ensure every HTML document has a lang attribute",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.11/html-has-lang?application=axeAPI",
+      "tags": [
+        "act",
+        "cat.language",
+        "en-301-549",
+        "en-9.3.1.1",
+        "rgaa-8.3.1",
+        "rgaav4",
+        "tt11.a",
+        "ttv5",
+        "wcag2a",
+        "wcag311"
+      ],
+      "nodes": [
+        {
+          "target": [
+            "html"
+          ],
+          "html": "<html>",
+          "failureSummary": "Fix any of the following: The <html> element does not have a lang attribute",
+          "impact": "serious"
+        }
+      ]
+    },
+    {
+      "url": "https://www.ticketmaster.com/event/3A006379CB1496C4",
+      "ruleId": "html-has-lang",
+      "impact": "serious",
+      "help": "<html> element must have a lang attribute",
+      "description": "Ensure every HTML document has a lang attribute",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.11/html-has-lang?application=axeAPI",
+      "tags": [
+        "act",
+        "cat.language",
+        "en-301-549",
+        "en-9.3.1.1",
+        "rgaa-8.3.1",
+        "rgaav4",
+        "tt11.a",
+        "ttv5",
+        "wcag2a",
+        "wcag311"
+      ],
+      "nodes": [
+        {
+          "target": [
+            "html"
+          ],
+          "html": "<html>",
+          "failureSummary": "Fix any of the following: The <html> element does not have a lang attribute",
+          "impact": "serious"
+        }
+      ]
+    },
+    {
+      "url": "https://www.wwe.com/ec2026",
+      "ruleId": "html-has-lang",
+      "impact": "serious",
+      "help": "<html> element must have a lang attribute",
+      "description": "Ensure every HTML document has a lang attribute",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.11/html-has-lang?application=axeAPI",
+      "tags": [
+        "act",
+        "cat.language",
+        "en-301-549",
+        "en-9.3.1.1",
+        "rgaa-8.3.1",
+        "rgaav4",
+        "tt11.a",
+        "ttv5",
+        "wcag2a",
+        "wcag311"
+      ],
+      "nodes": [
+        {
+          "target": [
+            "html"
+          ],
+          "html": "<html>",
+          "failureSummary": "Fix any of the following: The <html> element does not have a lang attribute",
+          "impact": "serious"
+        }
+      ]
+    },
+    {
+      "url": "https://wwe.com/",
+      "ruleId": "target-size",
+      "impact": "serious",
+      "help": "All touch targets must be 24px large, or leave sufficient space",
+      "description": "Ensure touch targets have sufficient size and space",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.11/target-size?application=axeAPI",
+      "tags": [
+        "cat.sensory-and-visual-cues",
+        "wcag22aa",
+        "wcag258"
+      ],
+      "nodes": [
+        {
+          "target": [
+            ".node--type-gallery > .node__content.clearfix > .a2a_kit.a2a_kit_size_20.addtoany_list > .a2a_button_facebook[aria-label=\"Facebook\"][href$=\"/#facebook\"]"
+          ],
+          "html": "<a class=\"a2a_button_facebook\" aria-label=\"Facebook\" target=\"_blank\" rel=\"nofollow noopener\" href=\"/#facebook\">",
+          "failureSummary": "Fix any of the following: Target has insufficient size (31px by 20.3px, should be at least 24px by 24px) Target has insufficient space to its closest neighbors. Safe clickable space has a diameter of 20.2px instead of at least 24px.",
+          "impact": "serious"
+        },
+        {
+          "target": [
+            ".node--type-gallery > .node__content.clearfix > .a2a_kit.a2a_kit_size_20.addtoany_list > .a2a_button_x[aria-label=\"X\"][href$=\"/#x\"]"
+          ],
+          "html": "<a class=\"a2a_button_x\" aria-label=\"X\" target=\"_blank\" rel=\"nofollow noopener\" href=\"/#x\">",
+          "failureSummary": "Fix any of the following: Target has insufficient size (31px by 20.3px, should be at least 24px by 24px) Target has insufficient space to its closest neighbors. Safe clickable space has a diameter of 20.2px instead of at least 24px.",
+          "impact": "serious"
+        },
+        {
+          "target": [
+            ".node--type-gallery > .node__content.clearfix > .a2a_kit.a2a_kit_size_20.addtoany_list > .a2a_dd.icon-svg.social-menu-toggle"
+          ],
+          "html": "<a class=\"a2a_dd icon-svg soci...\" href=\"https://www.addtoany...\" data-tracking-label=\"social|toggle\" aria-expanded=\"false\" aria-controls=\"extra-icons\" aria-label=\"Toggle\" target=\"_blank\" rel=\"noopener\" title=\"(opens in a new wind...\">",
+          "failureSummary": "Fix any of the following: Target has insufficient size (31px by 19px, should be at least 24px by 24px) Target has insufficient space to its closest neighbors. Safe clickable space has a diameter of 20.2px instead of at least 24px.",
+          "impact": "serious"
+        }
+      ]
+    },
+    {
+      "url": "https://www.wwe.com/",
+      "ruleId": "target-size",
+      "impact": "serious",
+      "help": "All touch targets must be 24px large, or leave sufficient space",
+      "description": "Ensure touch targets have sufficient size and space",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.11/target-size?application=axeAPI",
+      "tags": [
+        "cat.sensory-and-visual-cues",
+        "wcag22aa",
+        "wcag258"
+      ],
+      "nodes": [
+        {
+          "target": [
+            ".node--type-gallery > .node__content.clearfix > .a2a_kit.a2a_kit_size_20.addtoany_list > .a2a_button_facebook[aria-label=\"Facebook\"][href$=\"/#facebook\"]"
+          ],
+          "html": "<a class=\"a2a_button_facebook\" aria-label=\"Facebook\" target=\"_blank\" rel=\"nofollow noopener\" href=\"/#facebook\">",
+          "failureSummary": "Fix any of the following: Target has insufficient size (31px by 20.3px, should be at least 24px by 24px) Target has insufficient space to its closest neighbors. Safe clickable space has a diameter of 20.2px instead of at least 24px.",
+          "impact": "serious"
+        },
+        {
+          "target": [
+            ".node--type-gallery > .node__content.clearfix > .a2a_kit.a2a_kit_size_20.addtoany_list > .a2a_button_x[aria-label=\"X\"][href$=\"/#x\"]"
+          ],
+          "html": "<a class=\"a2a_button_x\" aria-label=\"X\" target=\"_blank\" rel=\"nofollow noopener\" href=\"/#x\">",
+          "failureSummary": "Fix any of the following: Target has insufficient size (31px by 20.3px, should be at least 24px by 24px) Target has insufficient space to its closest neighbors. Safe clickable space has a diameter of 20.2px instead of at least 24px.",
+          "impact": "serious"
+        },
+        {
+          "target": [
+            ".node--type-gallery > .node__content.clearfix > .a2a_kit.a2a_kit_size_20.addtoany_list > .a2a_dd.icon-svg.social-menu-toggle"
+          ],
+          "html": "<a class=\"a2a_dd icon-svg soci...\" href=\"https://www.addtoany...\" data-tracking-label=\"social|toggle\" aria-expanded=\"false\" aria-controls=\"extra-icons\" aria-label=\"Toggle\">",
+          "failureSummary": "Fix any of the following: Target has insufficient size (31px by 19px, should be at least 24px by 24px) Target has insufficient space to its closest neighbors. Safe clickable space has a diameter of 20.2px instead of at least 24px.",
+          "impact": "serious"
+        }
+      ]
+    }
+  ],
+  "groupedIssues": [
+    {
+      "ruleId": "color-contrast",
+      "impact": "serious",
+      "help": "Elements must meet minimum color contrast ratio thresholds",
+      "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.11/color-contrast?application=axeAPI",
+      "tags": [
+        "act",
+        "cat.color",
+        "en-301-549",
+        "en-9.1.4.3",
+        "rgaa-3.2.1",
+        "rgaav4",
+        "tt13.c",
+        "ttv5",
+        "wcag143",
+        "wcag2aa"
+      ],
+      "wcagTags": [
+        "wcag143",
+        "wcag2aa"
+      ],
+      "totalOccurrences": 29,
+      "pagesAffected": 29,
+      "pageCoverage": 0.58,
+      "topPages": [
+        {
+          "url": "https://www.wwe.com/event/aaa-lucha-libre-worldwide",
+          "occurrences": 1
+        },
+        {
+          "url": "https://www.wwe.com/event/aaa-on-fox",
+          "occurrences": 1
+        },
+        {
+          "url": "https://www.wwe.com/event/aaa-on-fox-0",
+          "occurrences": 1
+        },
+        {
+          "url": "https://www.wwe.com/event/backlash-tampa",
+          "occurrences": 1
+        },
+        {
+          "url": "https://www.wwe.com/event/clash-in-italy",
+          "occurrences": 1
+        }
+      ],
+      "occurrences": [
+        {
+          "url": "https://www.wwe.com/event/aaa-lucha-libre-worldwide",
+          "selectors": [
+            ".no-featured-info"
+          ],
+          "html": "<h2 class=\"no-featured-info\">Featured Superstar information for this event is not yet available.</h2>",
+          "failureSummary": "Fix any of the following: Element has insufficient color contrast of 2.4 (foreground color: #a2a8ab, background color: #ffffff, font size: 19.5pt (26px), font weight: normal). Expected contrast ratio of 3:1"
+        },
+        {
+          "url": "https://www.wwe.com/event/aaa-on-fox",
+          "selectors": [
+            ".no-featured-info"
+          ],
+          "html": "<h2 class=\"no-featured-info\">Featured Superstar information for this event is not yet available.</h2>",
+          "failureSummary": "Fix any of the following: Element has insufficient color contrast of 2.4 (foreground color: #a2a8ab, background color: #ffffff, font size: 19.5pt (26px), font weight: normal). Expected contrast ratio of 3:1"
+        },
+        {
+          "url": "https://www.wwe.com/event/aaa-on-fox-0",
+          "selectors": [
+            ".no-featured-info"
+          ],
+          "html": "<h2 class=\"no-featured-info\">Featured Superstar information for this event is not yet available.</h2>",
+          "failureSummary": "Fix any of the following: Element has insufficient color contrast of 2.4 (foreground color: #a2a8ab, background color: #ffffff, font size: 19.5pt (26px), font weight: normal). Expected contrast ratio of 3:1"
+        },
+        {
+          "url": "https://www.wwe.com/event/backlash-tampa",
+          "selectors": [
+            ".no-featured-info"
+          ],
+          "html": "<h2 class=\"no-featured-info\">Featured Superstar information for this event is not yet available.</h2>",
+          "failureSummary": "Fix any of the following: Element has insufficient color contrast of 2.4 (foreground color: #a2a8ab, background color: #ffffff, font size: 19.5pt (26px), font weight: normal). Expected contrast ratio of 3:1"
+        },
+        {
+          "url": "https://www.wwe.com/event/clash-in-italy",
+          "selectors": [
+            ".no-featured-info"
+          ],
+          "html": "<h2 class=\"no-featured-info\">Featured Superstar information for this event is not yet available.</h2>",
+          "failureSummary": "Fix any of the following: Element has insufficient color contrast of 2.4 (foreground color: #a2a8ab, background color: #ffffff, font size: 19.5pt (26px), font weight: normal). Expected contrast ratio of 3:1"
+        },
+        {
+          "url": "https://www.wwe.com/event/elimination-chamber-chicago",
+          "selectors": [
+            ".events--featured-superstars-wrapper > h2"
+          ],
+          "html": "<h2>Featured Superstars</h2>",
+          "failureSummary": "Fix any of the following: Element has insufficient color contrast of 2.4 (foreground color: #a2a8ab, background color: #ffffff, font size: 19.5pt (26px), font weight: normal). Expected contrast ratio of 3:1"
+        },
+        {
+          "url": "https://www.wwe.com/event/european-summer-tour",
+          "selectors": [
+            ".no-featured-info"
+          ],
+          "html": "<h2 class=\"no-featured-info\">Featured Superstar information for this event is not yet available.</h2>",
+          "failureSummary": "Fix any of the following: Element has insufficient color contrast of 2.4 (foreground color: #a2a8ab, background color: #ffffff, font size: 19.5pt (26px), font weight: normal). Expected contrast ratio of 3:1"
+        },
+        {
+          "url": "https://www.wwe.com/event/european-summer-tour-0",
+          "selectors": [
+            ".no-featured-info"
+          ],
+          "html": "<h2 class=\"no-featured-info\">Featured Superstar information for this event is not yet available.</h2>",
+          "failureSummary": "Fix any of the following: Element has insufficient color contrast of 2.4 (foreground color: #a2a8ab, background color: #ffffff, font size: 19.5pt (26px), font weight: normal). Expected contrast ratio of 3:1"
+        },
+        {
+          "url": "https://www.wwe.com/event/european-summer-tour-1",
+          "selectors": [
+            ".no-featured-info"
+          ],
+          "html": "<h2 class=\"no-featured-info\">Featured Superstar information for this event is not yet available.</h2>",
+          "failureSummary": "Fix any of the following: Element has insufficient color contrast of 2.4 (foreground color: #a2a8ab, background color: #ffffff, font size: 19.5pt (26px), font weight: normal). Expected contrast ratio of 3:1"
+        },
+        {
+          "url": "https://www.wwe.com/event/european-summer-tour-2",
+          "selectors": [
+            ".no-featured-info"
+          ],
+          "html": "<h2 class=\"no-featured-info\">Featured Superstar information for this event is not yet available.</h2>",
+          "failureSummary": "Fix any of the following: Element has insufficient color contrast of 2.4 (foreground color: #a2a8ab, background color: #ffffff, font size: 19.5pt (26px), font weight: normal). Expected contrast ratio of 3:1"
+        },
+        {
+          "url": "https://www.wwe.com/event/european-summer-tour-3",
+          "selectors": [
+            ".no-featured-info"
+          ],
+          "html": "<h2 class=\"no-featured-info\">Featured Superstar information for this event is not yet available.</h2>",
+          "failureSummary": "Fix any of the following: Element has insufficient color contrast of 2.4 (foreground color: #a2a8ab, background color: #ffffff, font size: 19.5pt (26px), font weight: normal). Expected contrast ratio of 3:1"
+        },
+        {
+          "url": "https://www.wwe.com/event/friday-night-smackdown-43",
+          "selectors": [
+            ".events--featured-superstars-wrapper > h2"
+          ],
+          "html": "<h2>Featured Superstars</h2>",
+          "failureSummary": "Fix any of the following: Element has insufficient color contrast of 2.4 (foreground color: #a2a8ab, background color: #ffffff, font size: 19.5pt (26px), font weight: normal). Expected contrast ratio of 3:1"
+        },
+        {
+          "url": "https://www.wwe.com/event/friday-night-smackdown-44",
+          "selectors": [
+            ".events--featured-superstars-wrapper > h2"
+          ],
+          "html": "<h2>Featured Superstars</h2>",
+          "failureSummary": "Fix any of the following: Element has insufficient color contrast of 2.4 (foreground color: #a2a8ab, background color: #ffffff, font size: 19.5pt (26px), font weight: normal). Expected contrast ratio of 3:1"
+        },
+        {
+          "url": "https://www.wwe.com/event/friday-night-smackdown-48",
+          "selectors": [
+            ".events--featured-superstars-wrapper > h2"
+          ],
+          "html": "<h2>Featured Superstars</h2>",
+          "failureSummary": "Fix any of the following: Element has insufficient color contrast of 2.4 (foreground color: #a2a8ab, background color: #ffffff, font size: 19.5pt (26px), font weight: normal). Expected contrast ratio of 3:1"
+        },
+        {
+          "url": "https://www.wwe.com/event/friday-night-smackdown-49",
+          "selectors": [
+            ".events--featured-superstars-wrapper > h2"
+          ],
+          "html": "<h2>Featured Superstars</h2>",
+          "failureSummary": "Fix any of the following: Element has insufficient color contrast of 2.4 (foreground color: #a2a8ab, background color: #ffffff, font size: 19.5pt (26px), font weight: normal). Expected contrast ratio of 3:1"
+        },
+        {
+          "url": "https://www.wwe.com/event/friday-night-smackdown-50",
+          "selectors": [
+            ".events--featured-superstars-wrapper > h2"
+          ],
+          "html": "<h2>Featured Superstars</h2>",
+          "failureSummary": "Fix any of the following: Element has insufficient color contrast of 2.4 (foreground color: #a2a8ab, background color: #ffffff, font size: 19.5pt (26px), font weight: normal). Expected contrast ratio of 3:1"
+        },
+        {
+          "url": "https://www.wwe.com/event/friday-night-smackdown-51",
+          "selectors": [
+            ".events--featured-superstars-wrapper > h2"
+          ],
+          "html": "<h2>Featured Superstars</h2>",
+          "failureSummary": "Fix any of the following: Element has insufficient color contrast of 2.4 (foreground color: #a2a8ab, background color: #ffffff, font size: 19.5pt (26px), font weight: normal). Expected contrast ratio of 3:1"
+        },
+        {
+          "url": "https://www.wwe.com/event/friday-night-smackdown-53",
+          "selectors": [
+            ".events--featured-superstars-wrapper > h2"
+          ],
+          "html": "<h2>Featured Superstars</h2>",
+          "failureSummary": "Fix any of the following: Element has insufficient color contrast of 2.4 (foreground color: #a2a8ab, background color: #ffffff, font size: 19.5pt (26px), font weight: normal). Expected contrast ratio of 3:1"
+        },
+        {
+          "url": "https://www.wwe.com/event/friday-night-smackdown-55",
+          "selectors": [
+            ".events--featured-superstars-wrapper > h2"
+          ],
+          "html": "<h2>Featured Superstars</h2>",
+          "failureSummary": "Fix any of the following: Element has insufficient color contrast of 2.4 (foreground color: #a2a8ab, background color: #ffffff, font size: 19.5pt (26px), font weight: normal). Expected contrast ratio of 3:1"
+        },
+        {
+          "url": "https://www.wwe.com/event/friday-night-smackdown-62",
+          "selectors": [
+            ".no-featured-info"
+          ],
+          "html": "<h2 class=\"no-featured-info\">Featured Superstar information for this event is not yet available.</h2>",
+          "failureSummary": "Fix any of the following: Element has insufficient color contrast of 2.4 (foreground color: #a2a8ab, background color: #ffffff, font size: 19.5pt (26px), font weight: normal). Expected contrast ratio of 3:1"
+        },
+        {
+          "url": "https://www.wwe.com/event/friday-night-smackdown-63",
+          "selectors": [
+            ".no-featured-info"
+          ],
+          "html": "<h2 class=\"no-featured-info\">Featured Superstar information for this event is not yet available.</h2>",
+          "failureSummary": "Fix any of the following: Element has insufficient color contrast of 2.4 (foreground color: #a2a8ab, background color: #ffffff, font size: 19.5pt (26px), font weight: normal). Expected contrast ratio of 3:1"
+        },
+        {
+          "url": "https://www.wwe.com/event/monday-night-raw-22",
+          "selectors": [
+            ".events--featured-superstars-wrapper > h2"
+          ],
+          "html": "<h2>Featured Superstars</h2>",
+          "failureSummary": "Fix any of the following: Element has insufficient color contrast of 2.4 (foreground color: #a2a8ab, background color: #ffffff, font size: 19.5pt (26px), font weight: normal). Expected contrast ratio of 3:1"
+        },
+        {
+          "url": "https://www.wwe.com/event/monday-night-raw-29",
+          "selectors": [
+            ".events--featured-superstars-wrapper > h2"
+          ],
+          "html": "<h2>Featured Superstars</h2>",
+          "failureSummary": "Fix any of the following: Element has insufficient color contrast of 2.4 (foreground color: #a2a8ab, background color: #ffffff, font size: 19.5pt (26px), font weight: normal). Expected contrast ratio of 3:1"
+        },
+        {
+          "url": "https://www.wwe.com/event/monday-night-raw-37",
+          "selectors": [
+            ".events--featured-superstars-wrapper > h2"
+          ],
+          "html": "<h2>Featured Superstars</h2>",
+          "failureSummary": "Fix any of the following: Element has insufficient color contrast of 2.4 (foreground color: #a2a8ab, background color: #ffffff, font size: 19.5pt (26px), font weight: normal). Expected contrast ratio of 3:1"
+        },
+        {
+          "url": "https://www.wwe.com/event/monday-night-raw-42",
+          "selectors": [
+            ".events--featured-superstars-wrapper > h2"
+          ],
+          "html": "<h2>Featured Superstars</h2>",
+          "failureSummary": "Fix any of the following: Element has insufficient color contrast of 2.4 (foreground color: #a2a8ab, background color: #ffffff, font size: 19.5pt (26px), font weight: normal). Expected contrast ratio of 3:1"
+        },
+        {
+          "url": "https://www.wwe.com/event/monday-night-raw-45",
+          "selectors": [
+            ".events--featured-superstars-wrapper > h2"
+          ],
+          "html": "<h2>Featured Superstars</h2>",
+          "failureSummary": "Fix any of the following: Element has insufficient color contrast of 2.4 (foreground color: #a2a8ab, background color: #ffffff, font size: 19.5pt (26px), font weight: normal). Expected contrast ratio of 3:1"
+        },
+        {
+          "url": "https://www.wwe.com/event/monday-night-raw-46",
+          "selectors": [
+            ".events--featured-superstars-wrapper > h2"
+          ],
+          "html": "<h2>Featured Superstars</h2>",
+          "failureSummary": "Fix any of the following: Element has insufficient color contrast of 2.4 (foreground color: #a2a8ab, background color: #ffffff, font size: 19.5pt (26px), font weight: normal). Expected contrast ratio of 3:1"
+        },
+        {
+          "url": "https://www.wwe.com/event/monday-night-raw-48",
+          "selectors": [
+            ".events--featured-superstars-wrapper > h2"
+          ],
+          "html": "<h2>Featured Superstars</h2>",
+          "failureSummary": "Fix any of the following: Element has insufficient color contrast of 2.4 (foreground color: #a2a8ab, background color: #ffffff, font size: 19.5pt (26px), font weight: normal). Expected contrast ratio of 3:1"
+        },
+        {
+          "url": "https://www.wwe.com/event/monday-night-raw-49",
+          "selectors": [
+            ".events--featured-superstars-wrapper > h2"
+          ],
+          "html": "<h2>Featured Superstars</h2>",
+          "failureSummary": "Fix any of the following: Element has insufficient color contrast of 2.4 (foreground color: #a2a8ab, background color: #ffffff, font size: 19.5pt (26px), font weight: normal). Expected contrast ratio of 3:1"
+        }
+      ]
+    },
+    {
+      "ruleId": "document-title",
+      "impact": "serious",
+      "help": "Documents must have <title> element to aid in navigation",
+      "description": "Ensure each HTML document contains a non-empty <title> element",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.11/document-title?application=axeAPI",
+      "tags": [
+        "act",
+        "cat.text-alternatives",
+        "en-301-549",
+        "en-9.2.4.2",
+        "rgaa-8.5.1",
+        "rgaav4",
+        "tt12.a",
+        "ttv5",
+        "wcag242",
+        "wcag2a"
+      ],
+      "wcagTags": [
+        "wcag242",
+        "wcag2a"
+      ],
+      "totalOccurrences": 14,
+      "pagesAffected": 14,
+      "pageCoverage": 0.28,
+      "topPages": [
+        {
+          "url": "https://www.ticketmaster.com/event/0100635FC1A1BF4B",
+          "occurrences": 1
+        },
+        {
+          "url": "https://www.ticketmaster.com/event/05006366CC7FB75A",
+          "occurrences": 1
+        },
+        {
+          "url": "https://www.ticketmaster.com/event/06006366AE9FD490",
+          "occurrences": 1
+        },
+        {
+          "url": "https://www.ticketmaster.com/event/0D00644CD4BF1019",
+          "occurrences": 1
+        },
+        {
+          "url": "https://www.ticketmaster.com/event/0F0064269FE25BF5",
+          "occurrences": 1
+        }
+      ],
+      "occurrences": [
+        {
+          "url": "https://www.ticketmaster.com/event/0100635FC1A1BF4B",
+          "selectors": [
+            "html"
+          ],
+          "html": "<html>",
+          "failureSummary": "Fix any of the following: Document does not have a non-empty <title> element"
+        },
+        {
+          "url": "https://www.ticketmaster.com/event/05006366CC7FB75A",
+          "selectors": [
+            "html"
+          ],
+          "html": "<html>",
+          "failureSummary": "Fix any of the following: Document does not have a non-empty <title> element"
+        },
+        {
+          "url": "https://www.ticketmaster.com/event/06006366AE9FD490",
+          "selectors": [
+            "html"
+          ],
+          "html": "<html>",
+          "failureSummary": "Fix any of the following: Document does not have a non-empty <title> element"
+        },
+        {
+          "url": "https://www.ticketmaster.com/event/0D00644CD4BF1019",
+          "selectors": [
+            "html"
+          ],
+          "html": "<html>",
+          "failureSummary": "Fix any of the following: Document does not have a non-empty <title> element"
+        },
+        {
+          "url": "https://www.ticketmaster.com/event/0F0064269FE25BF5",
+          "selectors": [
+            "html"
+          ],
+          "html": "<html>",
+          "failureSummary": "Fix any of the following: Document does not have a non-empty <title> element"
+        },
+        {
+          "url": "https://www.ticketmaster.com/event/0F006426AC886641",
+          "selectors": [
+            "html"
+          ],
+          "html": "<html>",
+          "failureSummary": "Fix any of the following: Document does not have a non-empty <title> element"
+        },
+        {
+          "url": "https://www.ticketmaster.com/event/16006366F3FBBBE2",
+          "selectors": [
+            "html"
+          ],
+          "html": "<html>",
+          "failureSummary": "Fix any of the following: Document does not have a non-empty <title> element"
+        },
+        {
+          "url": "https://www.ticketmaster.com/event/16006396BFD68226",
+          "selectors": [
+            "html"
+          ],
+          "html": "<html>",
+          "failureSummary": "Fix any of the following: Document does not have a non-empty <title> element"
+        },
+        {
+          "url": "https://www.ticketmaster.com/event/19006427D4386610",
+          "selectors": [
+            "html"
+          ],
+          "html": "<html>",
+          "failureSummary": "Fix any of the following: Document does not have a non-empty <title> element"
+        },
+        {
+          "url": "https://www.ticketmaster.com/event/1C006394FEE5F1DD",
+          "selectors": [
+            "html"
+          ],
+          "html": "<html>",
+          "failureSummary": "Fix any of the following: Document does not have a non-empty <title> element"
+        },
+        {
+          "url": "https://www.ticketmaster.com/event/1C00642698666CD6",
+          "selectors": [
+            "html"
+          ],
+          "html": "<html>",
+          "failureSummary": "Fix any of the following: Document does not have a non-empty <title> element"
+        },
+        {
+          "url": "https://www.ticketmaster.com/event/2D006366DDE7FB97",
+          "selectors": [
+            "html"
+          ],
+          "html": "<html>",
+          "failureSummary": "Fix any of the following: Document does not have a non-empty <title> element"
+        },
+        {
+          "url": "https://www.ticketmaster.com/event/3A006379CB1496C4",
+          "selectors": [
+            "html"
+          ],
+          "html": "<html>",
+          "failureSummary": "Fix any of the following: Document does not have a non-empty <title> element"
+        },
+        {
+          "url": "https://www.wwe.com/ec2026",
+          "selectors": [
+            "html"
+          ],
+          "html": "<html>",
+          "failureSummary": "Fix any of the following: Document does not have a non-empty <title> element"
+        }
+      ]
+    },
+    {
+      "ruleId": "html-has-lang",
+      "impact": "serious",
+      "help": "<html> element must have a lang attribute",
+      "description": "Ensure every HTML document has a lang attribute",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.11/html-has-lang?application=axeAPI",
+      "tags": [
+        "act",
+        "cat.language",
+        "en-301-549",
+        "en-9.3.1.1",
+        "rgaa-8.3.1",
+        "rgaav4",
+        "tt11.a",
+        "ttv5",
+        "wcag2a",
+        "wcag311"
+      ],
+      "wcagTags": [
+        "wcag2a",
+        "wcag311"
+      ],
+      "totalOccurrences": 14,
+      "pagesAffected": 14,
+      "pageCoverage": 0.28,
+      "topPages": [
+        {
+          "url": "https://www.ticketmaster.com/event/0100635FC1A1BF4B",
+          "occurrences": 1
+        },
+        {
+          "url": "https://www.ticketmaster.com/event/05006366CC7FB75A",
+          "occurrences": 1
+        },
+        {
+          "url": "https://www.ticketmaster.com/event/06006366AE9FD490",
+          "occurrences": 1
+        },
+        {
+          "url": "https://www.ticketmaster.com/event/0D00644CD4BF1019",
+          "occurrences": 1
+        },
+        {
+          "url": "https://www.ticketmaster.com/event/0F0064269FE25BF5",
+          "occurrences": 1
+        }
+      ],
+      "occurrences": [
+        {
+          "url": "https://www.ticketmaster.com/event/0100635FC1A1BF4B",
+          "selectors": [
+            "html"
+          ],
+          "html": "<html>",
+          "failureSummary": "Fix any of the following: The <html> element does not have a lang attribute"
+        },
+        {
+          "url": "https://www.ticketmaster.com/event/05006366CC7FB75A",
+          "selectors": [
+            "html"
+          ],
+          "html": "<html>",
+          "failureSummary": "Fix any of the following: The <html> element does not have a lang attribute"
+        },
+        {
+          "url": "https://www.ticketmaster.com/event/06006366AE9FD490",
+          "selectors": [
+            "html"
+          ],
+          "html": "<html>",
+          "failureSummary": "Fix any of the following: The <html> element does not have a lang attribute"
+        },
+        {
+          "url": "https://www.ticketmaster.com/event/0D00644CD4BF1019",
+          "selectors": [
+            "html"
+          ],
+          "html": "<html>",
+          "failureSummary": "Fix any of the following: The <html> element does not have a lang attribute"
+        },
+        {
+          "url": "https://www.ticketmaster.com/event/0F0064269FE25BF5",
+          "selectors": [
+            "html"
+          ],
+          "html": "<html>",
+          "failureSummary": "Fix any of the following: The <html> element does not have a lang attribute"
+        },
+        {
+          "url": "https://www.ticketmaster.com/event/0F006426AC886641",
+          "selectors": [
+            "html"
+          ],
+          "html": "<html>",
+          "failureSummary": "Fix any of the following: The <html> element does not have a lang attribute"
+        },
+        {
+          "url": "https://www.ticketmaster.com/event/16006366F3FBBBE2",
+          "selectors": [
+            "html"
+          ],
+          "html": "<html>",
+          "failureSummary": "Fix any of the following: The <html> element does not have a lang attribute"
+        },
+        {
+          "url": "https://www.ticketmaster.com/event/16006396BFD68226",
+          "selectors": [
+            "html"
+          ],
+          "html": "<html>",
+          "failureSummary": "Fix any of the following: The <html> element does not have a lang attribute"
+        },
+        {
+          "url": "https://www.ticketmaster.com/event/19006427D4386610",
+          "selectors": [
+            "html"
+          ],
+          "html": "<html>",
+          "failureSummary": "Fix any of the following: The <html> element does not have a lang attribute"
+        },
+        {
+          "url": "https://www.ticketmaster.com/event/1C006394FEE5F1DD",
+          "selectors": [
+            "html"
+          ],
+          "html": "<html>",
+          "failureSummary": "Fix any of the following: The <html> element does not have a lang attribute"
+        },
+        {
+          "url": "https://www.ticketmaster.com/event/1C00642698666CD6",
+          "selectors": [
+            "html"
+          ],
+          "html": "<html>",
+          "failureSummary": "Fix any of the following: The <html> element does not have a lang attribute"
+        },
+        {
+          "url": "https://www.ticketmaster.com/event/2D006366DDE7FB97",
+          "selectors": [
+            "html"
+          ],
+          "html": "<html>",
+          "failureSummary": "Fix any of the following: The <html> element does not have a lang attribute"
+        },
+        {
+          "url": "https://www.ticketmaster.com/event/3A006379CB1496C4",
+          "selectors": [
+            "html"
+          ],
+          "html": "<html>",
+          "failureSummary": "Fix any of the following: The <html> element does not have a lang attribute"
+        },
+        {
+          "url": "https://www.wwe.com/ec2026",
+          "selectors": [
+            "html"
+          ],
+          "html": "<html>",
+          "failureSummary": "Fix any of the following: The <html> element does not have a lang attribute"
+        }
+      ]
+    },
+    {
+      "ruleId": "target-size",
+      "impact": "serious",
+      "help": "All touch targets must be 24px large, or leave sufficient space",
+      "description": "Ensure touch targets have sufficient size and space",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.11/target-size?application=axeAPI",
+      "tags": [
+        "cat.sensory-and-visual-cues",
+        "wcag22aa",
+        "wcag258"
+      ],
+      "wcagTags": [
+        "wcag22aa",
+        "wcag258"
+      ],
+      "totalOccurrences": 6,
+      "pagesAffected": 2,
+      "pageCoverage": 0.04,
+      "topPages": [
+        {
+          "url": "https://wwe.com/",
+          "occurrences": 3
+        },
+        {
+          "url": "https://www.wwe.com/",
+          "occurrences": 3
+        }
+      ],
+      "occurrences": [
+        {
+          "url": "https://wwe.com/",
+          "selectors": [
+            ".node--type-gallery > .node__content.clearfix > .a2a_kit.a2a_kit_size_20.addtoany_list > .a2a_button_facebook[aria-label=\"Facebook\"][href$=\"/#facebook\"]"
+          ],
+          "html": "<a class=\"a2a_button_facebook\" aria-label=\"Facebook\" target=\"_blank\" rel=\"nofollow noopener\" href=\"/#facebook\">",
+          "failureSummary": "Fix any of the following: Target has insufficient size (31px by 20.3px, should be at least 24px by 24px) Target has insufficient space to its closest neighbors. Safe clickable space has a diameter of 20.2px instead of at least 24px."
+        },
+        {
+          "url": "https://wwe.com/",
+          "selectors": [
+            ".node--type-gallery > .node__content.clearfix > .a2a_kit.a2a_kit_size_20.addtoany_list > .a2a_button_x[aria-label=\"X\"][href$=\"/#x\"]"
+          ],
+          "html": "<a class=\"a2a_button_x\" aria-label=\"X\" target=\"_blank\" rel=\"nofollow noopener\" href=\"/#x\">",
+          "failureSummary": "Fix any of the following: Target has insufficient size (31px by 20.3px, should be at least 24px by 24px) Target has insufficient space to its closest neighbors. Safe clickable space has a diameter of 20.2px instead of at least 24px."
+        },
+        {
+          "url": "https://wwe.com/",
+          "selectors": [
+            ".node--type-gallery > .node__content.clearfix > .a2a_kit.a2a_kit_size_20.addtoany_list > .a2a_dd.icon-svg.social-menu-toggle"
+          ],
+          "html": "<a class=\"a2a_dd icon-svg soci...\" href=\"https://www.addtoany...\" data-tracking-label=\"social|toggle\" aria-expanded=\"false\" aria-controls=\"extra-icons\" aria-label=\"Toggle\" target=\"_blank\" rel=\"noopener\" title=\"(opens in a new wind...\">",
+          "failureSummary": "Fix any of the following: Target has insufficient size (31px by 19px, should be at least 24px by 24px) Target has insufficient space to its closest neighbors. Safe clickable space has a diameter of 20.2px instead of at least 24px."
+        },
+        {
+          "url": "https://www.wwe.com/",
+          "selectors": [
+            ".node--type-gallery > .node__content.clearfix > .a2a_kit.a2a_kit_size_20.addtoany_list > .a2a_button_facebook[aria-label=\"Facebook\"][href$=\"/#facebook\"]"
+          ],
+          "html": "<a class=\"a2a_button_facebook\" aria-label=\"Facebook\" target=\"_blank\" rel=\"nofollow noopener\" href=\"/#facebook\">",
+          "failureSummary": "Fix any of the following: Target has insufficient size (31px by 20.3px, should be at least 24px by 24px) Target has insufficient space to its closest neighbors. Safe clickable space has a diameter of 20.2px instead of at least 24px."
+        },
+        {
+          "url": "https://www.wwe.com/",
+          "selectors": [
+            ".node--type-gallery > .node__content.clearfix > .a2a_kit.a2a_kit_size_20.addtoany_list > .a2a_button_x[aria-label=\"X\"][href$=\"/#x\"]"
+          ],
+          "html": "<a class=\"a2a_button_x\" aria-label=\"X\" target=\"_blank\" rel=\"nofollow noopener\" href=\"/#x\">",
+          "failureSummary": "Fix any of the following: Target has insufficient size (31px by 20.3px, should be at least 24px by 24px) Target has insufficient space to its closest neighbors. Safe clickable space has a diameter of 20.2px instead of at least 24px."
+        },
+        {
+          "url": "https://www.wwe.com/",
+          "selectors": [
+            ".node--type-gallery > .node__content.clearfix > .a2a_kit.a2a_kit_size_20.addtoany_list > .a2a_dd.icon-svg.social-menu-toggle"
+          ],
+          "html": "<a class=\"a2a_dd icon-svg soci...\" href=\"https://www.addtoany...\" data-tracking-label=\"social|toggle\" aria-expanded=\"false\" aria-controls=\"extra-icons\" aria-label=\"Toggle\">",
+          "failureSummary": "Fix any of the following: Target has insufficient size (31px by 19px, should be at least 24px by 24px) Target has insufficient space to its closest neighbors. Safe clickable space has a diameter of 20.2px instead of at least 24px."
+        }
+      ]
+    }
+  ],
+  "score": 78,
+  "fixOnce": [
+    {
+      "ruleId": "color-contrast",
+      "impact": "serious",
+      "pagesAffected": 29,
+      "pageCoverage": 0.58,
+      "totalOccurrences": 29,
+      "sharedPattern": "main/content",
+      "estimatedImpact": "Likely removes ~29 occurrence(s) across 29 page(s).",
+      "guidance": "Fix this once in the shared main/content template/component, then retest affected page types."
+    }
+  ],
+  "fixFirst": [
+    {
+      "ruleId": "document-title",
+      "impact": "serious",
+      "pagesAffected": 14,
+      "totalOccurrences": 14,
+      "priorityScore": 1176,
+      "guidance": "Resolve: Documents must have <title> element to aid in navigation. Apply fixes in reusable templates where possible.",
+      "help": "Documents must have <title> element to aid in navigation",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.11/document-title?application=axeAPI"
+    },
+    {
+      "ruleId": "html-has-lang",
+      "impact": "serious",
+      "pagesAffected": 14,
+      "totalOccurrences": 14,
+      "priorityScore": 1176,
+      "guidance": "Resolve: <html> element must have a lang attribute. Apply fixes in reusable templates where possible.",
+      "help": "<html> element must have a lang attribute",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.11/html-has-lang?application=axeAPI"
+    },
+    {
+      "ruleId": "target-size",
+      "impact": "serious",
+      "pagesAffected": 2,
+      "totalOccurrences": 6,
+      "priorityScore": 72,
+      "guidance": "Resolve: All touch targets must be 24px large, or leave sufficient space. Apply fixes in reusable templates where possible.",
+      "help": "All touch targets must be 24px large, or leave sufficient space",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.11/target-size?application=axeAPI"
+    }
+  ],
+  "journeySummary": {
+    "pagesWithStateScans": 0,
+    "statesScanned": 0,
+    "stateViolations": 0
+  },
+  "waiverSummary": {
+    "enabled": false,
+    "sourcePath": null,
+    "rulesLoaded": 0,
+    "rulesExpired": 0,
+    "suppressedViolations": 0,
+    "suppressedOccurrences": 0,
+    "matchedRuleIds": []
+  },
+  "coverageSummary": {
+    "discoveryMode": "crawl",
+    "sitemapUrlsDiscovered": 0,
+    "crawlLinksDiscovered": 289,
+    "pagesQueued": 50,
+    "pagesScanned": 50,
+    "pagesErrored": 13,
+    "pagesBlockedByRobots": 0,
+    "queueExhausted": false,
+    "maxPagesReached": true
+  },
+  "manualChecklist": [
+    {
+      "id": "keyboard-nav",
+      "title": "Keyboard-only Navigation",
+      "why": "Automation cannot fully validate natural tab order and workflow usability.",
+      "howToTest": "Tab through top navigation, menus, forms, and CTA buttons on key pages. Confirm logical order and no keyboard traps.",
+      "sampleUrls": [
+        "https://wwe.com/",
+        "https://www.ticketmaster.com/event/0100635FC1A1BF4B",
+        "https://www.ticketmaster.com/event/05006366CC7FB75A",
+        "https://www.ticketmaster.com/event/06006366AE9FD490",
+        "https://www.ticketmaster.com/event/0D00644CD4BF1019"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "screen-reader",
+      "title": "Screen Reader Smoke Test",
+      "why": "Semantic correctness does not guarantee understandable spoken output.",
+      "howToTest": "Using NVDA/JAWS/VoiceOver, verify page title, heading structure, landmark announcements, link names, and form labels.",
+      "sampleUrls": [
+        "https://wwe.com/",
+        "https://www.ticketmaster.com/event/0100635FC1A1BF4B",
+        "https://www.ticketmaster.com/event/05006366CC7FB75A",
+        "https://www.ticketmaster.com/event/06006366AE9FD490",
+        "https://www.ticketmaster.com/event/0D00644CD4BF1019"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "focus-visible",
+      "title": "Visible Focus Indicator",
+      "why": "Focus visibility quality often requires visual/manual verification.",
+      "howToTest": "Tab through interactive components and verify focus ring contrast, persistence, and clarity on all themes/components.",
+      "sampleUrls": [
+        "https://wwe.com/",
+        "https://www.ticketmaster.com/event/0100635FC1A1BF4B",
+        "https://www.ticketmaster.com/event/05006366CC7FB75A",
+        "https://www.ticketmaster.com/event/06006366AE9FD490",
+        "https://www.ticketmaster.com/event/0D00644CD4BF1019"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "forms-errors",
+      "title": "Forms, Validation, and Error Recovery",
+      "why": "Error messaging quality and recovery paths are not fully machine-detectable.",
+      "howToTest": "Submit forms with invalid input and verify clear error text, field association, focus movement, and correction flow.",
+      "sampleUrls": [
+        "https://wwe.com/",
+        "https://www.ticketmaster.com/event/0100635FC1A1BF4B",
+        "https://www.ticketmaster.com/event/05006366CC7FB75A",
+        "https://www.ticketmaster.com/event/06006366AE9FD490",
+        "https://www.ticketmaster.com/event/0D00644CD4BF1019"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "dynamic-content",
+      "title": "Dynamic UI States (menus/modals/accordions)",
+      "why": "Interaction states may still have accessibility issues beyond initial page load.",
+      "howToTest": "Open/close menus, modals, tabs, and accordions. Verify focus trap/return, escape behavior, and state announcements.",
+      "sampleUrls": [
+        "https://wwe.com/",
+        "https://www.ticketmaster.com/event/0100635FC1A1BF4B",
+        "https://www.ticketmaster.com/event/05006366CC7FB75A",
+        "https://www.ticketmaster.com/event/06006366AE9FD490",
+        "https://www.ticketmaster.com/event/0D00644CD4BF1019"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "meaning-quality",
+      "title": "Content Meaning Quality",
+      "why": "Alt text accuracy, instruction clarity, and wording quality require human judgment.",
+      "howToTest": "Review images, link text, headings, and instructions for clarity, context, and avoidance of ambiguous wording.",
+      "sampleUrls": [
+        "https://wwe.com/",
+        "https://www.ticketmaster.com/event/0100635FC1A1BF4B",
+        "https://www.ticketmaster.com/event/05006366CC7FB75A",
+        "https://www.ticketmaster.com/event/06006366AE9FD490",
+        "https://www.ticketmaster.com/event/0D00644CD4BF1019"
+      ],
+      "status": "pending"
+    }
+  ],
+  "scanDelta": {
+    "status": "none",
+    "previousRunId": null,
+    "previousFinishedAt": null,
+    "introducedRules": [],
+    "resolvedRules": [],
+    "changedRules": [],
+    "unchangedRules": 0
+  }
+}

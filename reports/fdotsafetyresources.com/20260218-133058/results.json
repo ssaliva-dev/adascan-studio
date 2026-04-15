@@ -1,0 +1,1079 @@
+{
+  "metadata": {
+    "site": "https://fdotsafetyresources.com/",
+    "origin": "https://fdotsafetyresources.com",
+    "sitemapTried": "https://fdotsafetyresources.com/sitemap.xml",
+    "discoveryMode": "sitemap",
+    "standard": "WCAG 2.2 AA",
+    "startedAt": "2026-02-18T13:30:25.304Z",
+    "finishedAt": "2026-02-18T13:30:58.695Z",
+    "maxPages": 50,
+    "concurrency": 3,
+    "timeoutMs": 30000,
+    "ignoreRobots": false,
+    "journeyScan": true,
+    "maxStatesPerPage": 3,
+    "automatedCoverageEstimate": 58,
+    "confidencePotentialWithManual": 80,
+    "toolVersions": {
+      "node": "v24.13.0",
+      "playwright": "1.58.2",
+      "axe-core": "4.11.1",
+      "fast-xml-parser": "4.5.3"
+    }
+  },
+  "pages": [
+    {
+      "url": "https://fdotsafetyresources.com/alert-today/e-blast-2023",
+      "title": "E-blast 2023 | FDOT Safety Resources",
+      "statusCode": 200,
+      "loadMs": 1494,
+      "error": null,
+      "statesScanned": 0,
+      "stateViolations": 0
+    },
+    {
+      "url": "https://fdotsafetyresources.com/safety-newsletter/issue-no-7-april-2024-fdot-district-six-safety-newsletter",
+      "title": "Issue No 7 – April 2024 – FDOT District Six – SAFETY NEWSLETTER | FDOT Safety Resources",
+      "statusCode": 200,
+      "loadMs": 1519,
+      "error": null,
+      "statesScanned": 0,
+      "stateViolations": 0
+    },
+    {
+      "url": "https://fdotsafetyresources.com/ctst/community-traffic-safety-team-ctst",
+      "title": "Community Traffic Safety Team (CTST) | FDOT Safety Resources",
+      "statusCode": 200,
+      "loadMs": 1620,
+      "error": null,
+      "statesScanned": 0,
+      "stateViolations": 0
+    },
+    {
+      "url": "https://fdotsafetyresources.com/alert-today/press-release-2",
+      "title": "Press Release | FDOT Safety Resources",
+      "statusCode": 200,
+      "loadMs": 941,
+      "error": null,
+      "statesScanned": 0,
+      "stateViolations": 0
+    },
+    {
+      "url": "https://fdotsafetyresources.com/alert-today/meeting-videos",
+      "title": "Meeting Videos | FDOT Safety Resources",
+      "statusCode": 200,
+      "loadMs": 963,
+      "error": null,
+      "statesScanned": 0,
+      "stateViolations": 0
+    },
+    {
+      "url": "https://fdotsafetyresources.com/alert-today/meeting-video-2023",
+      "title": "Meeting Video 2023 | FDOT Safety Resources",
+      "statusCode": 200,
+      "loadMs": 907,
+      "error": null,
+      "statesScanned": 0,
+      "stateViolations": 0
+    },
+    {
+      "url": "https://fdotsafetyresources.com/alert-today/social-media-2023",
+      "title": "Social Media 2023 | FDOT Safety Resources",
+      "statusCode": 200,
+      "loadMs": 848,
+      "error": null,
+      "statesScanned": 0,
+      "stateViolations": 0
+    },
+    {
+      "url": "https://fdotsafetyresources.com/alert-today/press-release-2024",
+      "title": "Press Release 2024 | FDOT Safety Resources",
+      "statusCode": 200,
+      "loadMs": 838,
+      "error": null,
+      "statesScanned": 0,
+      "stateViolations": 0
+    },
+    {
+      "url": "https://fdotsafetyresources.com/alert-today/social-media-post-schedule-2024",
+      "title": "Social Media Post & Schedule 2024 | FDOT Safety Resources",
+      "statusCode": 200,
+      "loadMs": 963,
+      "error": null,
+      "statesScanned": 0,
+      "stateViolations": 0
+    },
+    {
+      "url": "https://fdotsafetyresources.com/alert-today/2024-kick-off-meeting-video",
+      "title": "2024 Kick-Off Meeting Video | FDOT Safety Resources",
+      "statusCode": 200,
+      "loadMs": 862,
+      "error": null,
+      "statesScanned": 0,
+      "stateViolations": 0
+    },
+    {
+      "url": "https://fdotsafetyresources.com/drivesafe/campaign-summary-reports-2",
+      "title": "Campaign Summary Reports | FDOT Safety Resources",
+      "statusCode": 200,
+      "loadMs": 812,
+      "error": null,
+      "statesScanned": 0,
+      "stateViolations": 0
+    },
+    {
+      "url": "https://fdotsafetyresources.com/drivesafe/2024-campaign-summary-reports",
+      "title": "2024 Campaign Summary Reports | FDOT Safety Resources",
+      "statusCode": 200,
+      "loadMs": 849,
+      "error": null,
+      "statesScanned": 0,
+      "stateViolations": 0
+    },
+    {
+      "url": "https://fdotsafetyresources.com/drivesafe/2023-campaign-summary-reports",
+      "title": "2023 Campaign Summary Reports | FDOT Safety Resources",
+      "statusCode": 200,
+      "loadMs": 825,
+      "error": null,
+      "statesScanned": 0,
+      "stateViolations": 0
+    },
+    {
+      "url": "https://fdotsafetyresources.com/putitdown/campaign-summary-reports-3",
+      "title": "Campaign Summary Reports | FDOT Safety Resources",
+      "statusCode": 200,
+      "loadMs": 854,
+      "error": null,
+      "statesScanned": 0,
+      "stateViolations": 0
+    },
+    {
+      "url": "https://fdotsafetyresources.com/putitdown/2024-campaign-summary-reports-2",
+      "title": "2024 Campaign Summary Reports | FDOT Safety Resources",
+      "statusCode": 200,
+      "loadMs": 891,
+      "error": null,
+      "statesScanned": 0,
+      "stateViolations": 0
+    },
+    {
+      "url": "https://fdotsafetyresources.com/drivesafe/e-blast",
+      "title": "Kick-Off Meetings | FDOT Safety Resources",
+      "statusCode": 200,
+      "loadMs": 866,
+      "error": null,
+      "statesScanned": 0,
+      "stateViolations": 0
+    },
+    {
+      "url": "https://fdotsafetyresources.com/drivesafe/2023-e-blast",
+      "title": "2023 E-Blast | FDOT Safety Resources",
+      "statusCode": 200,
+      "loadMs": 955,
+      "error": null,
+      "statesScanned": 0,
+      "stateViolations": 0
+    },
+    {
+      "url": "https://fdotsafetyresources.com/drivesafe/2024-e-blast",
+      "title": "2024 E-Blast | FDOT Safety Resources",
+      "statusCode": 200,
+      "loadMs": 877,
+      "error": null,
+      "statesScanned": 0,
+      "stateViolations": 0
+    },
+    {
+      "url": "https://fdotsafetyresources.com/drivesafe/2023-kick-off-meeting",
+      "title": "2023 Kick Off Meeting | FDOT Safety Resources",
+      "statusCode": 200,
+      "loadMs": 948,
+      "error": null,
+      "statesScanned": 0,
+      "stateViolations": 0
+    },
+    {
+      "url": "https://fdotsafetyresources.com/drivesafe/2024-kick-off-meeting",
+      "title": "2024 Kick-Off Meeting | FDOT Safety Resources",
+      "statusCode": 200,
+      "loadMs": 888,
+      "error": null,
+      "statesScanned": 0,
+      "stateViolations": 0
+    },
+    {
+      "url": "https://fdotsafetyresources.com/drivesafe/e-blast-2",
+      "title": "E-Blast | FDOT Safety Resources",
+      "statusCode": 200,
+      "loadMs": 836,
+      "error": null,
+      "statesScanned": 0,
+      "stateViolations": 0
+    },
+    {
+      "url": "https://fdotsafetyresources.com/alert-today/event-calendars",
+      "title": "Event Calendars | FDOT Safety Resources",
+      "statusCode": 200,
+      "loadMs": 915,
+      "error": null,
+      "statesScanned": 0,
+      "stateViolations": 0
+    },
+    {
+      "url": "https://fdotsafetyresources.com/alert-today/2024-tip-cards",
+      "title": "2024 Tip Cards | FDOT Safety Resources",
+      "statusCode": 200,
+      "loadMs": 926,
+      "error": null,
+      "statesScanned": 0,
+      "stateViolations": 0
+    },
+    {
+      "url": "https://fdotsafetyresources.com/alert-today/2025-tip-cards",
+      "title": "2025 Tip Cards | FDOT Safety Resources",
+      "statusCode": 200,
+      "loadMs": 879,
+      "error": null,
+      "statesScanned": 0,
+      "stateViolations": 0
+    },
+    {
+      "url": "https://fdotsafetyresources.com/drivesafe/banners",
+      "title": "Banners | FDOT Safety Resources",
+      "statusCode": 200,
+      "loadMs": 890,
+      "error": null,
+      "statesScanned": 0,
+      "stateViolations": 0
+    },
+    {
+      "url": "https://fdotsafetyresources.com/drivesafe/tip-cards",
+      "title": "Tip Cards | FDOT Safety Resources",
+      "statusCode": 200,
+      "loadMs": 822,
+      "error": null,
+      "statesScanned": 0,
+      "stateViolations": 0
+    },
+    {
+      "url": "https://fdotsafetyresources.com/drivesafe/press-release",
+      "title": "Press Release | FDOT Safety Resources",
+      "statusCode": 200,
+      "loadMs": 939,
+      "error": null,
+      "statesScanned": 0,
+      "stateViolations": 0
+    },
+    {
+      "url": "https://fdotsafetyresources.com/drivesafe/current-schedules-2",
+      "title": "Current Schedules | FDOT Safety Resources",
+      "statusCode": 200,
+      "loadMs": 829,
+      "error": null,
+      "statesScanned": 0,
+      "stateViolations": 0
+    },
+    {
+      "url": "https://fdotsafetyresources.com/drivesafe/past-schedules-2",
+      "title": "Past Schedules | FDOT Safety Resources",
+      "statusCode": 200,
+      "loadMs": 839,
+      "error": null,
+      "statesScanned": 0,
+      "stateViolations": 0
+    },
+    {
+      "url": "https://fdotsafetyresources.com/drivesafe/social-media-graphics-schedule",
+      "title": "Social Media Graphics & Schedule | FDOT Safety Resources",
+      "statusCode": 200,
+      "loadMs": 860,
+      "error": null,
+      "statesScanned": 0,
+      "stateViolations": 0
+    },
+    {
+      "url": "https://fdotsafetyresources.com/drivesafe/social-media-graphics-schedule-2023",
+      "title": "Social Media Graphics & Schedule 2023 | FDOT Safety Resources",
+      "statusCode": 200,
+      "loadMs": 841,
+      "error": null,
+      "statesScanned": 0,
+      "stateViolations": 0
+    },
+    {
+      "url": "https://fdotsafetyresources.com/drivesafe/social-media-graphics-schedule-2024",
+      "title": "Social Media Graphics & Schedule 2024 | FDOT Safety Resources",
+      "statusCode": 200,
+      "loadMs": 858,
+      "error": null,
+      "statesScanned": 0,
+      "stateViolations": 0
+    },
+    {
+      "url": "https://fdotsafetyresources.com/putitdown/2023-campaign-summary-reports-2",
+      "title": "2023 Campaign Summary Reports | FDOT Safety Resources",
+      "statusCode": 200,
+      "loadMs": 786,
+      "error": null,
+      "statesScanned": 0,
+      "stateViolations": 0
+    },
+    {
+      "url": "https://fdotsafetyresources.com/putitdown/police-enforcement-events",
+      "title": "Police Enforcement Events | FDOT Safety Resources",
+      "statusCode": 200,
+      "loadMs": 1010,
+      "error": null,
+      "statesScanned": 0,
+      "stateViolations": 0
+    },
+    {
+      "url": "https://fdotsafetyresources.com/putitdown/put-it-down-eblast-2022",
+      "title": "Put It Down EBlast 2022 | FDOT Safety Resources",
+      "statusCode": 200,
+      "loadMs": 932,
+      "error": null,
+      "statesScanned": 0,
+      "stateViolations": 0
+    },
+    {
+      "url": "https://fdotsafetyresources.com/putitdown/put-it-down-eblast-2024",
+      "title": "Put It Down Eblast 2024 | FDOT Safety Resources",
+      "statusCode": 200,
+      "loadMs": 895,
+      "error": null,
+      "statesScanned": 0,
+      "stateViolations": 0
+    },
+    {
+      "url": "https://fdotsafetyresources.com/putitdown/2024-eblast-1",
+      "title": "2024 Eblast 1 | FDOT Safety Resources",
+      "statusCode": 200,
+      "loadMs": 834,
+      "error": null,
+      "statesScanned": 0,
+      "stateViolations": 0
+    },
+    {
+      "url": "https://fdotsafetyresources.com/putitdown/2024-eblast-2",
+      "title": "2024 Eblast 2 | FDOT Safety Resources",
+      "statusCode": 200,
+      "loadMs": 823,
+      "error": null,
+      "statesScanned": 0,
+      "stateViolations": 0
+    },
+    {
+      "url": "https://fdotsafetyresources.com/putitdown/partner-kick-off-recordings",
+      "title": "Partner Kick Off Recordings | FDOT Safety Resources",
+      "statusCode": 200,
+      "loadMs": 947,
+      "error": null,
+      "statesScanned": 0,
+      "stateViolations": 0
+    },
+    {
+      "url": "https://fdotsafetyresources.com/target-zero/tip-cards-3",
+      "title": "Tip Cards | FDOT Safety Resources",
+      "statusCode": 200,
+      "loadMs": 866,
+      "error": null,
+      "statesScanned": 0,
+      "stateViolations": 0
+    },
+    {
+      "url": "https://fdotsafetyresources.com/target-zero/posters",
+      "title": "Posters | FDOT Safety Resources",
+      "statusCode": 200,
+      "loadMs": 1026,
+      "error": null,
+      "statesScanned": 0,
+      "stateViolations": 0
+    },
+    {
+      "url": "https://fdotsafetyresources.com/target-zero/safety-trivia",
+      "title": "Safety Trivia | FDOT Safety Resources",
+      "statusCode": 200,
+      "loadMs": 838,
+      "error": null,
+      "statesScanned": 0,
+      "stateViolations": 0
+    },
+    {
+      "url": "https://fdotsafetyresources.com/putitdown/social-media-graphics-schedule-2",
+      "title": "Social Media Graphics & Schedule | FDOT Safety Resources",
+      "statusCode": 200,
+      "loadMs": 920,
+      "error": null,
+      "statesScanned": 0,
+      "stateViolations": 0
+    },
+    {
+      "url": "https://fdotsafetyresources.com/putitdown/2025-social-media-schedule-graphics",
+      "title": "2025 Social Media Schedule & Graphics | FDOT Safety Resources",
+      "statusCode": 200,
+      "loadMs": 1221,
+      "error": null,
+      "statesScanned": 0,
+      "stateViolations": 0
+    },
+    {
+      "url": "https://fdotsafetyresources.com/putitdown/press-release-3",
+      "title": "Press Release | FDOT Safety Resources",
+      "statusCode": 200,
+      "loadMs": 1086,
+      "error": null,
+      "statesScanned": 0,
+      "stateViolations": 0
+    },
+    {
+      "url": "https://fdotsafetyresources.com/putitdown/event-calendar-2",
+      "title": "Event Calendar | FDOT Safety Resources",
+      "statusCode": 200,
+      "loadMs": 861,
+      "error": null,
+      "statesScanned": 0,
+      "stateViolations": 0
+    },
+    {
+      "url": "https://fdotsafetyresources.com/putitdown/2025-calendar-events",
+      "title": "2025 Calendar Events | FDOT Safety Resources",
+      "statusCode": 200,
+      "loadMs": 808,
+      "error": null,
+      "statesScanned": 0,
+      "stateViolations": 0
+    },
+    {
+      "url": "https://fdotsafetyresources.com/safety-newsletter/issue-no-9-fdot-district-six-traffic-operations-safety-newsletter",
+      "title": "Issue No. 9 – FDOT DISTRICT SIX – TRAFFIC OPERATIONS – SAFETY NEWSLETTER | FDOT Safety Resources",
+      "statusCode": 200,
+      "loadMs": 812,
+      "error": null,
+      "statesScanned": 0,
+      "stateViolations": 0
+    },
+    {
+      "url": "https://fdotsafetyresources.com/putitdown/2025-press-releases",
+      "title": "2025 Press Releases | FDOT Safety Resources",
+      "statusCode": 200,
+      "loadMs": 848,
+      "error": null,
+      "statesScanned": 0,
+      "stateViolations": 0
+    },
+    {
+      "url": "https://fdotsafetyresources.com/putitdown/public-service-announcements-psa",
+      "title": "Public Service Announcements (PSA) | FDOT Safety Resources",
+      "statusCode": 200,
+      "loadMs": 849,
+      "error": null,
+      "statesScanned": 0,
+      "stateViolations": 0
+    }
+  ],
+  "violations": [
+    {
+      "url": "https://fdotsafetyresources.com/safety-newsletter/issue-no-7-april-2024-fdot-district-six-safety-newsletter",
+      "ruleId": "color-contrast",
+      "impact": "serious",
+      "help": "Elements must meet minimum color contrast ratio thresholds",
+      "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.11/color-contrast?application=axeAPI",
+      "tags": [
+        "cat.color",
+        "wcag2aa",
+        "wcag143",
+        "TTv5",
+        "TT13.c",
+        "EN-301-549",
+        "EN-9.1.4.3",
+        "ACT",
+        "RGAAv4",
+        "RGAA-3.2.1"
+      ],
+      "nodes": [
+        {
+          "target": [
+            ".elementor-element-eabb224 > .elementor-widget-container"
+          ],
+          "html": "<div class=\"elementor-widget-container\">",
+          "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 4.29 (foreground color: #7a7a7a, background color: #ffffff, font size: 15.0pt (20px), font weight: normal). Expected contrast ratio of 4.5:1",
+          "impact": "serious"
+        }
+      ]
+    },
+    {
+      "url": "https://fdotsafetyresources.com/ctst/community-traffic-safety-team-ctst",
+      "ruleId": "aria-required-children",
+      "impact": "critical",
+      "help": "Certain ARIA roles must contain particular children",
+      "description": "Ensure elements with an ARIA role that require child roles contain them",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.11/aria-required-children?application=axeAPI",
+      "tags": [
+        "cat.aria",
+        "wcag2a",
+        "wcag131",
+        "EN-301-549",
+        "EN-9.1.3.1",
+        "RGAAv4",
+        "RGAA-9.3.1"
+      ],
+      "nodes": [
+        {
+          "target": [
+            ".elementor-loop-container"
+          ],
+          "html": "<div class=\"elementor-loop-container elementor-grid\" role=\"list\">",
+          "failureSummary": "Fix any of the following:\n  Element has children which are not allowed: h1[tabindex]",
+          "impact": "critical"
+        }
+      ]
+    },
+    {
+      "url": "https://fdotsafetyresources.com/ctst/community-traffic-safety-team-ctst",
+      "ruleId": "color-contrast",
+      "impact": "serious",
+      "help": "Elements must meet minimum color contrast ratio thresholds",
+      "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.11/color-contrast?application=axeAPI",
+      "tags": [
+        "cat.color",
+        "wcag2aa",
+        "wcag143",
+        "TTv5",
+        "TT13.c",
+        "EN-301-549",
+        "EN-9.1.4.3",
+        "ACT",
+        "RGAAv4",
+        "RGAA-3.2.1"
+      ],
+      "nodes": [
+        {
+          "target": [
+            ".elementor-element-76e78d6 > .elementor-widget-container > .elementToProof:nth-child(1)"
+          ],
+          "html": "<div class=\"elementToProof\">The Florida Department of Transportation is well aware that building safe roads does not in itself solve the problem of traffic fatalities and injuries.&nbsp; With this in mind the Community Traffic Safety Program was developed.</div>",
+          "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 3.76 (foreground color: #7a7a7a, background color: #f0f0f0, font size: 13.5pt (18px), font weight: normal). Expected contrast ratio of 4.5:1",
+          "impact": "serious"
+        },
+        {
+          "target": [
+            ".elementor-element-76e78d6 > .elementor-widget-container > .elementToProof:nth-child(3)"
+          ],
+          "html": "<div class=\"elementToProof\">",
+          "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 3.76 (foreground color: #7a7a7a, background color: #f0f0f0, font size: 13.5pt (18px), font weight: normal). Expected contrast ratio of 4.5:1",
+          "impact": "serious"
+        },
+        {
+          "target": [
+            ".elementToProof:nth-child(5)"
+          ],
+          "html": "<div class=\"elementToProof\">",
+          "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 3.76 (foreground color: #7a7a7a, background color: #f0f0f0, font size: 13.5pt (18px), font weight: normal). Expected contrast ratio of 4.5:1",
+          "impact": "serious"
+        },
+        {
+          "target": [
+            "h4"
+          ],
+          "html": "<h4>JOIN A CTST TEAM &amp; CONTACT US TODAY&nbsp;<br><br></h4>",
+          "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 3.22 (foreground color: #7a7a7a, background color: #dfdfdf, font size: 15.0pt (20px), font weight: normal). Expected contrast ratio of 4.5:1",
+          "impact": "serious"
+        },
+        {
+          "target": [
+            "b"
+          ],
+          "html": "<b>Shieda Castillo<br></b>",
+          "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 3.22 (foreground color: #7a7a7a, background color: #dfdfdf, font size: 15.0pt (20px), font weight: normal). Expected contrast ratio of 4.5:1",
+          "impact": "serious"
+        },
+        {
+          "target": [
+            ".elementor-element-487eb29 > .elementor-widget-container > .elementToProof:nth-child(3)"
+          ],
+          "html": "<div class=\"elementToProof\">Community Safety Traffic Specialist</div>",
+          "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 3.22 (foreground color: #7a7a7a, background color: #dfdfdf, font size: 15.0pt (20px), font weight: normal). Expected contrast ratio of 4.5:1",
+          "impact": "serious"
+        },
+        {
+          "target": [
+            ".elementToProof:nth-child(4)"
+          ],
+          "html": "<div class=\"elementToProof\">Florida Department of Transportation, District Six</div>",
+          "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 3.22 (foreground color: #7a7a7a, background color: #dfdfdf, font size: 15.0pt (20px), font weight: normal). Expected contrast ratio of 4.5:1",
+          "impact": "serious"
+        },
+        {
+          "target": [
+            ".elementor-element-487eb29 > .elementor-widget-container > div:nth-child(5)"
+          ],
+          "html": "<div>Direct Phone: (305) 956-2224<br>Email: <a href=\"mailto:Shieda.Castillo@dot.state.fl.us\" data-original-outline=\"\" data-original-offset=\"\" data-original-color=\"\" style=\"text-decoration: underline;\">Shieda.Castillo@dot.state.fl.us</a></div>",
+          "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 3.22 (foreground color: #7a7a7a, background color: #dfdfdf, font size: 15.0pt (20px), font weight: normal). Expected contrast ratio of 4.5:1",
+          "impact": "serious"
+        },
+        {
+          "target": [
+            ".e-loop-item-8269 > .elementor-element-3bb1691.e-con-boxed[data-id=\"3bb1691\"] > .e-con-inner > .elementor-element-6d32c16.elementor-widget-theme-post-excerpt[data-id=\"6d32c16\"] > .elementor-widget-container"
+          ],
+          "html": "<div class=\"elementor-widget-container\"> 2/19/2026 - 10:00 A.M.</div>",
+          "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 3.22 (foreground color: #7a7a7a, background color: #dfdfdf, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1",
+          "impact": "serious"
+        },
+        {
+          "target": [
+            ".e-loop-item-8267 > .elementor-element-3bb1691.e-con-boxed[data-id=\"3bb1691\"] > .e-con-inner > .elementor-element-6d32c16.elementor-widget-theme-post-excerpt[data-id=\"6d32c16\"] > .elementor-widget-container"
+          ],
+          "html": "<div class=\"elementor-widget-container\"> 02/20/2026 - 10:00 A.M.</div>",
+          "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 3.22 (foreground color: #7a7a7a, background color: #dfdfdf, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1",
+          "impact": "serious"
+        }
+      ]
+    },
+    {
+      "url": "https://fdotsafetyresources.com/putitdown/police-enforcement-events",
+      "ruleId": "aria-required-children",
+      "impact": "critical",
+      "help": "Certain ARIA roles must contain particular children",
+      "description": "Ensure elements with an ARIA role that require child roles contain them",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.11/aria-required-children?application=axeAPI",
+      "tags": [
+        "cat.aria",
+        "wcag2a",
+        "wcag131",
+        "EN-301-549",
+        "EN-9.1.3.1",
+        "RGAAv4",
+        "RGAA-9.3.1"
+      ],
+      "nodes": [
+        {
+          "target": [
+            ".elementor-loop-container"
+          ],
+          "html": "<div class=\"elementor-loop-container elementor-grid\" role=\"list\">",
+          "failureSummary": "Fix any of the following:\n  Element has children which are not allowed: h2[tabindex], img[tabindex], a[tabindex]",
+          "impact": "critical"
+        }
+      ]
+    },
+    {
+      "url": "https://fdotsafetyresources.com/putitdown/put-it-down-eblast-2022",
+      "ruleId": "aria-required-children",
+      "impact": "critical",
+      "help": "Certain ARIA roles must contain particular children",
+      "description": "Ensure elements with an ARIA role that require child roles contain them",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.11/aria-required-children?application=axeAPI",
+      "tags": [
+        "cat.aria",
+        "wcag2a",
+        "wcag131",
+        "EN-301-549",
+        "EN-9.1.3.1",
+        "RGAAv4",
+        "RGAA-9.3.1"
+      ],
+      "nodes": [
+        {
+          "target": [
+            ".elementor-loop-container"
+          ],
+          "html": "<div class=\"elementor-loop-container elementor-grid\" role=\"list\">",
+          "failureSummary": "Fix any of the following:\n  Element has children which are not allowed: img[tabindex], h2[tabindex], a[tabindex]",
+          "impact": "critical"
+        }
+      ]
+    },
+    {
+      "url": "https://fdotsafetyresources.com/putitdown/put-it-down-eblast-2024",
+      "ruleId": "aria-required-children",
+      "impact": "critical",
+      "help": "Certain ARIA roles must contain particular children",
+      "description": "Ensure elements with an ARIA role that require child roles contain them",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.11/aria-required-children?application=axeAPI",
+      "tags": [
+        "cat.aria",
+        "wcag2a",
+        "wcag131",
+        "EN-301-549",
+        "EN-9.1.3.1",
+        "RGAAv4",
+        "RGAA-9.3.1"
+      ],
+      "nodes": [
+        {
+          "target": [
+            ".elementor-loop-container"
+          ],
+          "html": "<div class=\"elementor-loop-container elementor-grid\" role=\"list\">",
+          "failureSummary": "Fix any of the following:\n  Element has children which are not allowed: img[tabindex], h1[tabindex], a[tabindex]",
+          "impact": "critical"
+        }
+      ]
+    },
+    {
+      "url": "https://fdotsafetyresources.com/safety-newsletter/issue-no-9-fdot-district-six-traffic-operations-safety-newsletter",
+      "ruleId": "color-contrast",
+      "impact": "serious",
+      "help": "Elements must meet minimum color contrast ratio thresholds",
+      "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.11/color-contrast?application=axeAPI",
+      "tags": [
+        "cat.color",
+        "wcag2aa",
+        "wcag143",
+        "TTv5",
+        "TT13.c",
+        "EN-301-549",
+        "EN-9.1.4.3",
+        "ACT",
+        "RGAAv4",
+        "RGAA-3.2.1"
+      ],
+      "nodes": [
+        {
+          "target": [
+            ".elementor-element-e8bd624 > .elementor-widget-container > p"
+          ],
+          "html": "<p>",
+          "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 4.29 (foreground color: #7a7a7a, background color: #ffffff, font size: 15.0pt (20px), font weight: normal). Expected contrast ratio of 4.5:1",
+          "impact": "serious"
+        }
+      ]
+    }
+  ],
+  "groupedIssues": [
+    {
+      "ruleId": "aria-required-children",
+      "impact": "critical",
+      "help": "Certain ARIA roles must contain particular children",
+      "description": "Ensure elements with an ARIA role that require child roles contain them",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.11/aria-required-children?application=axeAPI",
+      "tags": [
+        "EN-301-549",
+        "EN-9.1.3.1",
+        "RGAA-9.3.1",
+        "RGAAv4",
+        "cat.aria",
+        "wcag131",
+        "wcag2a"
+      ],
+      "wcagTags": [
+        "wcag131",
+        "wcag2a"
+      ],
+      "totalOccurrences": 4,
+      "pagesAffected": 4,
+      "pageCoverage": 0.08,
+      "topPages": [
+        {
+          "url": "https://fdotsafetyresources.com/ctst/community-traffic-safety-team-ctst",
+          "occurrences": 1
+        },
+        {
+          "url": "https://fdotsafetyresources.com/putitdown/police-enforcement-events",
+          "occurrences": 1
+        },
+        {
+          "url": "https://fdotsafetyresources.com/putitdown/put-it-down-eblast-2022",
+          "occurrences": 1
+        },
+        {
+          "url": "https://fdotsafetyresources.com/putitdown/put-it-down-eblast-2024",
+          "occurrences": 1
+        }
+      ],
+      "occurrences": [
+        {
+          "url": "https://fdotsafetyresources.com/ctst/community-traffic-safety-team-ctst",
+          "selectors": [
+            ".elementor-loop-container"
+          ],
+          "html": "<div class=\"elementor-loop-container elementor-grid\" role=\"list\">",
+          "failureSummary": "Fix any of the following:\n  Element has children which are not allowed: h1[tabindex]"
+        },
+        {
+          "url": "https://fdotsafetyresources.com/putitdown/police-enforcement-events",
+          "selectors": [
+            ".elementor-loop-container"
+          ],
+          "html": "<div class=\"elementor-loop-container elementor-grid\" role=\"list\">",
+          "failureSummary": "Fix any of the following:\n  Element has children which are not allowed: h2[tabindex], img[tabindex], a[tabindex]"
+        },
+        {
+          "url": "https://fdotsafetyresources.com/putitdown/put-it-down-eblast-2022",
+          "selectors": [
+            ".elementor-loop-container"
+          ],
+          "html": "<div class=\"elementor-loop-container elementor-grid\" role=\"list\">",
+          "failureSummary": "Fix any of the following:\n  Element has children which are not allowed: img[tabindex], h2[tabindex], a[tabindex]"
+        },
+        {
+          "url": "https://fdotsafetyresources.com/putitdown/put-it-down-eblast-2024",
+          "selectors": [
+            ".elementor-loop-container"
+          ],
+          "html": "<div class=\"elementor-loop-container elementor-grid\" role=\"list\">",
+          "failureSummary": "Fix any of the following:\n  Element has children which are not allowed: img[tabindex], h1[tabindex], a[tabindex]"
+        }
+      ]
+    },
+    {
+      "ruleId": "color-contrast",
+      "impact": "serious",
+      "help": "Elements must meet minimum color contrast ratio thresholds",
+      "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.11/color-contrast?application=axeAPI",
+      "tags": [
+        "ACT",
+        "EN-301-549",
+        "EN-9.1.4.3",
+        "RGAA-3.2.1",
+        "RGAAv4",
+        "TT13.c",
+        "TTv5",
+        "cat.color",
+        "wcag143",
+        "wcag2aa"
+      ],
+      "wcagTags": [
+        "wcag143",
+        "wcag2aa"
+      ],
+      "totalOccurrences": 12,
+      "pagesAffected": 3,
+      "pageCoverage": 0.06,
+      "topPages": [
+        {
+          "url": "https://fdotsafetyresources.com/ctst/community-traffic-safety-team-ctst",
+          "occurrences": 10
+        },
+        {
+          "url": "https://fdotsafetyresources.com/safety-newsletter/issue-no-7-april-2024-fdot-district-six-safety-newsletter",
+          "occurrences": 1
+        },
+        {
+          "url": "https://fdotsafetyresources.com/safety-newsletter/issue-no-9-fdot-district-six-traffic-operations-safety-newsletter",
+          "occurrences": 1
+        }
+      ],
+      "occurrences": [
+        {
+          "url": "https://fdotsafetyresources.com/safety-newsletter/issue-no-7-april-2024-fdot-district-six-safety-newsletter",
+          "selectors": [
+            ".elementor-element-eabb224 > .elementor-widget-container"
+          ],
+          "html": "<div class=\"elementor-widget-container\">",
+          "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 4.29 (foreground color: #7a7a7a, background color: #ffffff, font size: 15.0pt (20px), font weight: normal). Expected contrast ratio of 4.5:1"
+        },
+        {
+          "url": "https://fdotsafetyresources.com/ctst/community-traffic-safety-team-ctst",
+          "selectors": [
+            ".elementor-element-76e78d6 > .elementor-widget-container > .elementToProof:nth-child(1)"
+          ],
+          "html": "<div class=\"elementToProof\">The Florida Department of Transportation is well aware that building safe roads does not in itself solve the problem of traffic fatalities and injuries.&nbsp; With this in mind the Community Traffic Safety Program was developed.</div>",
+          "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 3.76 (foreground color: #7a7a7a, background color: #f0f0f0, font size: 13.5pt (18px), font weight: normal). Expected contrast ratio of 4.5:1"
+        },
+        {
+          "url": "https://fdotsafetyresources.com/ctst/community-traffic-safety-team-ctst",
+          "selectors": [
+            ".elementor-element-76e78d6 > .elementor-widget-container > .elementToProof:nth-child(3)"
+          ],
+          "html": "<div class=\"elementToProof\">",
+          "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 3.76 (foreground color: #7a7a7a, background color: #f0f0f0, font size: 13.5pt (18px), font weight: normal). Expected contrast ratio of 4.5:1"
+        },
+        {
+          "url": "https://fdotsafetyresources.com/ctst/community-traffic-safety-team-ctst",
+          "selectors": [
+            ".elementToProof:nth-child(5)"
+          ],
+          "html": "<div class=\"elementToProof\">",
+          "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 3.76 (foreground color: #7a7a7a, background color: #f0f0f0, font size: 13.5pt (18px), font weight: normal). Expected contrast ratio of 4.5:1"
+        },
+        {
+          "url": "https://fdotsafetyresources.com/ctst/community-traffic-safety-team-ctst",
+          "selectors": [
+            "h4"
+          ],
+          "html": "<h4>JOIN A CTST TEAM &amp; CONTACT US TODAY&nbsp;<br><br></h4>",
+          "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 3.22 (foreground color: #7a7a7a, background color: #dfdfdf, font size: 15.0pt (20px), font weight: normal). Expected contrast ratio of 4.5:1"
+        },
+        {
+          "url": "https://fdotsafetyresources.com/ctst/community-traffic-safety-team-ctst",
+          "selectors": [
+            "b"
+          ],
+          "html": "<b>Shieda Castillo<br></b>",
+          "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 3.22 (foreground color: #7a7a7a, background color: #dfdfdf, font size: 15.0pt (20px), font weight: normal). Expected contrast ratio of 4.5:1"
+        },
+        {
+          "url": "https://fdotsafetyresources.com/ctst/community-traffic-safety-team-ctst",
+          "selectors": [
+            ".elementor-element-487eb29 > .elementor-widget-container > .elementToProof:nth-child(3)"
+          ],
+          "html": "<div class=\"elementToProof\">Community Safety Traffic Specialist</div>",
+          "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 3.22 (foreground color: #7a7a7a, background color: #dfdfdf, font size: 15.0pt (20px), font weight: normal). Expected contrast ratio of 4.5:1"
+        },
+        {
+          "url": "https://fdotsafetyresources.com/ctst/community-traffic-safety-team-ctst",
+          "selectors": [
+            ".elementToProof:nth-child(4)"
+          ],
+          "html": "<div class=\"elementToProof\">Florida Department of Transportation, District Six</div>",
+          "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 3.22 (foreground color: #7a7a7a, background color: #dfdfdf, font size: 15.0pt (20px), font weight: normal). Expected contrast ratio of 4.5:1"
+        },
+        {
+          "url": "https://fdotsafetyresources.com/ctst/community-traffic-safety-team-ctst",
+          "selectors": [
+            ".elementor-element-487eb29 > .elementor-widget-container > div:nth-child(5)"
+          ],
+          "html": "<div>Direct Phone: (305) 956-2224<br>Email: <a href=\"mailto:Shieda.Castillo@dot.state.fl.us\" data-original-outline=\"\" data-original-offset=\"\" data-original-color=\"\" style=\"text-decoration: underline;\">Shieda.Castillo@dot.state.fl.us</a></div>",
+          "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 3.22 (foreground color: #7a7a7a, background color: #dfdfdf, font size: 15.0pt (20px), font weight: normal). Expected contrast ratio of 4.5:1"
+        },
+        {
+          "url": "https://fdotsafetyresources.com/ctst/community-traffic-safety-team-ctst",
+          "selectors": [
+            ".e-loop-item-8269 > .elementor-element-3bb1691.e-con-boxed[data-id=\"3bb1691\"] > .e-con-inner > .elementor-element-6d32c16.elementor-widget-theme-post-excerpt[data-id=\"6d32c16\"] > .elementor-widget-container"
+          ],
+          "html": "<div class=\"elementor-widget-container\"> 2/19/2026 - 10:00 A.M.</div>",
+          "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 3.22 (foreground color: #7a7a7a, background color: #dfdfdf, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1"
+        },
+        {
+          "url": "https://fdotsafetyresources.com/ctst/community-traffic-safety-team-ctst",
+          "selectors": [
+            ".e-loop-item-8267 > .elementor-element-3bb1691.e-con-boxed[data-id=\"3bb1691\"] > .e-con-inner > .elementor-element-6d32c16.elementor-widget-theme-post-excerpt[data-id=\"6d32c16\"] > .elementor-widget-container"
+          ],
+          "html": "<div class=\"elementor-widget-container\"> 02/20/2026 - 10:00 A.M.</div>",
+          "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 3.22 (foreground color: #7a7a7a, background color: #dfdfdf, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1"
+        },
+        {
+          "url": "https://fdotsafetyresources.com/safety-newsletter/issue-no-9-fdot-district-six-traffic-operations-safety-newsletter",
+          "selectors": [
+            ".elementor-element-e8bd624 > .elementor-widget-container > p"
+          ],
+          "html": "<p>",
+          "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 4.29 (foreground color: #7a7a7a, background color: #ffffff, font size: 15.0pt (20px), font weight: normal). Expected contrast ratio of 4.5:1"
+        }
+      ]
+    }
+  ],
+  "score": 93,
+  "fixOnce": [],
+  "fixFirst": [
+    {
+      "ruleId": "aria-required-children",
+      "impact": "critical",
+      "pagesAffected": 4,
+      "totalOccurrences": 4,
+      "priorityScore": 160,
+      "guidance": "Ensure ARIA container roles include required child roles, ideally in the shared component template.",
+      "help": "Certain ARIA roles must contain particular children",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.11/aria-required-children?application=axeAPI"
+    },
+    {
+      "ruleId": "color-contrast",
+      "impact": "serious",
+      "pagesAffected": 3,
+      "totalOccurrences": 12,
+      "priorityScore": 216,
+      "guidance": "Adjust text/background color pairs in shared styles so contrast passes across all reusable components.",
+      "help": "Elements must meet minimum color contrast ratio thresholds",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.11/color-contrast?application=axeAPI"
+    }
+  ],
+  "journeySummary": {
+    "pagesWithStateScans": 0,
+    "statesScanned": 0,
+    "stateViolations": 0
+  },
+  "manualChecklist": [
+    {
+      "id": "keyboard-nav",
+      "title": "Keyboard-only Navigation",
+      "why": "Automation cannot fully validate natural tab order and workflow usability.",
+      "howToTest": "Tab through top navigation, menus, forms, and CTA buttons on key pages. Confirm logical order and no keyboard traps.",
+      "sampleUrls": [
+        "https://fdotsafetyresources.com/alert-today/e-blast-2023",
+        "https://fdotsafetyresources.com/safety-newsletter/issue-no-7-april-2024-fdot-district-six-safety-newsletter",
+        "https://fdotsafetyresources.com/ctst/community-traffic-safety-team-ctst",
+        "https://fdotsafetyresources.com/alert-today/press-release-2",
+        "https://fdotsafetyresources.com/alert-today/meeting-videos"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "screen-reader",
+      "title": "Screen Reader Smoke Test",
+      "why": "Semantic correctness does not guarantee understandable spoken output.",
+      "howToTest": "Using NVDA/JAWS/VoiceOver, verify page title, heading structure, landmark announcements, link names, and form labels.",
+      "sampleUrls": [
+        "https://fdotsafetyresources.com/alert-today/e-blast-2023",
+        "https://fdotsafetyresources.com/safety-newsletter/issue-no-7-april-2024-fdot-district-six-safety-newsletter",
+        "https://fdotsafetyresources.com/ctst/community-traffic-safety-team-ctst",
+        "https://fdotsafetyresources.com/alert-today/press-release-2",
+        "https://fdotsafetyresources.com/alert-today/meeting-videos"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "focus-visible",
+      "title": "Visible Focus Indicator",
+      "why": "Focus visibility quality often requires visual/manual verification.",
+      "howToTest": "Tab through interactive components and verify focus ring contrast, persistence, and clarity on all themes/components.",
+      "sampleUrls": [
+        "https://fdotsafetyresources.com/alert-today/e-blast-2023",
+        "https://fdotsafetyresources.com/safety-newsletter/issue-no-7-april-2024-fdot-district-six-safety-newsletter",
+        "https://fdotsafetyresources.com/ctst/community-traffic-safety-team-ctst",
+        "https://fdotsafetyresources.com/alert-today/press-release-2",
+        "https://fdotsafetyresources.com/alert-today/meeting-videos"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "forms-errors",
+      "title": "Forms, Validation, and Error Recovery",
+      "why": "Error messaging quality and recovery paths are not fully machine-detectable.",
+      "howToTest": "Submit forms with invalid input and verify clear error text, field association, focus movement, and correction flow.",
+      "sampleUrls": [
+        "https://fdotsafetyresources.com/alert-today/e-blast-2023",
+        "https://fdotsafetyresources.com/safety-newsletter/issue-no-7-april-2024-fdot-district-six-safety-newsletter",
+        "https://fdotsafetyresources.com/ctst/community-traffic-safety-team-ctst",
+        "https://fdotsafetyresources.com/alert-today/press-release-2",
+        "https://fdotsafetyresources.com/alert-today/meeting-videos"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "dynamic-content",
+      "title": "Dynamic UI States (menus/modals/accordions)",
+      "why": "Interaction states may still have accessibility issues beyond initial page load.",
+      "howToTest": "Open/close menus, modals, tabs, and accordions. Verify focus trap/return, escape behavior, and state announcements.",
+      "sampleUrls": [
+        "https://fdotsafetyresources.com/alert-today/e-blast-2023",
+        "https://fdotsafetyresources.com/safety-newsletter/issue-no-7-april-2024-fdot-district-six-safety-newsletter",
+        "https://fdotsafetyresources.com/ctst/community-traffic-safety-team-ctst",
+        "https://fdotsafetyresources.com/alert-today/press-release-2",
+        "https://fdotsafetyresources.com/alert-today/meeting-videos"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "meaning-quality",
+      "title": "Content Meaning Quality",
+      "why": "Alt text accuracy, instruction clarity, and wording quality require human judgment.",
+      "howToTest": "Review images, link text, headings, and instructions for clarity, context, and avoidance of ambiguous wording.",
+      "sampleUrls": [
+        "https://fdotsafetyresources.com/alert-today/e-blast-2023",
+        "https://fdotsafetyresources.com/safety-newsletter/issue-no-7-april-2024-fdot-district-six-safety-newsletter",
+        "https://fdotsafetyresources.com/ctst/community-traffic-safety-team-ctst",
+        "https://fdotsafetyresources.com/alert-today/press-release-2",
+        "https://fdotsafetyresources.com/alert-today/meeting-videos"
+      ],
+      "status": "pending"
+    }
+  ]
+}

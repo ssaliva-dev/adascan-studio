@@ -1,0 +1,82 @@
+{
+  "metadata": {
+    "site": "https://cnn.com/",
+    "origin": "https://cnn.com",
+    "sitemapTried": "https://cnn.com/sitemap.xml",
+    "discoveryMode": "crawl",
+    "startedAt": "2026-02-17T20:48:48.035Z",
+    "finishedAt": "2026-02-17T20:48:54.578Z",
+    "maxPages": 50,
+    "concurrency": 3,
+    "timeoutMs": 30000,
+    "ignoreRobots": false,
+    "toolVersions": {
+      "node": "v23.7.0",
+      "playwright": "1.58.2",
+      "axe-core": "4.11.1",
+      "fast-xml-parser": "4.5.3"
+    }
+  },
+  "pages": [
+    {
+      "url": "https://cnn.com/",
+      "title": "Breaking News, Latest News and Videos | CNN",
+      "statusCode": 200,
+      "loadMs": 1015,
+      "error": null
+    },
+    {
+      "url": "https://cnn.com/videos/title-2549972",
+      "title": "",
+      "statusCode": 200,
+      "loadMs": 494,
+      "error": null
+    },
+    {
+      "url": "https://cnn.com/videos/title-2545196",
+      "title": "My Happy Place | CNN",
+      "statusCode": 200,
+      "loadMs": 440,
+      "error": null
+    },
+    {
+      "url": "https://cnn.com/videos/title-979271",
+      "title": "Anthony Bourdain: Parts Unknown | CNN",
+      "statusCode": 200,
+      "loadMs": 517,
+      "error": null
+    }
+  ],
+  "violations": [
+    {
+      "url": "https://cnn.com/videos/title-2549972",
+      "ruleId": "document-title",
+      "impact": "serious",
+      "help": "Documents must have <title> element to aid in navigation",
+      "description": "Ensure each HTML document contains a non-empty <title> element",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.11/document-title?application=axeAPI",
+      "tags": [
+        "cat.text-alternatives",
+        "wcag2a",
+        "wcag242",
+        "TTv5",
+        "TT12.a",
+        "EN-301-549",
+        "EN-9.2.4.2",
+        "ACT",
+        "RGAAv4",
+        "RGAA-8.5.1"
+      ],
+      "nodes": [
+        {
+          "target": [
+            "html"
+          ],
+          "html": "<html lang=\"en\" data-uri=\"cms.cnn.com/_pages/cmelvaql900cc26ql6x382ron@published\" data-layout-uri=\"cms.cnn.com/_layouts/layout-full-bleed/instances/tve-v1@published\" class=\"userconsent-cntry-us userconsent-state-fl userconsent-reg-global\">",
+          "failureSummary": "Fix any of the following:\n  Document does not have a non-empty <title> element",
+          "impact": "serious"
+        }
+      ]
+    }
+  ]
+}

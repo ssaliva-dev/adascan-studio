@@ -1,0 +1,2454 @@
+{
+  "metadata": {
+    "site": "https://www.johnsonindustries.com/",
+    "origin": "https://www.johnsonindustries.com",
+    "sitemapTried": "https://www.johnsonindustries.com/sitemap.xml",
+    "discoveryMode": "crawl",
+    "standard": "WCAG 2.2 AA",
+    "startedAt": "2026-02-18T03:04:14.569Z",
+    "finishedAt": "2026-02-18T03:13:14.921Z",
+    "maxPages": 50,
+    "concurrency": 3,
+    "timeoutMs": 30000,
+    "ignoreRobots": false,
+    "toolVersions": {
+      "node": "v24.13.0",
+      "playwright": "1.58.2",
+      "axe-core": "4.11.1",
+      "fast-xml-parser": "4.5.3"
+    }
+  },
+  "pages": [
+    {
+      "url": "https://www.johnsonindustries.com/",
+      "title": "Industrial Utility Surface Underground Mining Electric Diesel Vehicles Equipment | Johnson Industries",
+      "statusCode": 200,
+      "loadMs": 2748,
+      "error": null
+    },
+    {
+      "url": "https://www.johnsonindustries.com/af",
+      "title": "GTranslate - Error 402: Subscription Inactive",
+      "statusCode": 402,
+      "loadMs": 790,
+      "error": "HTTP 402"
+    },
+    {
+      "url": "https://www.johnsonindustries.com/sq",
+      "title": "GTranslate - Error 402: Subscription Inactive",
+      "statusCode": 402,
+      "loadMs": 733,
+      "error": "HTTP 402"
+    },
+    {
+      "url": "https://www.johnsonindustries.com/ar",
+      "title": "GTranslate - Error 402: Subscription Inactive",
+      "statusCode": 402,
+      "loadMs": 732,
+      "error": "HTTP 402"
+    },
+    {
+      "url": "https://www.johnsonindustries.com/hy",
+      "title": "GTranslate - Error 402: Subscription Inactive",
+      "statusCode": 402,
+      "loadMs": 739,
+      "error": "HTTP 402"
+    },
+    {
+      "url": "https://www.johnsonindustries.com/az",
+      "title": "GTranslate - Error 402: Subscription Inactive",
+      "statusCode": 402,
+      "loadMs": 776,
+      "error": "HTTP 402"
+    },
+    {
+      "url": "https://www.johnsonindustries.com/eu",
+      "title": "GTranslate - Error 402: Subscription Inactive",
+      "statusCode": 402,
+      "loadMs": 730,
+      "error": "HTTP 402"
+    },
+    {
+      "url": "https://www.johnsonindustries.com/be",
+      "title": "GTranslate - Error 402: Subscription Inactive",
+      "statusCode": 402,
+      "loadMs": 663,
+      "error": "HTTP 402"
+    },
+    {
+      "url": "https://www.johnsonindustries.com/bg",
+      "title": "GTranslate - Error 402: Subscription Inactive",
+      "statusCode": 402,
+      "loadMs": 723,
+      "error": "HTTP 402"
+    },
+    {
+      "url": "https://www.johnsonindustries.com/ca",
+      "title": "GTranslate - Error 402: Subscription Inactive",
+      "statusCode": 402,
+      "loadMs": 737,
+      "error": "HTTP 402"
+    },
+    {
+      "url": "https://www.johnsonindustries.com/zh-CN",
+      "title": "GTranslate - Error 402: Subscription Inactive",
+      "statusCode": 402,
+      "loadMs": 739,
+      "error": "HTTP 402"
+    },
+    {
+      "url": "https://www.johnsonindustries.com/zh-TW",
+      "title": "GTranslate - Error 402: Subscription Inactive",
+      "statusCode": 402,
+      "loadMs": 643,
+      "error": "HTTP 402"
+    },
+    {
+      "url": "https://www.johnsonindustries.com/hr",
+      "title": "GTranslate - Error 402: Subscription Inactive",
+      "statusCode": 402,
+      "loadMs": 683,
+      "error": "HTTP 402"
+    },
+    {
+      "url": "https://www.johnsonindustries.com/cs",
+      "title": "GTranslate - Error 402: Subscription Inactive",
+      "statusCode": 402,
+      "loadMs": 710,
+      "error": "HTTP 402"
+    },
+    {
+      "url": "https://www.johnsonindustries.com/da",
+      "title": "GTranslate - Error 402: Subscription Inactive",
+      "statusCode": 402,
+      "loadMs": 705,
+      "error": "HTTP 402"
+    },
+    {
+      "url": "https://www.johnsonindustries.com/nl",
+      "title": "GTranslate - Error 402: Subscription Inactive",
+      "statusCode": 402,
+      "loadMs": 752,
+      "error": "HTTP 402"
+    },
+    {
+      "url": "https://www.johnsonindustries.com/et",
+      "title": "GTranslate - Error 402: Subscription Inactive",
+      "statusCode": 402,
+      "loadMs": 710,
+      "error": "HTTP 402"
+    },
+    {
+      "url": "https://www.johnsonindustries.com/tl",
+      "title": "GTranslate - Error 402: Subscription Inactive",
+      "statusCode": 402,
+      "loadMs": 703,
+      "error": "HTTP 402"
+    },
+    {
+      "url": "https://www.johnsonindustries.com/fi",
+      "title": "GTranslate - Error 402: Subscription Inactive",
+      "statusCode": 402,
+      "loadMs": 702,
+      "error": "HTTP 402"
+    },
+    {
+      "url": "https://www.johnsonindustries.com/fr",
+      "title": "GTranslate - Error 402: Subscription Inactive",
+      "statusCode": 402,
+      "loadMs": 623,
+      "error": "HTTP 402"
+    },
+    {
+      "url": "https://www.johnsonindustries.com/gl",
+      "title": "GTranslate - Error 402: Subscription Inactive",
+      "statusCode": 402,
+      "loadMs": 714,
+      "error": "HTTP 402"
+    },
+    {
+      "url": "https://www.johnsonindustries.com/ka",
+      "title": "GTranslate - Error 402: Subscription Inactive",
+      "statusCode": 402,
+      "loadMs": 705,
+      "error": "HTTP 402"
+    },
+    {
+      "url": "https://www.johnsonindustries.com/de",
+      "title": "GTranslate - Error 402: Subscription Inactive",
+      "statusCode": 402,
+      "loadMs": 844,
+      "error": "HTTP 402"
+    },
+    {
+      "url": "https://www.johnsonindustries.com/el",
+      "title": "GTranslate - Error 402: Subscription Inactive",
+      "statusCode": 402,
+      "loadMs": 689,
+      "error": "HTTP 402"
+    },
+    {
+      "url": "https://www.johnsonindustries.com/ht",
+      "title": "GTranslate - Error 402: Subscription Inactive",
+      "statusCode": 402,
+      "loadMs": 735,
+      "error": "HTTP 402"
+    },
+    {
+      "url": "https://www.johnsonindustries.com/iw",
+      "title": "GTranslate - Error 402: Subscription Inactive",
+      "statusCode": 402,
+      "loadMs": 821,
+      "error": "HTTP 402"
+    },
+    {
+      "url": "https://www.johnsonindustries.com/hi",
+      "title": "GTranslate - Error 402: Subscription Inactive",
+      "statusCode": 402,
+      "loadMs": 747,
+      "error": "HTTP 402"
+    },
+    {
+      "url": "https://www.johnsonindustries.com/hu",
+      "title": "GTranslate - Error 402: Subscription Inactive",
+      "statusCode": 402,
+      "loadMs": 740,
+      "error": "HTTP 402"
+    },
+    {
+      "url": "https://www.johnsonindustries.com/is",
+      "title": "GTranslate - Error 402: Subscription Inactive",
+      "statusCode": 402,
+      "loadMs": 716,
+      "error": "HTTP 402"
+    },
+    {
+      "url": "https://www.johnsonindustries.com/id",
+      "title": "GTranslate - Error 402: Subscription Inactive",
+      "statusCode": 402,
+      "loadMs": 630,
+      "error": "HTTP 402"
+    },
+    {
+      "url": "https://www.johnsonindustries.com/ga",
+      "title": "GTranslate - Error 402: Subscription Inactive",
+      "statusCode": 402,
+      "loadMs": 713,
+      "error": "HTTP 402"
+    },
+    {
+      "url": "https://www.johnsonindustries.com/it",
+      "title": "GTranslate - Error 402: Subscription Inactive",
+      "statusCode": 402,
+      "loadMs": 698,
+      "error": "HTTP 402"
+    },
+    {
+      "url": "https://www.johnsonindustries.com/ja",
+      "title": "GTranslate - Error 402: Subscription Inactive",
+      "statusCode": 402,
+      "loadMs": 750,
+      "error": "HTTP 402"
+    },
+    {
+      "url": "https://www.johnsonindustries.com/ko",
+      "title": "GTranslate - Error 402: Subscription Inactive",
+      "statusCode": 402,
+      "loadMs": 765,
+      "error": "HTTP 402"
+    },
+    {
+      "url": "https://www.johnsonindustries.com/lv",
+      "title": "GTranslate - Error 402: Subscription Inactive",
+      "statusCode": 402,
+      "loadMs": 674,
+      "error": "HTTP 402"
+    },
+    {
+      "url": "https://www.johnsonindustries.com/lt",
+      "title": "GTranslate - Error 402: Subscription Inactive",
+      "statusCode": 402,
+      "loadMs": 803,
+      "error": "HTTP 402"
+    },
+    {
+      "url": "https://www.johnsonindustries.com/mk",
+      "title": "GTranslate - Error 402: Subscription Inactive",
+      "statusCode": 402,
+      "loadMs": 769,
+      "error": "HTTP 402"
+    },
+    {
+      "url": "https://www.johnsonindustries.com/ms",
+      "title": "GTranslate - Error 402: Subscription Inactive",
+      "statusCode": 402,
+      "loadMs": 611,
+      "error": "HTTP 402"
+    },
+    {
+      "url": "https://www.johnsonindustries.com/mt",
+      "title": "GTranslate - Error 402: Subscription Inactive",
+      "statusCode": 402,
+      "loadMs": 713,
+      "error": "HTTP 402"
+    },
+    {
+      "url": "https://www.johnsonindustries.com/no",
+      "title": "GTranslate - Error 402: Subscription Inactive",
+      "statusCode": 402,
+      "loadMs": 780,
+      "error": "HTTP 402"
+    },
+    {
+      "url": "https://www.johnsonindustries.com/fa",
+      "title": "GTranslate - Error 402: Subscription Inactive",
+      "statusCode": 402,
+      "loadMs": 754,
+      "error": "HTTP 402"
+    },
+    {
+      "url": "https://www.johnsonindustries.com/pl",
+      "title": "GTranslate - Error 402: Subscription Inactive",
+      "statusCode": 402,
+      "loadMs": 693,
+      "error": "HTTP 402"
+    },
+    {
+      "url": "https://www.johnsonindustries.com/pt",
+      "title": null,
+      "statusCode": null,
+      "loadMs": 0,
+      "error": "page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://www.johnsonindustries.com/pt\", waiting until \"domcontentloaded\"\n"
+    },
+    {
+      "url": "https://www.johnsonindustries.com/ro",
+      "title": "GTranslate - Error 402: Subscription Inactive",
+      "statusCode": 402,
+      "loadMs": 3653,
+      "error": "HTTP 402"
+    },
+    {
+      "url": "https://www.johnsonindustries.com/ru",
+      "title": "GTranslate - Error 402: Subscription Inactive",
+      "statusCode": 402,
+      "loadMs": 708,
+      "error": "HTTP 402"
+    },
+    {
+      "url": "https://www.johnsonindustries.com/sr",
+      "title": "GTranslate - Error 402: Subscription Inactive",
+      "statusCode": 402,
+      "loadMs": 664,
+      "error": "HTTP 402"
+    },
+    {
+      "url": "https://www.johnsonindustries.com/sk",
+      "title": "GTranslate - Error 402: Subscription Inactive",
+      "statusCode": 402,
+      "loadMs": 732,
+      "error": "HTTP 402"
+    },
+    {
+      "url": "https://www.johnsonindustries.com/sl",
+      "title": "GTranslate - Error 402: Subscription Inactive",
+      "statusCode": 402,
+      "loadMs": 733,
+      "error": "HTTP 402"
+    },
+    {
+      "url": "https://www.johnsonindustries.com/es",
+      "title": "GTranslate - Error 402: Subscription Inactive",
+      "statusCode": 402,
+      "loadMs": 694,
+      "error": "HTTP 402"
+    },
+    {
+      "url": "https://www.johnsonindustries.com/sw",
+      "title": "GTranslate - Error 402: Subscription Inactive",
+      "statusCode": 402,
+      "loadMs": 713,
+      "error": "HTTP 402"
+    }
+  ],
+  "violations": [
+    {
+      "url": "https://www.johnsonindustries.com/",
+      "ruleId": "color-contrast",
+      "impact": "serious",
+      "help": "Elements must meet minimum color contrast ratio thresholds",
+      "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.11/color-contrast?application=axeAPI",
+      "tags": [
+        "cat.color",
+        "wcag2aa",
+        "wcag143",
+        "TTv5",
+        "TT13.c",
+        "EN-301-549",
+        "EN-9.1.4.3",
+        "ACT",
+        "RGAAv4",
+        "RGAA-3.2.1"
+      ],
+      "nodes": [
+        {
+          "target": [
+            ".uk-panel:nth-child(2) > .panel-content > p"
+          ],
+          "html": "<p style=\"margin: 0px;\">CALL TODAY:<strong>&nbsp;(606) 639-2029</strong></p>",
+          "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 2.94 (foreground color: #f3f3f3, background color: #1897d4, font size: 8.3pt (11px), font weight: normal). Expected contrast ratio of 4.5:1",
+          "impact": "serious"
+        },
+        {
+          "target": [
+            "p > strong"
+          ],
+          "html": "<strong>&nbsp;(606) 639-2029</strong>",
+          "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 2.94 (foreground color: #f3f3f3, background color: #1897d4, font size: 8.3pt (11px), font weight: bold). Expected contrast ratio of 4.5:1",
+          "impact": "serious"
+        }
+      ]
+    },
+    {
+      "url": "https://www.johnsonindustries.com/",
+      "ruleId": "link-name",
+      "impact": "serious",
+      "help": "Links must have discernible text",
+      "description": "Ensure links have discernible text",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.11/link-name?application=axeAPI",
+      "tags": [
+        "cat.name-role-value",
+        "wcag2a",
+        "wcag244",
+        "wcag412",
+        "section508",
+        "section508.22.a",
+        "TTv5",
+        "TT6.a",
+        "EN-301-549",
+        "EN-9.2.4.4",
+        "EN-9.4.1.2",
+        "ACT",
+        "RGAAv4",
+        "RGAA-6.2.1"
+      ],
+      "nodes": [
+        {
+          "target": [
+            ".tm-totop-scroller"
+          ],
+          "html": "<a class=\"tm-totop-scroller\" data-uk-smooth-scroll=\"\" href=\"#\"></a>",
+          "failureSummary": "Fix all of the following:\n  Element is in tab order and does not have accessible text\n\nFix any of the following:\n  Element does not have text that is visible to screen readers\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute",
+          "impact": "serious"
+        }
+      ]
+    },
+    {
+      "url": "https://www.johnsonindustries.com/af",
+      "ruleId": "html-has-lang",
+      "impact": "serious",
+      "help": "<html> element must have a lang attribute",
+      "description": "Ensure every HTML document has a lang attribute",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.11/html-has-lang?application=axeAPI",
+      "tags": [
+        "cat.language",
+        "wcag2a",
+        "wcag311",
+        "TTv5",
+        "TT11.a",
+        "EN-301-549",
+        "EN-9.3.1.1",
+        "ACT",
+        "RGAAv4",
+        "RGAA-8.3.1"
+      ],
+      "nodes": [
+        {
+          "target": [
+            "html"
+          ],
+          "html": "<html>",
+          "failureSummary": "Fix any of the following:\n  The <html> element does not have a lang attribute",
+          "impact": "serious"
+        }
+      ]
+    },
+    {
+      "url": "https://www.johnsonindustries.com/sq",
+      "ruleId": "html-has-lang",
+      "impact": "serious",
+      "help": "<html> element must have a lang attribute",
+      "description": "Ensure every HTML document has a lang attribute",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.11/html-has-lang?application=axeAPI",
+      "tags": [
+        "cat.language",
+        "wcag2a",
+        "wcag311",
+        "TTv5",
+        "TT11.a",
+        "EN-301-549",
+        "EN-9.3.1.1",
+        "ACT",
+        "RGAAv4",
+        "RGAA-8.3.1"
+      ],
+      "nodes": [
+        {
+          "target": [
+            "html"
+          ],
+          "html": "<html>",
+          "failureSummary": "Fix any of the following:\n  The <html> element does not have a lang attribute",
+          "impact": "serious"
+        }
+      ]
+    },
+    {
+      "url": "https://www.johnsonindustries.com/ar",
+      "ruleId": "html-has-lang",
+      "impact": "serious",
+      "help": "<html> element must have a lang attribute",
+      "description": "Ensure every HTML document has a lang attribute",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.11/html-has-lang?application=axeAPI",
+      "tags": [
+        "cat.language",
+        "wcag2a",
+        "wcag311",
+        "TTv5",
+        "TT11.a",
+        "EN-301-549",
+        "EN-9.3.1.1",
+        "ACT",
+        "RGAAv4",
+        "RGAA-8.3.1"
+      ],
+      "nodes": [
+        {
+          "target": [
+            "html"
+          ],
+          "html": "<html>",
+          "failureSummary": "Fix any of the following:\n  The <html> element does not have a lang attribute",
+          "impact": "serious"
+        }
+      ]
+    },
+    {
+      "url": "https://www.johnsonindustries.com/hy",
+      "ruleId": "html-has-lang",
+      "impact": "serious",
+      "help": "<html> element must have a lang attribute",
+      "description": "Ensure every HTML document has a lang attribute",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.11/html-has-lang?application=axeAPI",
+      "tags": [
+        "cat.language",
+        "wcag2a",
+        "wcag311",
+        "TTv5",
+        "TT11.a",
+        "EN-301-549",
+        "EN-9.3.1.1",
+        "ACT",
+        "RGAAv4",
+        "RGAA-8.3.1"
+      ],
+      "nodes": [
+        {
+          "target": [
+            "html"
+          ],
+          "html": "<html>",
+          "failureSummary": "Fix any of the following:\n  The <html> element does not have a lang attribute",
+          "impact": "serious"
+        }
+      ]
+    },
+    {
+      "url": "https://www.johnsonindustries.com/az",
+      "ruleId": "html-has-lang",
+      "impact": "serious",
+      "help": "<html> element must have a lang attribute",
+      "description": "Ensure every HTML document has a lang attribute",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.11/html-has-lang?application=axeAPI",
+      "tags": [
+        "cat.language",
+        "wcag2a",
+        "wcag311",
+        "TTv5",
+        "TT11.a",
+        "EN-301-549",
+        "EN-9.3.1.1",
+        "ACT",
+        "RGAAv4",
+        "RGAA-8.3.1"
+      ],
+      "nodes": [
+        {
+          "target": [
+            "html"
+          ],
+          "html": "<html>",
+          "failureSummary": "Fix any of the following:\n  The <html> element does not have a lang attribute",
+          "impact": "serious"
+        }
+      ]
+    },
+    {
+      "url": "https://www.johnsonindustries.com/eu",
+      "ruleId": "html-has-lang",
+      "impact": "serious",
+      "help": "<html> element must have a lang attribute",
+      "description": "Ensure every HTML document has a lang attribute",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.11/html-has-lang?application=axeAPI",
+      "tags": [
+        "cat.language",
+        "wcag2a",
+        "wcag311",
+        "TTv5",
+        "TT11.a",
+        "EN-301-549",
+        "EN-9.3.1.1",
+        "ACT",
+        "RGAAv4",
+        "RGAA-8.3.1"
+      ],
+      "nodes": [
+        {
+          "target": [
+            "html"
+          ],
+          "html": "<html>",
+          "failureSummary": "Fix any of the following:\n  The <html> element does not have a lang attribute",
+          "impact": "serious"
+        }
+      ]
+    },
+    {
+      "url": "https://www.johnsonindustries.com/be",
+      "ruleId": "html-has-lang",
+      "impact": "serious",
+      "help": "<html> element must have a lang attribute",
+      "description": "Ensure every HTML document has a lang attribute",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.11/html-has-lang?application=axeAPI",
+      "tags": [
+        "cat.language",
+        "wcag2a",
+        "wcag311",
+        "TTv5",
+        "TT11.a",
+        "EN-301-549",
+        "EN-9.3.1.1",
+        "ACT",
+        "RGAAv4",
+        "RGAA-8.3.1"
+      ],
+      "nodes": [
+        {
+          "target": [
+            "html"
+          ],
+          "html": "<html>",
+          "failureSummary": "Fix any of the following:\n  The <html> element does not have a lang attribute",
+          "impact": "serious"
+        }
+      ]
+    },
+    {
+      "url": "https://www.johnsonindustries.com/bg",
+      "ruleId": "html-has-lang",
+      "impact": "serious",
+      "help": "<html> element must have a lang attribute",
+      "description": "Ensure every HTML document has a lang attribute",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.11/html-has-lang?application=axeAPI",
+      "tags": [
+        "cat.language",
+        "wcag2a",
+        "wcag311",
+        "TTv5",
+        "TT11.a",
+        "EN-301-549",
+        "EN-9.3.1.1",
+        "ACT",
+        "RGAAv4",
+        "RGAA-8.3.1"
+      ],
+      "nodes": [
+        {
+          "target": [
+            "html"
+          ],
+          "html": "<html>",
+          "failureSummary": "Fix any of the following:\n  The <html> element does not have a lang attribute",
+          "impact": "serious"
+        }
+      ]
+    },
+    {
+      "url": "https://www.johnsonindustries.com/ca",
+      "ruleId": "html-has-lang",
+      "impact": "serious",
+      "help": "<html> element must have a lang attribute",
+      "description": "Ensure every HTML document has a lang attribute",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.11/html-has-lang?application=axeAPI",
+      "tags": [
+        "cat.language",
+        "wcag2a",
+        "wcag311",
+        "TTv5",
+        "TT11.a",
+        "EN-301-549",
+        "EN-9.3.1.1",
+        "ACT",
+        "RGAAv4",
+        "RGAA-8.3.1"
+      ],
+      "nodes": [
+        {
+          "target": [
+            "html"
+          ],
+          "html": "<html>",
+          "failureSummary": "Fix any of the following:\n  The <html> element does not have a lang attribute",
+          "impact": "serious"
+        }
+      ]
+    },
+    {
+      "url": "https://www.johnsonindustries.com/zh-CN",
+      "ruleId": "html-has-lang",
+      "impact": "serious",
+      "help": "<html> element must have a lang attribute",
+      "description": "Ensure every HTML document has a lang attribute",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.11/html-has-lang?application=axeAPI",
+      "tags": [
+        "cat.language",
+        "wcag2a",
+        "wcag311",
+        "TTv5",
+        "TT11.a",
+        "EN-301-549",
+        "EN-9.3.1.1",
+        "ACT",
+        "RGAAv4",
+        "RGAA-8.3.1"
+      ],
+      "nodes": [
+        {
+          "target": [
+            "html"
+          ],
+          "html": "<html>",
+          "failureSummary": "Fix any of the following:\n  The <html> element does not have a lang attribute",
+          "impact": "serious"
+        }
+      ]
+    },
+    {
+      "url": "https://www.johnsonindustries.com/zh-TW",
+      "ruleId": "html-has-lang",
+      "impact": "serious",
+      "help": "<html> element must have a lang attribute",
+      "description": "Ensure every HTML document has a lang attribute",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.11/html-has-lang?application=axeAPI",
+      "tags": [
+        "cat.language",
+        "wcag2a",
+        "wcag311",
+        "TTv5",
+        "TT11.a",
+        "EN-301-549",
+        "EN-9.3.1.1",
+        "ACT",
+        "RGAAv4",
+        "RGAA-8.3.1"
+      ],
+      "nodes": [
+        {
+          "target": [
+            "html"
+          ],
+          "html": "<html>",
+          "failureSummary": "Fix any of the following:\n  The <html> element does not have a lang attribute",
+          "impact": "serious"
+        }
+      ]
+    },
+    {
+      "url": "https://www.johnsonindustries.com/hr",
+      "ruleId": "html-has-lang",
+      "impact": "serious",
+      "help": "<html> element must have a lang attribute",
+      "description": "Ensure every HTML document has a lang attribute",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.11/html-has-lang?application=axeAPI",
+      "tags": [
+        "cat.language",
+        "wcag2a",
+        "wcag311",
+        "TTv5",
+        "TT11.a",
+        "EN-301-549",
+        "EN-9.3.1.1",
+        "ACT",
+        "RGAAv4",
+        "RGAA-8.3.1"
+      ],
+      "nodes": [
+        {
+          "target": [
+            "html"
+          ],
+          "html": "<html>",
+          "failureSummary": "Fix any of the following:\n  The <html> element does not have a lang attribute",
+          "impact": "serious"
+        }
+      ]
+    },
+    {
+      "url": "https://www.johnsonindustries.com/cs",
+      "ruleId": "html-has-lang",
+      "impact": "serious",
+      "help": "<html> element must have a lang attribute",
+      "description": "Ensure every HTML document has a lang attribute",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.11/html-has-lang?application=axeAPI",
+      "tags": [
+        "cat.language",
+        "wcag2a",
+        "wcag311",
+        "TTv5",
+        "TT11.a",
+        "EN-301-549",
+        "EN-9.3.1.1",
+        "ACT",
+        "RGAAv4",
+        "RGAA-8.3.1"
+      ],
+      "nodes": [
+        {
+          "target": [
+            "html"
+          ],
+          "html": "<html>",
+          "failureSummary": "Fix any of the following:\n  The <html> element does not have a lang attribute",
+          "impact": "serious"
+        }
+      ]
+    },
+    {
+      "url": "https://www.johnsonindustries.com/da",
+      "ruleId": "html-has-lang",
+      "impact": "serious",
+      "help": "<html> element must have a lang attribute",
+      "description": "Ensure every HTML document has a lang attribute",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.11/html-has-lang?application=axeAPI",
+      "tags": [
+        "cat.language",
+        "wcag2a",
+        "wcag311",
+        "TTv5",
+        "TT11.a",
+        "EN-301-549",
+        "EN-9.3.1.1",
+        "ACT",
+        "RGAAv4",
+        "RGAA-8.3.1"
+      ],
+      "nodes": [
+        {
+          "target": [
+            "html"
+          ],
+          "html": "<html>",
+          "failureSummary": "Fix any of the following:\n  The <html> element does not have a lang attribute",
+          "impact": "serious"
+        }
+      ]
+    },
+    {
+      "url": "https://www.johnsonindustries.com/nl",
+      "ruleId": "html-has-lang",
+      "impact": "serious",
+      "help": "<html> element must have a lang attribute",
+      "description": "Ensure every HTML document has a lang attribute",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.11/html-has-lang?application=axeAPI",
+      "tags": [
+        "cat.language",
+        "wcag2a",
+        "wcag311",
+        "TTv5",
+        "TT11.a",
+        "EN-301-549",
+        "EN-9.3.1.1",
+        "ACT",
+        "RGAAv4",
+        "RGAA-8.3.1"
+      ],
+      "nodes": [
+        {
+          "target": [
+            "html"
+          ],
+          "html": "<html>",
+          "failureSummary": "Fix any of the following:\n  The <html> element does not have a lang attribute",
+          "impact": "serious"
+        }
+      ]
+    },
+    {
+      "url": "https://www.johnsonindustries.com/et",
+      "ruleId": "html-has-lang",
+      "impact": "serious",
+      "help": "<html> element must have a lang attribute",
+      "description": "Ensure every HTML document has a lang attribute",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.11/html-has-lang?application=axeAPI",
+      "tags": [
+        "cat.language",
+        "wcag2a",
+        "wcag311",
+        "TTv5",
+        "TT11.a",
+        "EN-301-549",
+        "EN-9.3.1.1",
+        "ACT",
+        "RGAAv4",
+        "RGAA-8.3.1"
+      ],
+      "nodes": [
+        {
+          "target": [
+            "html"
+          ],
+          "html": "<html>",
+          "failureSummary": "Fix any of the following:\n  The <html> element does not have a lang attribute",
+          "impact": "serious"
+        }
+      ]
+    },
+    {
+      "url": "https://www.johnsonindustries.com/tl",
+      "ruleId": "html-has-lang",
+      "impact": "serious",
+      "help": "<html> element must have a lang attribute",
+      "description": "Ensure every HTML document has a lang attribute",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.11/html-has-lang?application=axeAPI",
+      "tags": [
+        "cat.language",
+        "wcag2a",
+        "wcag311",
+        "TTv5",
+        "TT11.a",
+        "EN-301-549",
+        "EN-9.3.1.1",
+        "ACT",
+        "RGAAv4",
+        "RGAA-8.3.1"
+      ],
+      "nodes": [
+        {
+          "target": [
+            "html"
+          ],
+          "html": "<html>",
+          "failureSummary": "Fix any of the following:\n  The <html> element does not have a lang attribute",
+          "impact": "serious"
+        }
+      ]
+    },
+    {
+      "url": "https://www.johnsonindustries.com/fi",
+      "ruleId": "html-has-lang",
+      "impact": "serious",
+      "help": "<html> element must have a lang attribute",
+      "description": "Ensure every HTML document has a lang attribute",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.11/html-has-lang?application=axeAPI",
+      "tags": [
+        "cat.language",
+        "wcag2a",
+        "wcag311",
+        "TTv5",
+        "TT11.a",
+        "EN-301-549",
+        "EN-9.3.1.1",
+        "ACT",
+        "RGAAv4",
+        "RGAA-8.3.1"
+      ],
+      "nodes": [
+        {
+          "target": [
+            "html"
+          ],
+          "html": "<html>",
+          "failureSummary": "Fix any of the following:\n  The <html> element does not have a lang attribute",
+          "impact": "serious"
+        }
+      ]
+    },
+    {
+      "url": "https://www.johnsonindustries.com/fr",
+      "ruleId": "html-has-lang",
+      "impact": "serious",
+      "help": "<html> element must have a lang attribute",
+      "description": "Ensure every HTML document has a lang attribute",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.11/html-has-lang?application=axeAPI",
+      "tags": [
+        "cat.language",
+        "wcag2a",
+        "wcag311",
+        "TTv5",
+        "TT11.a",
+        "EN-301-549",
+        "EN-9.3.1.1",
+        "ACT",
+        "RGAAv4",
+        "RGAA-8.3.1"
+      ],
+      "nodes": [
+        {
+          "target": [
+            "html"
+          ],
+          "html": "<html>",
+          "failureSummary": "Fix any of the following:\n  The <html> element does not have a lang attribute",
+          "impact": "serious"
+        }
+      ]
+    },
+    {
+      "url": "https://www.johnsonindustries.com/gl",
+      "ruleId": "html-has-lang",
+      "impact": "serious",
+      "help": "<html> element must have a lang attribute",
+      "description": "Ensure every HTML document has a lang attribute",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.11/html-has-lang?application=axeAPI",
+      "tags": [
+        "cat.language",
+        "wcag2a",
+        "wcag311",
+        "TTv5",
+        "TT11.a",
+        "EN-301-549",
+        "EN-9.3.1.1",
+        "ACT",
+        "RGAAv4",
+        "RGAA-8.3.1"
+      ],
+      "nodes": [
+        {
+          "target": [
+            "html"
+          ],
+          "html": "<html>",
+          "failureSummary": "Fix any of the following:\n  The <html> element does not have a lang attribute",
+          "impact": "serious"
+        }
+      ]
+    },
+    {
+      "url": "https://www.johnsonindustries.com/ka",
+      "ruleId": "html-has-lang",
+      "impact": "serious",
+      "help": "<html> element must have a lang attribute",
+      "description": "Ensure every HTML document has a lang attribute",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.11/html-has-lang?application=axeAPI",
+      "tags": [
+        "cat.language",
+        "wcag2a",
+        "wcag311",
+        "TTv5",
+        "TT11.a",
+        "EN-301-549",
+        "EN-9.3.1.1",
+        "ACT",
+        "RGAAv4",
+        "RGAA-8.3.1"
+      ],
+      "nodes": [
+        {
+          "target": [
+            "html"
+          ],
+          "html": "<html>",
+          "failureSummary": "Fix any of the following:\n  The <html> element does not have a lang attribute",
+          "impact": "serious"
+        }
+      ]
+    },
+    {
+      "url": "https://www.johnsonindustries.com/de",
+      "ruleId": "html-has-lang",
+      "impact": "serious",
+      "help": "<html> element must have a lang attribute",
+      "description": "Ensure every HTML document has a lang attribute",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.11/html-has-lang?application=axeAPI",
+      "tags": [
+        "cat.language",
+        "wcag2a",
+        "wcag311",
+        "TTv5",
+        "TT11.a",
+        "EN-301-549",
+        "EN-9.3.1.1",
+        "ACT",
+        "RGAAv4",
+        "RGAA-8.3.1"
+      ],
+      "nodes": [
+        {
+          "target": [
+            "html"
+          ],
+          "html": "<html>",
+          "failureSummary": "Fix any of the following:\n  The <html> element does not have a lang attribute",
+          "impact": "serious"
+        }
+      ]
+    },
+    {
+      "url": "https://www.johnsonindustries.com/el",
+      "ruleId": "html-has-lang",
+      "impact": "serious",
+      "help": "<html> element must have a lang attribute",
+      "description": "Ensure every HTML document has a lang attribute",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.11/html-has-lang?application=axeAPI",
+      "tags": [
+        "cat.language",
+        "wcag2a",
+        "wcag311",
+        "TTv5",
+        "TT11.a",
+        "EN-301-549",
+        "EN-9.3.1.1",
+        "ACT",
+        "RGAAv4",
+        "RGAA-8.3.1"
+      ],
+      "nodes": [
+        {
+          "target": [
+            "html"
+          ],
+          "html": "<html>",
+          "failureSummary": "Fix any of the following:\n  The <html> element does not have a lang attribute",
+          "impact": "serious"
+        }
+      ]
+    },
+    {
+      "url": "https://www.johnsonindustries.com/ht",
+      "ruleId": "html-has-lang",
+      "impact": "serious",
+      "help": "<html> element must have a lang attribute",
+      "description": "Ensure every HTML document has a lang attribute",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.11/html-has-lang?application=axeAPI",
+      "tags": [
+        "cat.language",
+        "wcag2a",
+        "wcag311",
+        "TTv5",
+        "TT11.a",
+        "EN-301-549",
+        "EN-9.3.1.1",
+        "ACT",
+        "RGAAv4",
+        "RGAA-8.3.1"
+      ],
+      "nodes": [
+        {
+          "target": [
+            "html"
+          ],
+          "html": "<html>",
+          "failureSummary": "Fix any of the following:\n  The <html> element does not have a lang attribute",
+          "impact": "serious"
+        }
+      ]
+    },
+    {
+      "url": "https://www.johnsonindustries.com/iw",
+      "ruleId": "html-has-lang",
+      "impact": "serious",
+      "help": "<html> element must have a lang attribute",
+      "description": "Ensure every HTML document has a lang attribute",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.11/html-has-lang?application=axeAPI",
+      "tags": [
+        "cat.language",
+        "wcag2a",
+        "wcag311",
+        "TTv5",
+        "TT11.a",
+        "EN-301-549",
+        "EN-9.3.1.1",
+        "ACT",
+        "RGAAv4",
+        "RGAA-8.3.1"
+      ],
+      "nodes": [
+        {
+          "target": [
+            "html"
+          ],
+          "html": "<html>",
+          "failureSummary": "Fix any of the following:\n  The <html> element does not have a lang attribute",
+          "impact": "serious"
+        }
+      ]
+    },
+    {
+      "url": "https://www.johnsonindustries.com/hi",
+      "ruleId": "html-has-lang",
+      "impact": "serious",
+      "help": "<html> element must have a lang attribute",
+      "description": "Ensure every HTML document has a lang attribute",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.11/html-has-lang?application=axeAPI",
+      "tags": [
+        "cat.language",
+        "wcag2a",
+        "wcag311",
+        "TTv5",
+        "TT11.a",
+        "EN-301-549",
+        "EN-9.3.1.1",
+        "ACT",
+        "RGAAv4",
+        "RGAA-8.3.1"
+      ],
+      "nodes": [
+        {
+          "target": [
+            "html"
+          ],
+          "html": "<html>",
+          "failureSummary": "Fix any of the following:\n  The <html> element does not have a lang attribute",
+          "impact": "serious"
+        }
+      ]
+    },
+    {
+      "url": "https://www.johnsonindustries.com/hu",
+      "ruleId": "html-has-lang",
+      "impact": "serious",
+      "help": "<html> element must have a lang attribute",
+      "description": "Ensure every HTML document has a lang attribute",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.11/html-has-lang?application=axeAPI",
+      "tags": [
+        "cat.language",
+        "wcag2a",
+        "wcag311",
+        "TTv5",
+        "TT11.a",
+        "EN-301-549",
+        "EN-9.3.1.1",
+        "ACT",
+        "RGAAv4",
+        "RGAA-8.3.1"
+      ],
+      "nodes": [
+        {
+          "target": [
+            "html"
+          ],
+          "html": "<html>",
+          "failureSummary": "Fix any of the following:\n  The <html> element does not have a lang attribute",
+          "impact": "serious"
+        }
+      ]
+    },
+    {
+      "url": "https://www.johnsonindustries.com/is",
+      "ruleId": "html-has-lang",
+      "impact": "serious",
+      "help": "<html> element must have a lang attribute",
+      "description": "Ensure every HTML document has a lang attribute",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.11/html-has-lang?application=axeAPI",
+      "tags": [
+        "cat.language",
+        "wcag2a",
+        "wcag311",
+        "TTv5",
+        "TT11.a",
+        "EN-301-549",
+        "EN-9.3.1.1",
+        "ACT",
+        "RGAAv4",
+        "RGAA-8.3.1"
+      ],
+      "nodes": [
+        {
+          "target": [
+            "html"
+          ],
+          "html": "<html>",
+          "failureSummary": "Fix any of the following:\n  The <html> element does not have a lang attribute",
+          "impact": "serious"
+        }
+      ]
+    },
+    {
+      "url": "https://www.johnsonindustries.com/id",
+      "ruleId": "html-has-lang",
+      "impact": "serious",
+      "help": "<html> element must have a lang attribute",
+      "description": "Ensure every HTML document has a lang attribute",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.11/html-has-lang?application=axeAPI",
+      "tags": [
+        "cat.language",
+        "wcag2a",
+        "wcag311",
+        "TTv5",
+        "TT11.a",
+        "EN-301-549",
+        "EN-9.3.1.1",
+        "ACT",
+        "RGAAv4",
+        "RGAA-8.3.1"
+      ],
+      "nodes": [
+        {
+          "target": [
+            "html"
+          ],
+          "html": "<html>",
+          "failureSummary": "Fix any of the following:\n  The <html> element does not have a lang attribute",
+          "impact": "serious"
+        }
+      ]
+    },
+    {
+      "url": "https://www.johnsonindustries.com/ga",
+      "ruleId": "html-has-lang",
+      "impact": "serious",
+      "help": "<html> element must have a lang attribute",
+      "description": "Ensure every HTML document has a lang attribute",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.11/html-has-lang?application=axeAPI",
+      "tags": [
+        "cat.language",
+        "wcag2a",
+        "wcag311",
+        "TTv5",
+        "TT11.a",
+        "EN-301-549",
+        "EN-9.3.1.1",
+        "ACT",
+        "RGAAv4",
+        "RGAA-8.3.1"
+      ],
+      "nodes": [
+        {
+          "target": [
+            "html"
+          ],
+          "html": "<html>",
+          "failureSummary": "Fix any of the following:\n  The <html> element does not have a lang attribute",
+          "impact": "serious"
+        }
+      ]
+    },
+    {
+      "url": "https://www.johnsonindustries.com/it",
+      "ruleId": "html-has-lang",
+      "impact": "serious",
+      "help": "<html> element must have a lang attribute",
+      "description": "Ensure every HTML document has a lang attribute",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.11/html-has-lang?application=axeAPI",
+      "tags": [
+        "cat.language",
+        "wcag2a",
+        "wcag311",
+        "TTv5",
+        "TT11.a",
+        "EN-301-549",
+        "EN-9.3.1.1",
+        "ACT",
+        "RGAAv4",
+        "RGAA-8.3.1"
+      ],
+      "nodes": [
+        {
+          "target": [
+            "html"
+          ],
+          "html": "<html>",
+          "failureSummary": "Fix any of the following:\n  The <html> element does not have a lang attribute",
+          "impact": "serious"
+        }
+      ]
+    },
+    {
+      "url": "https://www.johnsonindustries.com/ja",
+      "ruleId": "html-has-lang",
+      "impact": "serious",
+      "help": "<html> element must have a lang attribute",
+      "description": "Ensure every HTML document has a lang attribute",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.11/html-has-lang?application=axeAPI",
+      "tags": [
+        "cat.language",
+        "wcag2a",
+        "wcag311",
+        "TTv5",
+        "TT11.a",
+        "EN-301-549",
+        "EN-9.3.1.1",
+        "ACT",
+        "RGAAv4",
+        "RGAA-8.3.1"
+      ],
+      "nodes": [
+        {
+          "target": [
+            "html"
+          ],
+          "html": "<html>",
+          "failureSummary": "Fix any of the following:\n  The <html> element does not have a lang attribute",
+          "impact": "serious"
+        }
+      ]
+    },
+    {
+      "url": "https://www.johnsonindustries.com/ko",
+      "ruleId": "html-has-lang",
+      "impact": "serious",
+      "help": "<html> element must have a lang attribute",
+      "description": "Ensure every HTML document has a lang attribute",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.11/html-has-lang?application=axeAPI",
+      "tags": [
+        "cat.language",
+        "wcag2a",
+        "wcag311",
+        "TTv5",
+        "TT11.a",
+        "EN-301-549",
+        "EN-9.3.1.1",
+        "ACT",
+        "RGAAv4",
+        "RGAA-8.3.1"
+      ],
+      "nodes": [
+        {
+          "target": [
+            "html"
+          ],
+          "html": "<html>",
+          "failureSummary": "Fix any of the following:\n  The <html> element does not have a lang attribute",
+          "impact": "serious"
+        }
+      ]
+    },
+    {
+      "url": "https://www.johnsonindustries.com/lv",
+      "ruleId": "html-has-lang",
+      "impact": "serious",
+      "help": "<html> element must have a lang attribute",
+      "description": "Ensure every HTML document has a lang attribute",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.11/html-has-lang?application=axeAPI",
+      "tags": [
+        "cat.language",
+        "wcag2a",
+        "wcag311",
+        "TTv5",
+        "TT11.a",
+        "EN-301-549",
+        "EN-9.3.1.1",
+        "ACT",
+        "RGAAv4",
+        "RGAA-8.3.1"
+      ],
+      "nodes": [
+        {
+          "target": [
+            "html"
+          ],
+          "html": "<html>",
+          "failureSummary": "Fix any of the following:\n  The <html> element does not have a lang attribute",
+          "impact": "serious"
+        }
+      ]
+    },
+    {
+      "url": "https://www.johnsonindustries.com/lt",
+      "ruleId": "html-has-lang",
+      "impact": "serious",
+      "help": "<html> element must have a lang attribute",
+      "description": "Ensure every HTML document has a lang attribute",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.11/html-has-lang?application=axeAPI",
+      "tags": [
+        "cat.language",
+        "wcag2a",
+        "wcag311",
+        "TTv5",
+        "TT11.a",
+        "EN-301-549",
+        "EN-9.3.1.1",
+        "ACT",
+        "RGAAv4",
+        "RGAA-8.3.1"
+      ],
+      "nodes": [
+        {
+          "target": [
+            "html"
+          ],
+          "html": "<html>",
+          "failureSummary": "Fix any of the following:\n  The <html> element does not have a lang attribute",
+          "impact": "serious"
+        }
+      ]
+    },
+    {
+      "url": "https://www.johnsonindustries.com/mk",
+      "ruleId": "html-has-lang",
+      "impact": "serious",
+      "help": "<html> element must have a lang attribute",
+      "description": "Ensure every HTML document has a lang attribute",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.11/html-has-lang?application=axeAPI",
+      "tags": [
+        "cat.language",
+        "wcag2a",
+        "wcag311",
+        "TTv5",
+        "TT11.a",
+        "EN-301-549",
+        "EN-9.3.1.1",
+        "ACT",
+        "RGAAv4",
+        "RGAA-8.3.1"
+      ],
+      "nodes": [
+        {
+          "target": [
+            "html"
+          ],
+          "html": "<html>",
+          "failureSummary": "Fix any of the following:\n  The <html> element does not have a lang attribute",
+          "impact": "serious"
+        }
+      ]
+    },
+    {
+      "url": "https://www.johnsonindustries.com/ms",
+      "ruleId": "html-has-lang",
+      "impact": "serious",
+      "help": "<html> element must have a lang attribute",
+      "description": "Ensure every HTML document has a lang attribute",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.11/html-has-lang?application=axeAPI",
+      "tags": [
+        "cat.language",
+        "wcag2a",
+        "wcag311",
+        "TTv5",
+        "TT11.a",
+        "EN-301-549",
+        "EN-9.3.1.1",
+        "ACT",
+        "RGAAv4",
+        "RGAA-8.3.1"
+      ],
+      "nodes": [
+        {
+          "target": [
+            "html"
+          ],
+          "html": "<html>",
+          "failureSummary": "Fix any of the following:\n  The <html> element does not have a lang attribute",
+          "impact": "serious"
+        }
+      ]
+    },
+    {
+      "url": "https://www.johnsonindustries.com/mt",
+      "ruleId": "html-has-lang",
+      "impact": "serious",
+      "help": "<html> element must have a lang attribute",
+      "description": "Ensure every HTML document has a lang attribute",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.11/html-has-lang?application=axeAPI",
+      "tags": [
+        "cat.language",
+        "wcag2a",
+        "wcag311",
+        "TTv5",
+        "TT11.a",
+        "EN-301-549",
+        "EN-9.3.1.1",
+        "ACT",
+        "RGAAv4",
+        "RGAA-8.3.1"
+      ],
+      "nodes": [
+        {
+          "target": [
+            "html"
+          ],
+          "html": "<html>",
+          "failureSummary": "Fix any of the following:\n  The <html> element does not have a lang attribute",
+          "impact": "serious"
+        }
+      ]
+    },
+    {
+      "url": "https://www.johnsonindustries.com/no",
+      "ruleId": "html-has-lang",
+      "impact": "serious",
+      "help": "<html> element must have a lang attribute",
+      "description": "Ensure every HTML document has a lang attribute",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.11/html-has-lang?application=axeAPI",
+      "tags": [
+        "cat.language",
+        "wcag2a",
+        "wcag311",
+        "TTv5",
+        "TT11.a",
+        "EN-301-549",
+        "EN-9.3.1.1",
+        "ACT",
+        "RGAAv4",
+        "RGAA-8.3.1"
+      ],
+      "nodes": [
+        {
+          "target": [
+            "html"
+          ],
+          "html": "<html>",
+          "failureSummary": "Fix any of the following:\n  The <html> element does not have a lang attribute",
+          "impact": "serious"
+        }
+      ]
+    },
+    {
+      "url": "https://www.johnsonindustries.com/fa",
+      "ruleId": "html-has-lang",
+      "impact": "serious",
+      "help": "<html> element must have a lang attribute",
+      "description": "Ensure every HTML document has a lang attribute",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.11/html-has-lang?application=axeAPI",
+      "tags": [
+        "cat.language",
+        "wcag2a",
+        "wcag311",
+        "TTv5",
+        "TT11.a",
+        "EN-301-549",
+        "EN-9.3.1.1",
+        "ACT",
+        "RGAAv4",
+        "RGAA-8.3.1"
+      ],
+      "nodes": [
+        {
+          "target": [
+            "html"
+          ],
+          "html": "<html>",
+          "failureSummary": "Fix any of the following:\n  The <html> element does not have a lang attribute",
+          "impact": "serious"
+        }
+      ]
+    },
+    {
+      "url": "https://www.johnsonindustries.com/pl",
+      "ruleId": "html-has-lang",
+      "impact": "serious",
+      "help": "<html> element must have a lang attribute",
+      "description": "Ensure every HTML document has a lang attribute",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.11/html-has-lang?application=axeAPI",
+      "tags": [
+        "cat.language",
+        "wcag2a",
+        "wcag311",
+        "TTv5",
+        "TT11.a",
+        "EN-301-549",
+        "EN-9.3.1.1",
+        "ACT",
+        "RGAAv4",
+        "RGAA-8.3.1"
+      ],
+      "nodes": [
+        {
+          "target": [
+            "html"
+          ],
+          "html": "<html>",
+          "failureSummary": "Fix any of the following:\n  The <html> element does not have a lang attribute",
+          "impact": "serious"
+        }
+      ]
+    },
+    {
+      "url": "https://www.johnsonindustries.com/ro",
+      "ruleId": "html-has-lang",
+      "impact": "serious",
+      "help": "<html> element must have a lang attribute",
+      "description": "Ensure every HTML document has a lang attribute",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.11/html-has-lang?application=axeAPI",
+      "tags": [
+        "cat.language",
+        "wcag2a",
+        "wcag311",
+        "TTv5",
+        "TT11.a",
+        "EN-301-549",
+        "EN-9.3.1.1",
+        "ACT",
+        "RGAAv4",
+        "RGAA-8.3.1"
+      ],
+      "nodes": [
+        {
+          "target": [
+            "html"
+          ],
+          "html": "<html>",
+          "failureSummary": "Fix any of the following:\n  The <html> element does not have a lang attribute",
+          "impact": "serious"
+        }
+      ]
+    },
+    {
+      "url": "https://www.johnsonindustries.com/ru",
+      "ruleId": "html-has-lang",
+      "impact": "serious",
+      "help": "<html> element must have a lang attribute",
+      "description": "Ensure every HTML document has a lang attribute",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.11/html-has-lang?application=axeAPI",
+      "tags": [
+        "cat.language",
+        "wcag2a",
+        "wcag311",
+        "TTv5",
+        "TT11.a",
+        "EN-301-549",
+        "EN-9.3.1.1",
+        "ACT",
+        "RGAAv4",
+        "RGAA-8.3.1"
+      ],
+      "nodes": [
+        {
+          "target": [
+            "html"
+          ],
+          "html": "<html>",
+          "failureSummary": "Fix any of the following:\n  The <html> element does not have a lang attribute",
+          "impact": "serious"
+        }
+      ]
+    },
+    {
+      "url": "https://www.johnsonindustries.com/sr",
+      "ruleId": "html-has-lang",
+      "impact": "serious",
+      "help": "<html> element must have a lang attribute",
+      "description": "Ensure every HTML document has a lang attribute",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.11/html-has-lang?application=axeAPI",
+      "tags": [
+        "cat.language",
+        "wcag2a",
+        "wcag311",
+        "TTv5",
+        "TT11.a",
+        "EN-301-549",
+        "EN-9.3.1.1",
+        "ACT",
+        "RGAAv4",
+        "RGAA-8.3.1"
+      ],
+      "nodes": [
+        {
+          "target": [
+            "html"
+          ],
+          "html": "<html>",
+          "failureSummary": "Fix any of the following:\n  The <html> element does not have a lang attribute",
+          "impact": "serious"
+        }
+      ]
+    },
+    {
+      "url": "https://www.johnsonindustries.com/sk",
+      "ruleId": "html-has-lang",
+      "impact": "serious",
+      "help": "<html> element must have a lang attribute",
+      "description": "Ensure every HTML document has a lang attribute",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.11/html-has-lang?application=axeAPI",
+      "tags": [
+        "cat.language",
+        "wcag2a",
+        "wcag311",
+        "TTv5",
+        "TT11.a",
+        "EN-301-549",
+        "EN-9.3.1.1",
+        "ACT",
+        "RGAAv4",
+        "RGAA-8.3.1"
+      ],
+      "nodes": [
+        {
+          "target": [
+            "html"
+          ],
+          "html": "<html>",
+          "failureSummary": "Fix any of the following:\n  The <html> element does not have a lang attribute",
+          "impact": "serious"
+        }
+      ]
+    },
+    {
+      "url": "https://www.johnsonindustries.com/sl",
+      "ruleId": "html-has-lang",
+      "impact": "serious",
+      "help": "<html> element must have a lang attribute",
+      "description": "Ensure every HTML document has a lang attribute",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.11/html-has-lang?application=axeAPI",
+      "tags": [
+        "cat.language",
+        "wcag2a",
+        "wcag311",
+        "TTv5",
+        "TT11.a",
+        "EN-301-549",
+        "EN-9.3.1.1",
+        "ACT",
+        "RGAAv4",
+        "RGAA-8.3.1"
+      ],
+      "nodes": [
+        {
+          "target": [
+            "html"
+          ],
+          "html": "<html>",
+          "failureSummary": "Fix any of the following:\n  The <html> element does not have a lang attribute",
+          "impact": "serious"
+        }
+      ]
+    },
+    {
+      "url": "https://www.johnsonindustries.com/es",
+      "ruleId": "html-has-lang",
+      "impact": "serious",
+      "help": "<html> element must have a lang attribute",
+      "description": "Ensure every HTML document has a lang attribute",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.11/html-has-lang?application=axeAPI",
+      "tags": [
+        "cat.language",
+        "wcag2a",
+        "wcag311",
+        "TTv5",
+        "TT11.a",
+        "EN-301-549",
+        "EN-9.3.1.1",
+        "ACT",
+        "RGAAv4",
+        "RGAA-8.3.1"
+      ],
+      "nodes": [
+        {
+          "target": [
+            "html"
+          ],
+          "html": "<html>",
+          "failureSummary": "Fix any of the following:\n  The <html> element does not have a lang attribute",
+          "impact": "serious"
+        }
+      ]
+    },
+    {
+      "url": "https://www.johnsonindustries.com/sw",
+      "ruleId": "html-has-lang",
+      "impact": "serious",
+      "help": "<html> element must have a lang attribute",
+      "description": "Ensure every HTML document has a lang attribute",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.11/html-has-lang?application=axeAPI",
+      "tags": [
+        "cat.language",
+        "wcag2a",
+        "wcag311",
+        "TTv5",
+        "TT11.a",
+        "EN-301-549",
+        "EN-9.3.1.1",
+        "ACT",
+        "RGAAv4",
+        "RGAA-8.3.1"
+      ],
+      "nodes": [
+        {
+          "target": [
+            "html"
+          ],
+          "html": "<html>",
+          "failureSummary": "Fix any of the following:\n  The <html> element does not have a lang attribute",
+          "impact": "serious"
+        }
+      ]
+    }
+  ],
+  "groupedIssues": [
+    {
+      "ruleId": "html-has-lang",
+      "impact": "serious",
+      "help": "<html> element must have a lang attribute",
+      "description": "Ensure every HTML document has a lang attribute",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.11/html-has-lang?application=axeAPI",
+      "tags": [
+        "ACT",
+        "EN-301-549",
+        "EN-9.3.1.1",
+        "RGAA-8.3.1",
+        "RGAAv4",
+        "TT11.a",
+        "TTv5",
+        "cat.language",
+        "wcag2a",
+        "wcag311"
+      ],
+      "wcagTags": [
+        "wcag2a",
+        "wcag311"
+      ],
+      "totalOccurrences": 48,
+      "pagesAffected": 48,
+      "pageCoverage": 0.96,
+      "topPages": [
+        {
+          "url": "https://www.johnsonindustries.com/af",
+          "occurrences": 1
+        },
+        {
+          "url": "https://www.johnsonindustries.com/ar",
+          "occurrences": 1
+        },
+        {
+          "url": "https://www.johnsonindustries.com/az",
+          "occurrences": 1
+        },
+        {
+          "url": "https://www.johnsonindustries.com/be",
+          "occurrences": 1
+        },
+        {
+          "url": "https://www.johnsonindustries.com/bg",
+          "occurrences": 1
+        }
+      ],
+      "occurrences": [
+        {
+          "url": "https://www.johnsonindustries.com/af",
+          "selectors": [
+            "html"
+          ],
+          "html": "<html>",
+          "failureSummary": "Fix any of the following:\n  The <html> element does not have a lang attribute"
+        },
+        {
+          "url": "https://www.johnsonindustries.com/sq",
+          "selectors": [
+            "html"
+          ],
+          "html": "<html>",
+          "failureSummary": "Fix any of the following:\n  The <html> element does not have a lang attribute"
+        },
+        {
+          "url": "https://www.johnsonindustries.com/ar",
+          "selectors": [
+            "html"
+          ],
+          "html": "<html>",
+          "failureSummary": "Fix any of the following:\n  The <html> element does not have a lang attribute"
+        },
+        {
+          "url": "https://www.johnsonindustries.com/hy",
+          "selectors": [
+            "html"
+          ],
+          "html": "<html>",
+          "failureSummary": "Fix any of the following:\n  The <html> element does not have a lang attribute"
+        },
+        {
+          "url": "https://www.johnsonindustries.com/az",
+          "selectors": [
+            "html"
+          ],
+          "html": "<html>",
+          "failureSummary": "Fix any of the following:\n  The <html> element does not have a lang attribute"
+        },
+        {
+          "url": "https://www.johnsonindustries.com/eu",
+          "selectors": [
+            "html"
+          ],
+          "html": "<html>",
+          "failureSummary": "Fix any of the following:\n  The <html> element does not have a lang attribute"
+        },
+        {
+          "url": "https://www.johnsonindustries.com/be",
+          "selectors": [
+            "html"
+          ],
+          "html": "<html>",
+          "failureSummary": "Fix any of the following:\n  The <html> element does not have a lang attribute"
+        },
+        {
+          "url": "https://www.johnsonindustries.com/bg",
+          "selectors": [
+            "html"
+          ],
+          "html": "<html>",
+          "failureSummary": "Fix any of the following:\n  The <html> element does not have a lang attribute"
+        },
+        {
+          "url": "https://www.johnsonindustries.com/ca",
+          "selectors": [
+            "html"
+          ],
+          "html": "<html>",
+          "failureSummary": "Fix any of the following:\n  The <html> element does not have a lang attribute"
+        },
+        {
+          "url": "https://www.johnsonindustries.com/zh-CN",
+          "selectors": [
+            "html"
+          ],
+          "html": "<html>",
+          "failureSummary": "Fix any of the following:\n  The <html> element does not have a lang attribute"
+        },
+        {
+          "url": "https://www.johnsonindustries.com/zh-TW",
+          "selectors": [
+            "html"
+          ],
+          "html": "<html>",
+          "failureSummary": "Fix any of the following:\n  The <html> element does not have a lang attribute"
+        },
+        {
+          "url": "https://www.johnsonindustries.com/hr",
+          "selectors": [
+            "html"
+          ],
+          "html": "<html>",
+          "failureSummary": "Fix any of the following:\n  The <html> element does not have a lang attribute"
+        },
+        {
+          "url": "https://www.johnsonindustries.com/cs",
+          "selectors": [
+            "html"
+          ],
+          "html": "<html>",
+          "failureSummary": "Fix any of the following:\n  The <html> element does not have a lang attribute"
+        },
+        {
+          "url": "https://www.johnsonindustries.com/da",
+          "selectors": [
+            "html"
+          ],
+          "html": "<html>",
+          "failureSummary": "Fix any of the following:\n  The <html> element does not have a lang attribute"
+        },
+        {
+          "url": "https://www.johnsonindustries.com/nl",
+          "selectors": [
+            "html"
+          ],
+          "html": "<html>",
+          "failureSummary": "Fix any of the following:\n  The <html> element does not have a lang attribute"
+        },
+        {
+          "url": "https://www.johnsonindustries.com/et",
+          "selectors": [
+            "html"
+          ],
+          "html": "<html>",
+          "failureSummary": "Fix any of the following:\n  The <html> element does not have a lang attribute"
+        },
+        {
+          "url": "https://www.johnsonindustries.com/tl",
+          "selectors": [
+            "html"
+          ],
+          "html": "<html>",
+          "failureSummary": "Fix any of the following:\n  The <html> element does not have a lang attribute"
+        },
+        {
+          "url": "https://www.johnsonindustries.com/fi",
+          "selectors": [
+            "html"
+          ],
+          "html": "<html>",
+          "failureSummary": "Fix any of the following:\n  The <html> element does not have a lang attribute"
+        },
+        {
+          "url": "https://www.johnsonindustries.com/fr",
+          "selectors": [
+            "html"
+          ],
+          "html": "<html>",
+          "failureSummary": "Fix any of the following:\n  The <html> element does not have a lang attribute"
+        },
+        {
+          "url": "https://www.johnsonindustries.com/gl",
+          "selectors": [
+            "html"
+          ],
+          "html": "<html>",
+          "failureSummary": "Fix any of the following:\n  The <html> element does not have a lang attribute"
+        },
+        {
+          "url": "https://www.johnsonindustries.com/ka",
+          "selectors": [
+            "html"
+          ],
+          "html": "<html>",
+          "failureSummary": "Fix any of the following:\n  The <html> element does not have a lang attribute"
+        },
+        {
+          "url": "https://www.johnsonindustries.com/de",
+          "selectors": [
+            "html"
+          ],
+          "html": "<html>",
+          "failureSummary": "Fix any of the following:\n  The <html> element does not have a lang attribute"
+        },
+        {
+          "url": "https://www.johnsonindustries.com/el",
+          "selectors": [
+            "html"
+          ],
+          "html": "<html>",
+          "failureSummary": "Fix any of the following:\n  The <html> element does not have a lang attribute"
+        },
+        {
+          "url": "https://www.johnsonindustries.com/ht",
+          "selectors": [
+            "html"
+          ],
+          "html": "<html>",
+          "failureSummary": "Fix any of the following:\n  The <html> element does not have a lang attribute"
+        },
+        {
+          "url": "https://www.johnsonindustries.com/iw",
+          "selectors": [
+            "html"
+          ],
+          "html": "<html>",
+          "failureSummary": "Fix any of the following:\n  The <html> element does not have a lang attribute"
+        },
+        {
+          "url": "https://www.johnsonindustries.com/hi",
+          "selectors": [
+            "html"
+          ],
+          "html": "<html>",
+          "failureSummary": "Fix any of the following:\n  The <html> element does not have a lang attribute"
+        },
+        {
+          "url": "https://www.johnsonindustries.com/hu",
+          "selectors": [
+            "html"
+          ],
+          "html": "<html>",
+          "failureSummary": "Fix any of the following:\n  The <html> element does not have a lang attribute"
+        },
+        {
+          "url": "https://www.johnsonindustries.com/is",
+          "selectors": [
+            "html"
+          ],
+          "html": "<html>",
+          "failureSummary": "Fix any of the following:\n  The <html> element does not have a lang attribute"
+        },
+        {
+          "url": "https://www.johnsonindustries.com/id",
+          "selectors": [
+            "html"
+          ],
+          "html": "<html>",
+          "failureSummary": "Fix any of the following:\n  The <html> element does not have a lang attribute"
+        },
+        {
+          "url": "https://www.johnsonindustries.com/ga",
+          "selectors": [
+            "html"
+          ],
+          "html": "<html>",
+          "failureSummary": "Fix any of the following:\n  The <html> element does not have a lang attribute"
+        },
+        {
+          "url": "https://www.johnsonindustries.com/it",
+          "selectors": [
+            "html"
+          ],
+          "html": "<html>",
+          "failureSummary": "Fix any of the following:\n  The <html> element does not have a lang attribute"
+        },
+        {
+          "url": "https://www.johnsonindustries.com/ja",
+          "selectors": [
+            "html"
+          ],
+          "html": "<html>",
+          "failureSummary": "Fix any of the following:\n  The <html> element does not have a lang attribute"
+        },
+        {
+          "url": "https://www.johnsonindustries.com/ko",
+          "selectors": [
+            "html"
+          ],
+          "html": "<html>",
+          "failureSummary": "Fix any of the following:\n  The <html> element does not have a lang attribute"
+        },
+        {
+          "url": "https://www.johnsonindustries.com/lv",
+          "selectors": [
+            "html"
+          ],
+          "html": "<html>",
+          "failureSummary": "Fix any of the following:\n  The <html> element does not have a lang attribute"
+        },
+        {
+          "url": "https://www.johnsonindustries.com/lt",
+          "selectors": [
+            "html"
+          ],
+          "html": "<html>",
+          "failureSummary": "Fix any of the following:\n  The <html> element does not have a lang attribute"
+        },
+        {
+          "url": "https://www.johnsonindustries.com/mk",
+          "selectors": [
+            "html"
+          ],
+          "html": "<html>",
+          "failureSummary": "Fix any of the following:\n  The <html> element does not have a lang attribute"
+        },
+        {
+          "url": "https://www.johnsonindustries.com/ms",
+          "selectors": [
+            "html"
+          ],
+          "html": "<html>",
+          "failureSummary": "Fix any of the following:\n  The <html> element does not have a lang attribute"
+        },
+        {
+          "url": "https://www.johnsonindustries.com/mt",
+          "selectors": [
+            "html"
+          ],
+          "html": "<html>",
+          "failureSummary": "Fix any of the following:\n  The <html> element does not have a lang attribute"
+        },
+        {
+          "url": "https://www.johnsonindustries.com/no",
+          "selectors": [
+            "html"
+          ],
+          "html": "<html>",
+          "failureSummary": "Fix any of the following:\n  The <html> element does not have a lang attribute"
+        },
+        {
+          "url": "https://www.johnsonindustries.com/fa",
+          "selectors": [
+            "html"
+          ],
+          "html": "<html>",
+          "failureSummary": "Fix any of the following:\n  The <html> element does not have a lang attribute"
+        },
+        {
+          "url": "https://www.johnsonindustries.com/pl",
+          "selectors": [
+            "html"
+          ],
+          "html": "<html>",
+          "failureSummary": "Fix any of the following:\n  The <html> element does not have a lang attribute"
+        },
+        {
+          "url": "https://www.johnsonindustries.com/ro",
+          "selectors": [
+            "html"
+          ],
+          "html": "<html>",
+          "failureSummary": "Fix any of the following:\n  The <html> element does not have a lang attribute"
+        },
+        {
+          "url": "https://www.johnsonindustries.com/ru",
+          "selectors": [
+            "html"
+          ],
+          "html": "<html>",
+          "failureSummary": "Fix any of the following:\n  The <html> element does not have a lang attribute"
+        },
+        {
+          "url": "https://www.johnsonindustries.com/sr",
+          "selectors": [
+            "html"
+          ],
+          "html": "<html>",
+          "failureSummary": "Fix any of the following:\n  The <html> element does not have a lang attribute"
+        },
+        {
+          "url": "https://www.johnsonindustries.com/sk",
+          "selectors": [
+            "html"
+          ],
+          "html": "<html>",
+          "failureSummary": "Fix any of the following:\n  The <html> element does not have a lang attribute"
+        },
+        {
+          "url": "https://www.johnsonindustries.com/sl",
+          "selectors": [
+            "html"
+          ],
+          "html": "<html>",
+          "failureSummary": "Fix any of the following:\n  The <html> element does not have a lang attribute"
+        },
+        {
+          "url": "https://www.johnsonindustries.com/es",
+          "selectors": [
+            "html"
+          ],
+          "html": "<html>",
+          "failureSummary": "Fix any of the following:\n  The <html> element does not have a lang attribute"
+        },
+        {
+          "url": "https://www.johnsonindustries.com/sw",
+          "selectors": [
+            "html"
+          ],
+          "html": "<html>",
+          "failureSummary": "Fix any of the following:\n  The <html> element does not have a lang attribute"
+        }
+      ]
+    },
+    {
+      "ruleId": "color-contrast",
+      "impact": "serious",
+      "help": "Elements must meet minimum color contrast ratio thresholds",
+      "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.11/color-contrast?application=axeAPI",
+      "tags": [
+        "ACT",
+        "EN-301-549",
+        "EN-9.1.4.3",
+        "RGAA-3.2.1",
+        "RGAAv4",
+        "TT13.c",
+        "TTv5",
+        "cat.color",
+        "wcag143",
+        "wcag2aa"
+      ],
+      "wcagTags": [
+        "wcag143",
+        "wcag2aa"
+      ],
+      "totalOccurrences": 2,
+      "pagesAffected": 1,
+      "pageCoverage": 0.02,
+      "topPages": [
+        {
+          "url": "https://www.johnsonindustries.com/",
+          "occurrences": 2
+        }
+      ],
+      "occurrences": [
+        {
+          "url": "https://www.johnsonindustries.com/",
+          "selectors": [
+            ".uk-panel:nth-child(2) > .panel-content > p"
+          ],
+          "html": "<p style=\"margin: 0px;\">CALL TODAY:<strong>&nbsp;(606) 639-2029</strong></p>",
+          "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 2.94 (foreground color: #f3f3f3, background color: #1897d4, font size: 8.3pt (11px), font weight: normal). Expected contrast ratio of 4.5:1"
+        },
+        {
+          "url": "https://www.johnsonindustries.com/",
+          "selectors": [
+            "p > strong"
+          ],
+          "html": "<strong>&nbsp;(606) 639-2029</strong>",
+          "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 2.94 (foreground color: #f3f3f3, background color: #1897d4, font size: 8.3pt (11px), font weight: bold). Expected contrast ratio of 4.5:1"
+        }
+      ]
+    },
+    {
+      "ruleId": "link-name",
+      "impact": "serious",
+      "help": "Links must have discernible text",
+      "description": "Ensure links have discernible text",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.11/link-name?application=axeAPI",
+      "tags": [
+        "ACT",
+        "EN-301-549",
+        "EN-9.2.4.4",
+        "EN-9.4.1.2",
+        "RGAA-6.2.1",
+        "RGAAv4",
+        "TT6.a",
+        "TTv5",
+        "cat.name-role-value",
+        "section508",
+        "section508.22.a",
+        "wcag244",
+        "wcag2a",
+        "wcag412"
+      ],
+      "wcagTags": [
+        "wcag244",
+        "wcag2a",
+        "wcag412"
+      ],
+      "totalOccurrences": 1,
+      "pagesAffected": 1,
+      "pageCoverage": 0.02,
+      "topPages": [
+        {
+          "url": "https://www.johnsonindustries.com/",
+          "occurrences": 1
+        }
+      ],
+      "occurrences": [
+        {
+          "url": "https://www.johnsonindustries.com/",
+          "selectors": [
+            ".tm-totop-scroller"
+          ],
+          "html": "<a class=\"tm-totop-scroller\" data-uk-smooth-scroll=\"\" href=\"#\"></a>",
+          "failureSummary": "Fix all of the following:\n  Element is in tab order and does not have accessible text\n\nFix any of the following:\n  Element does not have text that is visible to screen readers\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute"
+        }
+      ]
+    }
+  ],
+  "score": 82,
+  "fixOnce": [],
+  "fixFirst": [
+    {
+      "ruleId": "html-has-lang",
+      "impact": "serious",
+      "pagesAffected": 48,
+      "totalOccurrences": 48,
+      "priorityScore": 13824,
+      "guidance": "Resolve: <html> element must have a lang attribute. Apply fixes in reusable templates where possible.",
+      "help": "<html> element must have a lang attribute",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.11/html-has-lang?application=axeAPI"
+    },
+    {
+      "ruleId": "color-contrast",
+      "impact": "serious",
+      "pagesAffected": 1,
+      "totalOccurrences": 2,
+      "priorityScore": 12,
+      "guidance": "Adjust text/background color pairs in shared styles so contrast passes across all reusable components.",
+      "help": "Elements must meet minimum color contrast ratio thresholds",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.11/color-contrast?application=axeAPI"
+    },
+    {
+      "ruleId": "link-name",
+      "impact": "serious",
+      "pagesAffected": 1,
+      "totalOccurrences": 1,
+      "priorityScore": 6,
+      "guidance": "Ensure link text is descriptive and unique for repeated link components.",
+      "help": "Links must have discernible text",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.11/link-name?application=axeAPI"
+    }
+  ]
+}

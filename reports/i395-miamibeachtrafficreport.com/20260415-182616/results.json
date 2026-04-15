@@ -1,0 +1,658 @@
+{
+  "metadata": {
+    "site": "https://i395-miamibeachtrafficreport.com/",
+    "origin": "https://i395-miamibeachtrafficreport.com",
+    "sitemapTried": "https://i395-miamibeachtrafficreport.com/sitemap.xml",
+    "discoveryMode": "sitemap",
+    "standard": "WCAG 2.2 AA",
+    "startedAt": "2026-04-15T18:25:34.392Z",
+    "finishedAt": "2026-04-15T18:26:16.791Z",
+    "maxPages": 50,
+    "concurrency": 3,
+    "effectiveConcurrency": 3,
+    "timeoutMs": 30000,
+    "ignoreRobots": false,
+    "deterministic": true,
+    "findingsFingerprint": "73512c497a523d20",
+    "journeyScan": true,
+    "maxStatesPerPage": 3,
+    "automatedCoverageEstimate": 46,
+    "confidencePotentialWithManual": 68,
+    "toolVersions": {
+      "node": "v24.13.0",
+      "playwright": "1.58.2",
+      "axe-core": "4.11.1",
+      "fast-xml-parser": "4.5.3"
+    }
+  },
+  "pages": [
+    {
+      "url": "https://i395-miamibeachtrafficreport.com/",
+      "title": "FDOT | Miami Beach Interactive Map – Miami Beach Interactive Map",
+      "statusCode": 200,
+      "loadMs": 5047,
+      "error": null,
+      "statesScanned": 0,
+      "stateViolations": 0
+    },
+    {
+      "url": "https://i395-miamibeachtrafficreport.com/cart",
+      "title": "Cart – FDOT | Miami Beach Interactive Map",
+      "statusCode": 200,
+      "loadMs": 5441,
+      "error": null,
+      "statesScanned": 0,
+      "stateViolations": 0
+    },
+    {
+      "url": "https://i395-miamibeachtrafficreport.com/checkout",
+      "title": "Checkout – FDOT | Miami Beach Interactive Map",
+      "statusCode": 200,
+      "loadMs": 5545,
+      "error": null,
+      "statesScanned": 0,
+      "stateViolations": 0
+    },
+    {
+      "url": "https://i395-miamibeachtrafficreport.com/map-2",
+      "title": "Map 2 – FDOT | Miami Beach Interactive Map",
+      "statusCode": 200,
+      "loadMs": 5601,
+      "error": null,
+      "statesScanned": 0,
+      "stateViolations": 0
+    },
+    {
+      "url": "https://i395-miamibeachtrafficreport.com/my-account",
+      "title": "My account – FDOT | Miami Beach Interactive Map",
+      "statusCode": 200,
+      "loadMs": 4467,
+      "error": null,
+      "statesScanned": 0,
+      "stateViolations": 0
+    },
+    {
+      "url": "https://i395-miamibeachtrafficreport.com/opt-out-preferences",
+      "title": "Opt‑out preferences – FDOT | Miami Beach Interactive Map",
+      "statusCode": 200,
+      "loadMs": 5869,
+      "error": null,
+      "statesScanned": 0,
+      "stateViolations": 0
+    },
+    {
+      "url": "https://i395-miamibeachtrafficreport.com/privacy-statement",
+      "title": "Privacy Statement – FDOT | Miami Beach Interactive Map",
+      "statusCode": 200,
+      "loadMs": 5220,
+      "error": null,
+      "statesScanned": 0,
+      "stateViolations": 0
+    },
+    {
+      "url": "https://i395-miamibeachtrafficreport.com/shop",
+      "title": "Shop – FDOT | Miami Beach Interactive Map",
+      "statusCode": 200,
+      "loadMs": 4693,
+      "error": null,
+      "statesScanned": 0,
+      "stateViolations": 0
+    },
+    {
+      "url": "https://i395-miamibeachtrafficreport.com/wishlist",
+      "title": "Wishlist – FDOT | Miami Beach Interactive Map",
+      "statusCode": 200,
+      "loadMs": 5338,
+      "error": null,
+      "statesScanned": 0,
+      "stateViolations": 0
+    },
+    {
+      "url": "https://i395-miamibeachtrafficreport.com/wishlist-2",
+      "title": "Wishlist – FDOT | Miami Beach Interactive Map",
+      "statusCode": 200,
+      "loadMs": 4996,
+      "error": null,
+      "statesScanned": 0,
+      "stateViolations": 0
+    }
+  ],
+  "violations": [
+    {
+      "url": "https://i395-miamibeachtrafficreport.com/checkout",
+      "ruleId": "color-contrast",
+      "impact": "serious",
+      "help": "Elements must meet minimum color contrast ratio thresholds",
+      "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.11/color-contrast?application=axeAPI",
+      "tags": [
+        "act",
+        "cat.color",
+        "en-301-549",
+        "en-9.1.4.3",
+        "rgaa-3.2.1",
+        "rgaav4",
+        "tt13.c",
+        "ttv5",
+        "wcag143",
+        "wcag2aa"
+      ],
+      "nodes": [
+        {
+          "target": [
+            "h1 > span"
+          ],
+          "html": "<span>Checkout</span>",
+          "failureSummary": "Fix any of the following: Element has insufficient color contrast of 1.32 (foreground color: #ffffff, background color: #e0e0e0, font size: 48.8pt (65px), font weight: bold). Expected contrast ratio of 3:1",
+          "impact": "serious"
+        }
+      ]
+    },
+    {
+      "url": "https://i395-miamibeachtrafficreport.com/my-account",
+      "ruleId": "color-contrast",
+      "impact": "serious",
+      "help": "Elements must meet minimum color contrast ratio thresholds",
+      "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.11/color-contrast?application=axeAPI",
+      "tags": [
+        "act",
+        "cat.color",
+        "en-301-549",
+        "en-9.1.4.3",
+        "rgaa-3.2.1",
+        "rgaav4",
+        "tt13.c",
+        "ttv5",
+        "wcag143",
+        "wcag2aa"
+      ],
+      "nodes": [
+        {
+          "target": [
+            "h1 > span"
+          ],
+          "html": "<span>My account</span>",
+          "failureSummary": "Fix any of the following: Element has insufficient color contrast of 1.32 (foreground color: #ffffff, background color: #e0e0e0, font size: 48.8pt (65px), font weight: bold). Expected contrast ratio of 3:1",
+          "impact": "serious"
+        }
+      ]
+    },
+    {
+      "url": "https://i395-miamibeachtrafficreport.com/opt-out-preferences",
+      "ruleId": "color-contrast",
+      "impact": "serious",
+      "help": "Elements must meet minimum color contrast ratio thresholds",
+      "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.11/color-contrast?application=axeAPI",
+      "tags": [
+        "act",
+        "cat.color",
+        "en-301-549",
+        "en-9.1.4.3",
+        "rgaa-3.2.1",
+        "rgaav4",
+        "tt13.c",
+        "ttv5",
+        "wcag143",
+        "wcag2aa"
+      ],
+      "nodes": [
+        {
+          "target": [
+            "h1 > span"
+          ],
+          "html": "<span>Opt‑out preferences</span>",
+          "failureSummary": "Fix any of the following: Element has insufficient color contrast of 1.32 (foreground color: #ffffff, background color: #e0e0e0, font size: 48.8pt (65px), font weight: bold). Expected contrast ratio of 3:1",
+          "impact": "serious"
+        }
+      ]
+    },
+    {
+      "url": "https://i395-miamibeachtrafficreport.com/privacy-statement",
+      "ruleId": "color-contrast",
+      "impact": "serious",
+      "help": "Elements must meet minimum color contrast ratio thresholds",
+      "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.11/color-contrast?application=axeAPI",
+      "tags": [
+        "act",
+        "cat.color",
+        "en-301-549",
+        "en-9.1.4.3",
+        "rgaa-3.2.1",
+        "rgaav4",
+        "tt13.c",
+        "ttv5",
+        "wcag143",
+        "wcag2aa"
+      ],
+      "nodes": [
+        {
+          "target": [
+            "h1 > span"
+          ],
+          "html": "<span>Privacy Statement</span>",
+          "failureSummary": "Fix any of the following: Element has insufficient color contrast of 1.32 (foreground color: #ffffff, background color: #e0e0e0, font size: 48.8pt (65px), font weight: bold). Expected contrast ratio of 3:1",
+          "impact": "serious"
+        }
+      ]
+    },
+    {
+      "url": "https://i395-miamibeachtrafficreport.com/shop",
+      "ruleId": "color-contrast",
+      "impact": "serious",
+      "help": "Elements must meet minimum color contrast ratio thresholds",
+      "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.11/color-contrast?application=axeAPI",
+      "tags": [
+        "act",
+        "cat.color",
+        "en-301-549",
+        "en-9.1.4.3",
+        "rgaa-3.2.1",
+        "rgaav4",
+        "tt13.c",
+        "ttv5",
+        "wcag143",
+        "wcag2aa"
+      ],
+      "nodes": [
+        {
+          "target": [
+            "h1 > span"
+          ],
+          "html": "<span>Shop</span>",
+          "failureSummary": "Fix any of the following: Element has insufficient color contrast of 1.32 (foreground color: #ffffff, background color: #e0e0e0, font size: 48.8pt (65px), font weight: bold). Expected contrast ratio of 3:1",
+          "impact": "serious"
+        }
+      ]
+    },
+    {
+      "url": "https://i395-miamibeachtrafficreport.com/wishlist-2",
+      "ruleId": "color-contrast",
+      "impact": "serious",
+      "help": "Elements must meet minimum color contrast ratio thresholds",
+      "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.11/color-contrast?application=axeAPI",
+      "tags": [
+        "act",
+        "cat.color",
+        "en-301-549",
+        "en-9.1.4.3",
+        "rgaa-3.2.1",
+        "rgaav4",
+        "tt13.c",
+        "ttv5",
+        "wcag143",
+        "wcag2aa"
+      ],
+      "nodes": [
+        {
+          "target": [
+            "h1 > span"
+          ],
+          "html": "<span>Wishlist</span>",
+          "failureSummary": "Fix any of the following: Element has insufficient color contrast of 1.32 (foreground color: #ffffff, background color: #e0e0e0, font size: 48.8pt (65px), font weight: bold). Expected contrast ratio of 3:1",
+          "impact": "serious"
+        }
+      ]
+    },
+    {
+      "url": "https://i395-miamibeachtrafficreport.com/wishlist",
+      "ruleId": "color-contrast",
+      "impact": "serious",
+      "help": "Elements must meet minimum color contrast ratio thresholds",
+      "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.11/color-contrast?application=axeAPI",
+      "tags": [
+        "act",
+        "cat.color",
+        "en-301-549",
+        "en-9.1.4.3",
+        "rgaa-3.2.1",
+        "rgaav4",
+        "tt13.c",
+        "ttv5",
+        "wcag143",
+        "wcag2aa"
+      ],
+      "nodes": [
+        {
+          "target": [
+            "h1 > span"
+          ],
+          "html": "<span>Wishlist</span>",
+          "failureSummary": "Fix any of the following: Element has insufficient color contrast of 1.32 (foreground color: #ffffff, background color: #e0e0e0, font size: 48.8pt (65px), font weight: bold). Expected contrast ratio of 3:1",
+          "impact": "serious"
+        }
+      ]
+    },
+    {
+      "url": "https://i395-miamibeachtrafficreport.com/map-2",
+      "ruleId": "frame-title",
+      "impact": "serious",
+      "help": "Frames must have an accessible name",
+      "description": "Ensure <iframe> and <frame> elements have an accessible name",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.11/frame-title?application=axeAPI",
+      "tags": [
+        "cat.text-alternatives",
+        "en-301-549",
+        "en-9.4.1.2",
+        "rgaa-2.1.1",
+        "rgaav4",
+        "section508",
+        "section508.22.i",
+        "tt12.d",
+        "ttv5",
+        "wcag2a",
+        "wcag412"
+      ],
+      "nodes": [
+        {
+          "target": [
+            "iframe"
+          ],
+          "html": "<iframe src=\"https://www.google.com/maps/d/embed?mid=1xyJbMpre-a1wC4z1SxHiAIcHwacie20&amp;ehbc=2E312F&amp;noprof=1\" width=\"100%\" height=\"480\"></iframe>",
+          "failureSummary": "Fix any of the following: Element has no title attribute aria-label attribute does not exist or is empty aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty Element's default semantics were not overridden with role=\"none\" or role=\"presentation\"",
+          "impact": "serious"
+        }
+      ]
+    }
+  ],
+  "groupedIssues": [
+    {
+      "ruleId": "color-contrast",
+      "impact": "serious",
+      "help": "Elements must meet minimum color contrast ratio thresholds",
+      "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.11/color-contrast?application=axeAPI",
+      "tags": [
+        "act",
+        "cat.color",
+        "en-301-549",
+        "en-9.1.4.3",
+        "rgaa-3.2.1",
+        "rgaav4",
+        "tt13.c",
+        "ttv5",
+        "wcag143",
+        "wcag2aa"
+      ],
+      "wcagTags": [
+        "wcag143",
+        "wcag2aa"
+      ],
+      "totalOccurrences": 7,
+      "pagesAffected": 7,
+      "pageCoverage": 0.7,
+      "topPages": [
+        {
+          "url": "https://i395-miamibeachtrafficreport.com/checkout",
+          "occurrences": 1
+        },
+        {
+          "url": "https://i395-miamibeachtrafficreport.com/my-account",
+          "occurrences": 1
+        },
+        {
+          "url": "https://i395-miamibeachtrafficreport.com/opt-out-preferences",
+          "occurrences": 1
+        },
+        {
+          "url": "https://i395-miamibeachtrafficreport.com/privacy-statement",
+          "occurrences": 1
+        },
+        {
+          "url": "https://i395-miamibeachtrafficreport.com/shop",
+          "occurrences": 1
+        }
+      ],
+      "occurrences": [
+        {
+          "url": "https://i395-miamibeachtrafficreport.com/checkout",
+          "selectors": [
+            "h1 > span"
+          ],
+          "html": "<span>Checkout</span>",
+          "failureSummary": "Fix any of the following: Element has insufficient color contrast of 1.32 (foreground color: #ffffff, background color: #e0e0e0, font size: 48.8pt (65px), font weight: bold). Expected contrast ratio of 3:1"
+        },
+        {
+          "url": "https://i395-miamibeachtrafficreport.com/my-account",
+          "selectors": [
+            "h1 > span"
+          ],
+          "html": "<span>My account</span>",
+          "failureSummary": "Fix any of the following: Element has insufficient color contrast of 1.32 (foreground color: #ffffff, background color: #e0e0e0, font size: 48.8pt (65px), font weight: bold). Expected contrast ratio of 3:1"
+        },
+        {
+          "url": "https://i395-miamibeachtrafficreport.com/opt-out-preferences",
+          "selectors": [
+            "h1 > span"
+          ],
+          "html": "<span>Opt‑out preferences</span>",
+          "failureSummary": "Fix any of the following: Element has insufficient color contrast of 1.32 (foreground color: #ffffff, background color: #e0e0e0, font size: 48.8pt (65px), font weight: bold). Expected contrast ratio of 3:1"
+        },
+        {
+          "url": "https://i395-miamibeachtrafficreport.com/privacy-statement",
+          "selectors": [
+            "h1 > span"
+          ],
+          "html": "<span>Privacy Statement</span>",
+          "failureSummary": "Fix any of the following: Element has insufficient color contrast of 1.32 (foreground color: #ffffff, background color: #e0e0e0, font size: 48.8pt (65px), font weight: bold). Expected contrast ratio of 3:1"
+        },
+        {
+          "url": "https://i395-miamibeachtrafficreport.com/shop",
+          "selectors": [
+            "h1 > span"
+          ],
+          "html": "<span>Shop</span>",
+          "failureSummary": "Fix any of the following: Element has insufficient color contrast of 1.32 (foreground color: #ffffff, background color: #e0e0e0, font size: 48.8pt (65px), font weight: bold). Expected contrast ratio of 3:1"
+        },
+        {
+          "url": "https://i395-miamibeachtrafficreport.com/wishlist",
+          "selectors": [
+            "h1 > span"
+          ],
+          "html": "<span>Wishlist</span>",
+          "failureSummary": "Fix any of the following: Element has insufficient color contrast of 1.32 (foreground color: #ffffff, background color: #e0e0e0, font size: 48.8pt (65px), font weight: bold). Expected contrast ratio of 3:1"
+        },
+        {
+          "url": "https://i395-miamibeachtrafficreport.com/wishlist-2",
+          "selectors": [
+            "h1 > span"
+          ],
+          "html": "<span>Wishlist</span>",
+          "failureSummary": "Fix any of the following: Element has insufficient color contrast of 1.32 (foreground color: #ffffff, background color: #e0e0e0, font size: 48.8pt (65px), font weight: bold). Expected contrast ratio of 3:1"
+        }
+      ]
+    },
+    {
+      "ruleId": "frame-title",
+      "impact": "serious",
+      "help": "Frames must have an accessible name",
+      "description": "Ensure <iframe> and <frame> elements have an accessible name",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.11/frame-title?application=axeAPI",
+      "tags": [
+        "cat.text-alternatives",
+        "en-301-549",
+        "en-9.4.1.2",
+        "rgaa-2.1.1",
+        "rgaav4",
+        "section508",
+        "section508.22.i",
+        "tt12.d",
+        "ttv5",
+        "wcag2a",
+        "wcag412"
+      ],
+      "wcagTags": [
+        "wcag2a",
+        "wcag412"
+      ],
+      "totalOccurrences": 1,
+      "pagesAffected": 1,
+      "pageCoverage": 0.1,
+      "topPages": [
+        {
+          "url": "https://i395-miamibeachtrafficreport.com/map-2",
+          "occurrences": 1
+        }
+      ],
+      "occurrences": [
+        {
+          "url": "https://i395-miamibeachtrafficreport.com/map-2",
+          "selectors": [
+            "iframe"
+          ],
+          "html": "<iframe src=\"https://www.google.com/maps/d/embed?mid=1xyJbMpre-a1wC4z1SxHiAIcHwacie20&amp;ehbc=2E312F&amp;noprof=1\" width=\"100%\" height=\"480\"></iframe>",
+          "failureSummary": "Fix any of the following: Element has no title attribute aria-label attribute does not exist or is empty aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty Element's default semantics were not overridden with role=\"none\" or role=\"presentation\""
+        }
+      ]
+    }
+  ],
+  "score": 92,
+  "fixOnce": [],
+  "fixFirst": [
+    {
+      "ruleId": "color-contrast",
+      "impact": "serious",
+      "pagesAffected": 7,
+      "totalOccurrences": 7,
+      "priorityScore": 294,
+      "guidance": "Adjust text/background color pairs in shared styles so contrast passes across all reusable components.",
+      "help": "Elements must meet minimum color contrast ratio thresholds",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.11/color-contrast?application=axeAPI"
+    },
+    {
+      "ruleId": "frame-title",
+      "impact": "serious",
+      "pagesAffected": 1,
+      "totalOccurrences": 1,
+      "priorityScore": 6,
+      "guidance": "Resolve: Frames must have an accessible name. Apply fixes in reusable templates where possible.",
+      "help": "Frames must have an accessible name",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.11/frame-title?application=axeAPI"
+    }
+  ],
+  "journeySummary": {
+    "pagesWithStateScans": 0,
+    "statesScanned": 0,
+    "stateViolations": 0
+  },
+  "waiverSummary": {
+    "enabled": false,
+    "sourcePath": null,
+    "rulesLoaded": 0,
+    "rulesExpired": 0,
+    "suppressedViolations": 0,
+    "suppressedOccurrences": 0,
+    "matchedRuleIds": []
+  },
+  "coverageSummary": {
+    "discoveryMode": "sitemap",
+    "sitemapUrlsDiscovered": 10,
+    "crawlLinksDiscovered": 0,
+    "pagesQueued": 10,
+    "pagesScanned": 10,
+    "pagesErrored": 0,
+    "pagesBlockedByRobots": 0,
+    "queueExhausted": true,
+    "maxPagesReached": false
+  },
+  "manualChecklist": [
+    {
+      "id": "keyboard-nav",
+      "title": "Keyboard-only Navigation",
+      "why": "Automation cannot fully validate natural tab order and workflow usability.",
+      "howToTest": "Tab through top navigation, menus, forms, and CTA buttons on key pages. Confirm logical order and no keyboard traps.",
+      "sampleUrls": [
+        "https://i395-miamibeachtrafficreport.com/",
+        "https://i395-miamibeachtrafficreport.com/cart",
+        "https://i395-miamibeachtrafficreport.com/checkout",
+        "https://i395-miamibeachtrafficreport.com/map-2",
+        "https://i395-miamibeachtrafficreport.com/my-account"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "screen-reader",
+      "title": "Screen Reader Smoke Test",
+      "why": "Semantic correctness does not guarantee understandable spoken output.",
+      "howToTest": "Using NVDA/JAWS/VoiceOver, verify page title, heading structure, landmark announcements, link names, and form labels.",
+      "sampleUrls": [
+        "https://i395-miamibeachtrafficreport.com/",
+        "https://i395-miamibeachtrafficreport.com/cart",
+        "https://i395-miamibeachtrafficreport.com/checkout",
+        "https://i395-miamibeachtrafficreport.com/map-2",
+        "https://i395-miamibeachtrafficreport.com/my-account"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "focus-visible",
+      "title": "Visible Focus Indicator",
+      "why": "Focus visibility quality often requires visual/manual verification.",
+      "howToTest": "Tab through interactive components and verify focus ring contrast, persistence, and clarity on all themes/components.",
+      "sampleUrls": [
+        "https://i395-miamibeachtrafficreport.com/",
+        "https://i395-miamibeachtrafficreport.com/cart",
+        "https://i395-miamibeachtrafficreport.com/checkout",
+        "https://i395-miamibeachtrafficreport.com/map-2",
+        "https://i395-miamibeachtrafficreport.com/my-account"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "forms-errors",
+      "title": "Forms, Validation, and Error Recovery",
+      "why": "Error messaging quality and recovery paths are not fully machine-detectable.",
+      "howToTest": "Submit forms with invalid input and verify clear error text, field association, focus movement, and correction flow.",
+      "sampleUrls": [
+        "https://i395-miamibeachtrafficreport.com/",
+        "https://i395-miamibeachtrafficreport.com/cart",
+        "https://i395-miamibeachtrafficreport.com/checkout",
+        "https://i395-miamibeachtrafficreport.com/map-2",
+        "https://i395-miamibeachtrafficreport.com/my-account"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "dynamic-content",
+      "title": "Dynamic UI States (menus/modals/accordions)",
+      "why": "Interaction states may still have accessibility issues beyond initial page load.",
+      "howToTest": "Open/close menus, modals, tabs, and accordions. Verify focus trap/return, escape behavior, and state announcements.",
+      "sampleUrls": [
+        "https://i395-miamibeachtrafficreport.com/",
+        "https://i395-miamibeachtrafficreport.com/cart",
+        "https://i395-miamibeachtrafficreport.com/checkout",
+        "https://i395-miamibeachtrafficreport.com/map-2",
+        "https://i395-miamibeachtrafficreport.com/my-account"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "meaning-quality",
+      "title": "Content Meaning Quality",
+      "why": "Alt text accuracy, instruction clarity, and wording quality require human judgment.",
+      "howToTest": "Review images, link text, headings, and instructions for clarity, context, and avoidance of ambiguous wording.",
+      "sampleUrls": [
+        "https://i395-miamibeachtrafficreport.com/",
+        "https://i395-miamibeachtrafficreport.com/cart",
+        "https://i395-miamibeachtrafficreport.com/checkout",
+        "https://i395-miamibeachtrafficreport.com/map-2",
+        "https://i395-miamibeachtrafficreport.com/my-account"
+      ],
+      "status": "pending"
+    }
+  ],
+  "scanDelta": {
+    "status": "none",
+    "previousRunId": null,
+    "previousFinishedAt": null,
+    "introducedRules": [],
+    "resolvedRules": [],
+    "changedRules": [],
+    "unchangedRules": 0
+  }
+}

@@ -1,0 +1,539 @@
+severity,rule_id,page_url,state_label,selector_path,occurrences,rule_summary,fix_guidance,failure_summary,html_snippet,rule_help_url
+"critical","aria-required-attr","https://fdotsafetyresources.com/","","p[role=""heading""]","1","Required ARIA attributes must be provided","Add missing ARIA attributes where custom roles are used, or replace custom roles with native HTML elements.","Fix any of the following:
+  Required ARIA attribute not present: aria-level","<p style=""text-align: center;"" role=""heading"">","https://dequeuniversity.com/rules/axe/4.11/aria-required-attr?application=axeAPI"
+"critical","aria-required-attr","https://www.fdotsafetyresources.com/","","p[role=""heading""]","1","Required ARIA attributes must be provided","Add missing ARIA attributes where custom roles are used, or replace custom roles with native HTML elements.","Fix any of the following:
+  Required ARIA attribute not present: aria-level","<p style=""text-align: center;"" role=""heading"">","https://dequeuniversity.com/rules/axe/4.11/aria-required-attr?application=axeAPI"
+"critical","aria-required-children","https://fdotsafetyresources.com/","",".elementor-element-9c39ecb > .elementor-widget-container > .elementor-loop-container.elementor-grid[role=""list""]","1","Certain ARIA roles must contain particular children","Ensure ARIA container roles include required child roles, ideally in the shared component template.","Fix any of the following:
+  Element has children which are not allowed: a[tabindex], h3[tabindex]","<div class=""elementor-loop-container elementor-grid"" role=""list"">","https://dequeuniversity.com/rules/axe/4.11/aria-required-children?application=axeAPI"
+"critical","aria-required-children","https://fdotsafetyresources.com/","",".elementor-element-bc4fa15 > .elementor-widget-container > .elementor-loop-container.elementor-grid[role=""list""]","1","Certain ARIA roles must contain particular children","Ensure ARIA container roles include required child roles, ideally in the shared component template.","Fix any of the following:
+  Element has children which are not allowed: img[tabindex], h3[tabindex], a[tabindex]","<div class=""elementor-loop-container elementor-grid"" role=""list"">","https://dequeuniversity.com/rules/axe/4.11/aria-required-children?application=axeAPI"
+"critical","aria-required-children","https://fdotsafetyresources.com/ctst/community-traffic-safety-team-ctst","",".elementor-loop-container","1","Certain ARIA roles must contain particular children","Ensure ARIA container roles include required child roles, ideally in the shared component template.","Fix any of the following:
+  Element has children which are not allowed: h1[tabindex]","<div class=""elementor-loop-container elementor-grid"" role=""list"">","https://dequeuniversity.com/rules/axe/4.11/aria-required-children?application=axeAPI"
+"critical","aria-required-children","https://fdotsafetyresources.com/current-campaigns/operation-s-t-r-i-d-e","",".elementor-loop-container","1","Certain ARIA roles must contain particular children","Ensure ARIA container roles include required child roles, ideally in the shared component template.","Fix any of the following:
+  Element has children which are not allowed: a[tabindex]","<div class=""elementor-loop-container elementor-grid"" role=""list"">","https://dequeuniversity.com/rules/axe/4.11/aria-required-children?application=axeAPI"
+"critical","aria-required-children","https://fdotsafetyresources.com/current-campaigns/ride-smart-florida","",".elementor-loop-container","1","Certain ARIA roles must contain particular children","Ensure ARIA container roles include required child roles, ideally in the shared component template.","Fix any of the following:
+  Element has children which are not allowed: a[tabindex]","<div class=""elementor-loop-container elementor-grid"" role=""list"">","https://dequeuniversity.com/rules/axe/4.11/aria-required-children?application=axeAPI"
+"critical","aria-required-children","https://fdotsafetyresources.com/putitdown/national-distracted-driver-awareness","",".elementor-loop-container","1","Certain ARIA roles must contain particular children","Ensure ARIA container roles include required child roles, ideally in the shared component template.","Fix any of the following:
+  Element has children which are not allowed: a[tabindex]","<div class=""elementor-loop-container elementor-grid"" role=""list"">","https://dequeuniversity.com/rules/axe/4.11/aria-required-children?application=axeAPI"
+"critical","aria-required-children","https://www.fdotsafetyresources.com/","",".elementor-element-9c39ecb > .elementor-widget-container > .elementor-loop-container.elementor-grid[role=""list""]","1","Certain ARIA roles must contain particular children","Ensure ARIA container roles include required child roles, ideally in the shared component template.","Fix any of the following:
+  Element has children which are not allowed: a[tabindex], h3[tabindex]","<div class=""elementor-loop-container elementor-grid"" role=""list"">","https://dequeuniversity.com/rules/axe/4.11/aria-required-children?application=axeAPI"
+"critical","aria-required-children","https://www.fdotsafetyresources.com/","",".elementor-element-bc4fa15 > .elementor-widget-container > .elementor-loop-container.elementor-grid[role=""list""]","1","Certain ARIA roles must contain particular children","Ensure ARIA container roles include required child roles, ideally in the shared component template.","Fix any of the following:
+  Element has children which are not allowed: img[tabindex], h3[tabindex], a[tabindex]","<div class=""elementor-loop-container elementor-grid"" role=""list"">","https://dequeuniversity.com/rules/axe/4.11/aria-required-children?application=axeAPI"
+"serious","color-contrast","https://fdotsafetyresources.com/alert-today/alert-today-alive-tomorrow","",".elementor-widget-container > div:nth-child(6)","1","Elements must meet minimum color contrast ratio thresholds","Adjust text/background color pairs in shared styles so contrast passes across all reusable components.","Fix any of the following:
+  Element has insufficient color contrast of 3.22 (foreground color: #7a7a7a, background color: #dfdfdf, font size: 15.0pt (20px), font weight: normal). Expected contrast ratio of 4.5:1","<div>(305) 956-2224<br><a href=""mailto:Shieda.Castillo@dot.state.fl.us"" data-original-outline="""" data-original-offset="""" data-original-color="""" style=""text-decoration: underline;"">Shieda.Castillo@dot.state.fl.us</a></div>","https://dequeuniversity.com/rules/axe/4.11/color-contrast?application=axeAPI"
+"serious","color-contrast","https://fdotsafetyresources.com/alert-today/alert-today-alive-tomorrow","",".elementToProof:nth-child(4)","1","Elements must meet minimum color contrast ratio thresholds","Adjust text/background color pairs in shared styles so contrast passes across all reusable components.","Fix any of the following:
+  Element has insufficient color contrast of 3.22 (foreground color: #7a7a7a, background color: #dfdfdf, font size: 15.0pt (20px), font weight: normal). Expected contrast ratio of 4.5:1","<div class=""elementToProof"">Community Safety Traffic Specialist</div>","https://dequeuniversity.com/rules/axe/4.11/color-contrast?application=axeAPI"
+"serious","color-contrast","https://fdotsafetyresources.com/alert-today/alert-today-alive-tomorrow","",".elementToProof:nth-child(5)","1","Elements must meet minimum color contrast ratio thresholds","Adjust text/background color pairs in shared styles so contrast passes across all reusable components.","Fix any of the following:
+  Element has insufficient color contrast of 3.22 (foreground color: #7a7a7a, background color: #dfdfdf, font size: 15.0pt (20px), font weight: normal). Expected contrast ratio of 4.5:1","<div class=""elementToProof"">Florida Department of Transportation, District Six</div>","https://dequeuniversity.com/rules/axe/4.11/color-contrast?application=axeAPI"
+"serious","color-contrast","https://fdotsafetyresources.com/alert-today/alert-today-alive-tomorrow","","b","1","Elements must meet minimum color contrast ratio thresholds","Adjust text/background color pairs in shared styles so contrast passes across all reusable components.","Fix any of the following:
+  Element has insufficient color contrast of 3.22 (foreground color: #7a7a7a, background color: #dfdfdf, font size: 15.0pt (20px), font weight: normal). Expected contrast ratio of 4.5:1","<b>Shieda Castillo<br></b>","https://dequeuniversity.com/rules/axe/4.11/color-contrast?application=axeAPI"
+"serious","color-contrast","https://fdotsafetyresources.com/become-a-fdot-district-six-partner","",".powered-by","1","Elements must meet minimum color contrast ratio thresholds","Adjust text/background color pairs in shared styles so contrast passes across all reusable components.","Fix any of the following:
+  Element has insufficient color contrast of 3.54 (foreground color: #888888, background color: #ffffff, font size: 8.3pt (11px), font weight: normal). Expected contrast ratio of 4.5:1","<a class=""powered-by edac-removed-target-blank"" href=""http://formcraft-wp.com?source=pb"" data-original-outline="""" data-original-offset="""" data-original-color="""" style=""text-decoration: underline;"">FormCraft - WordPress form builder</a>","https://dequeuniversity.com/rules/axe/4.11/color-contrast?application=axeAPI"
+"serious","color-contrast","https://fdotsafetyresources.com/become-a-fdot-district-six-partner","","input[data-field-id=""field1""]","1","Elements must meet minimum color contrast ratio thresholds","Adjust text/background color pairs in shared styles so contrast passes across all reusable components.","Fix any of the following:
+  Element has insufficient color contrast of 4.29 (foreground color: #777777, background color: #fafafa, font size: 12.6pt (16.8px), font weight: normal). Expected contrast ratio of 4.5:1","<input type=""text"" placeholder="""" make-read-only=""false"" data-field-id=""field1"" name=""field1[]"" data-min-char="""" data-max-char="""" data-val-type="""" data-regexp="""" data-is-required=""true"" data-allow-spaces="""" class=""validation-lenient"" data-placement=""right"" dat...","https://dequeuniversity.com/rules/axe/4.11/color-contrast?application=axeAPI"
+"serious","color-contrast","https://fdotsafetyresources.com/become-a-fdot-district-six-partner","","input[data-field-id=""field2""]","1","Elements must meet minimum color contrast ratio thresholds","Adjust text/background color pairs in shared styles so contrast passes across all reusable components.","Fix any of the following:
+  Element has insufficient color contrast of 4.29 (foreground color: #777777, background color: #fafafa, font size: 12.6pt (16.8px), font weight: normal). Expected contrast ratio of 4.5:1","<input placeholder="""" data-field-id=""field2"" type=""text"" data-val-type=""email"" make-read-only="""" data-is-required=""true"" name=""field2"" class=""validation-lenient"" data-placement=""right"" data-toggle=""tooltip"" tooltip="""" data-trigger=""focus"" data-html=""true"" data...","https://dequeuniversity.com/rules/axe/4.11/color-contrast?application=axeAPI"
+"serious","color-contrast","https://fdotsafetyresources.com/become-a-fdot-district-six-partner","","input[data-field-id=""field3""]","1","Elements must meet minimum color contrast ratio thresholds","Adjust text/background color pairs in shared styles so contrast passes across all reusable components.","Fix any of the following:
+  Element has insufficient color contrast of 4.29 (foreground color: #777777, background color: #fafafa, font size: 12.6pt (16.8px), font weight: normal). Expected contrast ratio of 4.5:1","<input type=""text"" placeholder="""" make-read-only=""false"" data-field-id=""field3"" name=""field3[]"" data-min-char="""" data-max-char="""" data-val-type="""" data-regexp="""" data-is-required=""true"" data-allow-spaces="""" class=""validation-lenient"" data-placement=""right"" dat...","https://dequeuniversity.com/rules/axe/4.11/color-contrast?application=axeAPI"
+"serious","color-contrast","https://fdotsafetyresources.com/become-a-fdot-district-six-partner","","input[data-field-id=""field4""]","1","Elements must meet minimum color contrast ratio thresholds","Adjust text/background color pairs in shared styles so contrast passes across all reusable components.","Fix any of the following:
+  Element has insufficient color contrast of 4.29 (foreground color: #777777, background color: #fafafa, font size: 12.6pt (16.8px), font weight: normal). Expected contrast ratio of 4.5:1","<input type=""text"" placeholder="""" make-read-only=""false"" data-field-id=""field4"" name=""field4[]"" data-min-char="""" data-max-char="""" data-val-type="""" data-regexp="""" data-is-required=""true"" data-allow-spaces="""" class=""validation-lenient"" data-placement=""right"" dat...","https://dequeuniversity.com/rules/axe/4.11/color-contrast?application=axeAPI"
+"serious","color-contrast","https://fdotsafetyresources.com/become-a-fdot-district-six-partner","","input[data-field-id=""field5""]","1","Elements must meet minimum color contrast ratio thresholds","Adjust text/background color pairs in shared styles so contrast passes across all reusable components.","Fix any of the following:
+  Element has insufficient color contrast of 4.29 (foreground color: #777777, background color: #fafafa, font size: 12.6pt (16.8px), font weight: normal). Expected contrast ratio of 4.5:1","<input type=""text"" placeholder="""" make-read-only=""false"" data-field-id=""field5"" name=""field5[]"" data-min-char="""" data-max-char="""" data-val-type="""" data-regexp="""" data-is-required=""true"" data-allow-spaces="""" class=""validation-lenient"" data-placement=""right"" dat...","https://dequeuniversity.com/rules/axe/4.11/color-contrast?application=axeAPI"
+"serious","color-contrast","https://fdotsafetyresources.com/ctst/community-traffic-safety-team-ctst","",".e-loop-item-8267 > .elementor-element-3bb1691.e-con-boxed[data-id=""3bb1691""] > .e-con-inner > .elementor-element-6d32c16.elementor-widget-theme-post-excerpt[data-id=""6d32c16""] > .elementor-widget-container","1","Elements must meet minimum color contrast ratio thresholds","Adjust text/background color pairs in shared styles so contrast passes across all reusable components.","Fix any of the following:
+  Element has insufficient color contrast of 3.22 (foreground color: #7a7a7a, background color: #dfdfdf, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1","<div class=""elementor-widget-container""> 02/20/2026 - 10:00 A.M.</div>","https://dequeuniversity.com/rules/axe/4.11/color-contrast?application=axeAPI"
+"serious","color-contrast","https://fdotsafetyresources.com/ctst/community-traffic-safety-team-ctst","",".e-loop-item-8269 > .elementor-element-3bb1691.e-con-boxed[data-id=""3bb1691""] > .e-con-inner > .elementor-element-6d32c16.elementor-widget-theme-post-excerpt[data-id=""6d32c16""] > .elementor-widget-container","1","Elements must meet minimum color contrast ratio thresholds","Adjust text/background color pairs in shared styles so contrast passes across all reusable components.","Fix any of the following:
+  Element has insufficient color contrast of 3.22 (foreground color: #7a7a7a, background color: #dfdfdf, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1","<div class=""elementor-widget-container""> 2/19/2026 - 10:00 A.M.</div>","https://dequeuniversity.com/rules/axe/4.11/color-contrast?application=axeAPI"
+"serious","color-contrast","https://fdotsafetyresources.com/ctst/community-traffic-safety-team-ctst","",".elementor-element-487eb29 > .elementor-widget-container > .elementToProof:nth-child(3)","1","Elements must meet minimum color contrast ratio thresholds","Adjust text/background color pairs in shared styles so contrast passes across all reusable components.","Fix any of the following:
+  Element has insufficient color contrast of 3.22 (foreground color: #7a7a7a, background color: #dfdfdf, font size: 15.0pt (20px), font weight: normal). Expected contrast ratio of 4.5:1","<div class=""elementToProof"">Community Safety Traffic Specialist</div>","https://dequeuniversity.com/rules/axe/4.11/color-contrast?application=axeAPI"
+"serious","color-contrast","https://fdotsafetyresources.com/ctst/community-traffic-safety-team-ctst","",".elementor-element-487eb29 > .elementor-widget-container > div:nth-child(5)","1","Elements must meet minimum color contrast ratio thresholds","Adjust text/background color pairs in shared styles so contrast passes across all reusable components.","Fix any of the following:
+  Element has insufficient color contrast of 3.22 (foreground color: #7a7a7a, background color: #dfdfdf, font size: 15.0pt (20px), font weight: normal). Expected contrast ratio of 4.5:1","<div>Direct Phone: (305) 956-2224<br>Email: <a href=""mailto:Shieda.Castillo@dot.state.fl.us"" data-original-outline="""" data-original-offset="""" data-original-color="""" style=""text-decoration: underline;"">Shieda.Castillo@dot.state.fl.us</a></div>","https://dequeuniversity.com/rules/axe/4.11/color-contrast?application=axeAPI"
+"serious","color-contrast","https://fdotsafetyresources.com/ctst/community-traffic-safety-team-ctst","",".elementor-element-76e78d6 > .elementor-widget-container > .elementToProof:nth-child(1)","1","Elements must meet minimum color contrast ratio thresholds","Adjust text/background color pairs in shared styles so contrast passes across all reusable components.","Fix any of the following:
+  Element has insufficient color contrast of 3.76 (foreground color: #7a7a7a, background color: #f0f0f0, font size: 13.5pt (18px), font weight: normal). Expected contrast ratio of 4.5:1","<div class=""elementToProof"">The Florida Department of Transportation is well aware that building safe roads does not in itself solve the problem of traffic fatalities and injuries.&nbsp; With this in mind the Community Traffic Safety Program was developed.</di...","https://dequeuniversity.com/rules/axe/4.11/color-contrast?application=axeAPI"
+"serious","color-contrast","https://fdotsafetyresources.com/ctst/community-traffic-safety-team-ctst","",".elementor-element-76e78d6 > .elementor-widget-container > .elementToProof:nth-child(3)","1","Elements must meet minimum color contrast ratio thresholds","Adjust text/background color pairs in shared styles so contrast passes across all reusable components.","Fix any of the following:
+  Element has insufficient color contrast of 3.76 (foreground color: #7a7a7a, background color: #f0f0f0, font size: 13.5pt (18px), font weight: normal). Expected contrast ratio of 4.5:1","<div class=""elementToProof"">","https://dequeuniversity.com/rules/axe/4.11/color-contrast?application=axeAPI"
+"serious","color-contrast","https://fdotsafetyresources.com/ctst/community-traffic-safety-team-ctst","",".elementToProof:nth-child(4)","1","Elements must meet minimum color contrast ratio thresholds","Adjust text/background color pairs in shared styles so contrast passes across all reusable components.","Fix any of the following:
+  Element has insufficient color contrast of 3.22 (foreground color: #7a7a7a, background color: #dfdfdf, font size: 15.0pt (20px), font weight: normal). Expected contrast ratio of 4.5:1","<div class=""elementToProof"">Florida Department of Transportation, District Six</div>","https://dequeuniversity.com/rules/axe/4.11/color-contrast?application=axeAPI"
+"serious","color-contrast","https://fdotsafetyresources.com/ctst/community-traffic-safety-team-ctst","",".elementToProof:nth-child(5)","1","Elements must meet minimum color contrast ratio thresholds","Adjust text/background color pairs in shared styles so contrast passes across all reusable components.","Fix any of the following:
+  Element has insufficient color contrast of 3.76 (foreground color: #7a7a7a, background color: #f0f0f0, font size: 13.5pt (18px), font weight: normal). Expected contrast ratio of 4.5:1","<div class=""elementToProof"">","https://dequeuniversity.com/rules/axe/4.11/color-contrast?application=axeAPI"
+"serious","color-contrast","https://fdotsafetyresources.com/ctst/community-traffic-safety-team-ctst","","b","1","Elements must meet minimum color contrast ratio thresholds","Adjust text/background color pairs in shared styles so contrast passes across all reusable components.","Fix any of the following:
+  Element has insufficient color contrast of 3.22 (foreground color: #7a7a7a, background color: #dfdfdf, font size: 15.0pt (20px), font weight: normal). Expected contrast ratio of 4.5:1","<b>Shieda Castillo<br></b>","https://dequeuniversity.com/rules/axe/4.11/color-contrast?application=axeAPI"
+"serious","color-contrast","https://fdotsafetyresources.com/ctst/community-traffic-safety-team-ctst","","h4","1","Elements must meet minimum color contrast ratio thresholds","Adjust text/background color pairs in shared styles so contrast passes across all reusable components.","Fix any of the following:
+  Element has insufficient color contrast of 3.22 (foreground color: #7a7a7a, background color: #dfdfdf, font size: 15.0pt (20px), font weight: normal). Expected contrast ratio of 4.5:1","<h4>JOIN A CTST TEAM &amp; CONTACT US TODAY&nbsp;<br><br></h4>","https://dequeuniversity.com/rules/axe/4.11/color-contrast?application=axeAPI"
+"serious","color-contrast","https://fdotsafetyresources.com/current-campaigns/operation-s-t-r-i-d-e","",".elementor-button-text","1","Elements must meet minimum color contrast ratio thresholds","Adjust text/background color pairs in shared styles so contrast passes across all reusable components.","Fix any of the following:
+  Element has insufficient color contrast of 3.99 (foreground color: #ffffff, background color: #ff0000, font size: 11.3pt (15px), font weight: normal). Expected contrast ratio of 4.5:1","<span class=""elementor-button-text"">Operation S.T.R.I.D.E.</span>","https://dequeuniversity.com/rules/axe/4.11/color-contrast?application=axeAPI"
+"serious","color-contrast","https://fdotsafetyresources.com/current-campaigns/ride-smart-florida","",".elementor-widget-container > div:nth-child(6)","1","Elements must meet minimum color contrast ratio thresholds","Adjust text/background color pairs in shared styles so contrast passes across all reusable components.","Fix any of the following:
+  Element has insufficient color contrast of 3.22 (foreground color: #7a7a7a, background color: #dfdfdf, font size: 15.0pt (20px), font weight: normal). Expected contrast ratio of 4.5:1","<div>(305) 956-2224<br><a href=""mailto:Shieda.Castillo@dot.state.fl.us"" data-original-outline="""" data-original-offset="""" data-original-color="""" style=""text-decoration: underline;"">Shieda.Castillo@dot.state.fl.us</a></div>","https://dequeuniversity.com/rules/axe/4.11/color-contrast?application=axeAPI"
+"serious","color-contrast","https://fdotsafetyresources.com/current-campaigns/ride-smart-florida","",".elementToProof:nth-child(3) > b","1","Elements must meet minimum color contrast ratio thresholds","Adjust text/background color pairs in shared styles so contrast passes across all reusable components.","Fix any of the following:
+  Element has insufficient color contrast of 3.22 (foreground color: #7a7a7a, background color: #dfdfdf, font size: 15.0pt (20px), font weight: normal). Expected contrast ratio of 4.5:1","<b>Shieda Castillo<br></b>","https://dequeuniversity.com/rules/axe/4.11/color-contrast?application=axeAPI"
+"serious","color-contrast","https://fdotsafetyresources.com/current-campaigns/ride-smart-florida","",".elementToProof:nth-child(4)","1","Elements must meet minimum color contrast ratio thresholds","Adjust text/background color pairs in shared styles so contrast passes across all reusable components.","Fix any of the following:
+  Element has insufficient color contrast of 3.22 (foreground color: #7a7a7a, background color: #dfdfdf, font size: 15.0pt (20px), font weight: normal). Expected contrast ratio of 4.5:1","<div class=""elementToProof"">Community Safety Traffic Specialist</div>","https://dequeuniversity.com/rules/axe/4.11/color-contrast?application=axeAPI"
+"serious","color-contrast","https://fdotsafetyresources.com/current-campaigns/ride-smart-florida","",".elementToProof:nth-child(5)","1","Elements must meet minimum color contrast ratio thresholds","Adjust text/background color pairs in shared styles so contrast passes across all reusable components.","Fix any of the following:
+  Element has insufficient color contrast of 3.22 (foreground color: #7a7a7a, background color: #dfdfdf, font size: 15.0pt (20px), font weight: normal). Expected contrast ratio of 4.5:1","<div class=""elementToProof"">Florida Department of Transportation, District Six</div>","https://dequeuniversity.com/rules/axe/4.11/color-contrast?application=axeAPI"
+"serious","color-contrast","https://fdotsafetyresources.com/drivesafe/drive-safe-campaign","",".elementor-widget-container > div:nth-child(6)","1","Elements must meet minimum color contrast ratio thresholds","Adjust text/background color pairs in shared styles so contrast passes across all reusable components.","Fix any of the following:
+  Element has insufficient color contrast of 3.22 (foreground color: #7a7a7a, background color: #dfdfdf, font size: 15.0pt (20px), font weight: normal). Expected contrast ratio of 4.5:1","<div>(305) 956-2224<br><a href=""mailto:Shieda.Castillo@dot.state.fl.us"" data-original-outline="""" data-original-offset="""" data-original-color="""" style=""text-decoration: underline;"">Shieda.Castillo@dot.state.fl.us</a></div>","https://dequeuniversity.com/rules/axe/4.11/color-contrast?application=axeAPI"
+"serious","color-contrast","https://fdotsafetyresources.com/drivesafe/drive-safe-campaign","",".elementToProof:nth-child(3) > b","1","Elements must meet minimum color contrast ratio thresholds","Adjust text/background color pairs in shared styles so contrast passes across all reusable components.","Fix any of the following:
+  Element has insufficient color contrast of 3.22 (foreground color: #7a7a7a, background color: #dfdfdf, font size: 15.0pt (20px), font weight: normal). Expected contrast ratio of 4.5:1","<b>Shieda Castillo<br></b>","https://dequeuniversity.com/rules/axe/4.11/color-contrast?application=axeAPI"
+"serious","color-contrast","https://fdotsafetyresources.com/drivesafe/drive-safe-campaign","",".elementToProof:nth-child(4)","1","Elements must meet minimum color contrast ratio thresholds","Adjust text/background color pairs in shared styles so contrast passes across all reusable components.","Fix any of the following:
+  Element has insufficient color contrast of 3.22 (foreground color: #7a7a7a, background color: #dfdfdf, font size: 15.0pt (20px), font weight: normal). Expected contrast ratio of 4.5:1","<div class=""elementToProof"">Community Safety Traffic Specialist</div>","https://dequeuniversity.com/rules/axe/4.11/color-contrast?application=axeAPI"
+"serious","color-contrast","https://fdotsafetyresources.com/drivesafe/drive-safe-campaign","",".elementToProof:nth-child(5)","1","Elements must meet minimum color contrast ratio thresholds","Adjust text/background color pairs in shared styles so contrast passes across all reusable components.","Fix any of the following:
+  Element has insufficient color contrast of 3.22 (foreground color: #7a7a7a, background color: #dfdfdf, font size: 15.0pt (20px), font weight: normal). Expected contrast ratio of 4.5:1","<div class=""elementToProof"">Florida Department of Transportation, District Six</div>","https://dequeuniversity.com/rules/axe/4.11/color-contrast?application=axeAPI"
+"serious","color-contrast","https://fdotsafetyresources.com/putitdown/national-distracted-driver-awareness","",".elementor-widget-container > div:nth-child(6)","1","Elements must meet minimum color contrast ratio thresholds","Adjust text/background color pairs in shared styles so contrast passes across all reusable components.","Fix any of the following:
+  Element has insufficient color contrast of 3.22 (foreground color: #7a7a7a, background color: #dfdfdf, font size: 15.0pt (20px), font weight: normal). Expected contrast ratio of 4.5:1","<div>(305) 956-2224<br><a href=""mailto:Shieda.Castillo@dot.state.fl.us"" data-original-outline="""" data-original-offset="""" data-original-color="""" style=""text-decoration: underline;"">Shieda.Castillo@dot.state.fl.us</a></div>","https://dequeuniversity.com/rules/axe/4.11/color-contrast?application=axeAPI"
+"serious","color-contrast","https://fdotsafetyresources.com/putitdown/national-distracted-driver-awareness","",".elementToProof:nth-child(4)","1","Elements must meet minimum color contrast ratio thresholds","Adjust text/background color pairs in shared styles so contrast passes across all reusable components.","Fix any of the following:
+  Element has insufficient color contrast of 3.22 (foreground color: #7a7a7a, background color: #dfdfdf, font size: 15.0pt (20px), font weight: normal). Expected contrast ratio of 4.5:1","<div class=""elementToProof"">Community Safety Traffic Specialist</div>","https://dequeuniversity.com/rules/axe/4.11/color-contrast?application=axeAPI"
+"serious","color-contrast","https://fdotsafetyresources.com/putitdown/national-distracted-driver-awareness","",".elementToProof:nth-child(5)","1","Elements must meet minimum color contrast ratio thresholds","Adjust text/background color pairs in shared styles so contrast passes across all reusable components.","Fix any of the following:
+  Element has insufficient color contrast of 3.22 (foreground color: #7a7a7a, background color: #dfdfdf, font size: 15.0pt (20px), font weight: normal). Expected contrast ratio of 4.5:1","<div class=""elementToProof"">Florida Department of Transportation, District Six</div>","https://dequeuniversity.com/rules/axe/4.11/color-contrast?application=axeAPI"
+"serious","color-contrast","https://fdotsafetyresources.com/putitdown/national-distracted-driver-awareness","","b","1","Elements must meet minimum color contrast ratio thresholds","Adjust text/background color pairs in shared styles so contrast passes across all reusable components.","Fix any of the following:
+  Element has insufficient color contrast of 3.22 (foreground color: #7a7a7a, background color: #dfdfdf, font size: 15.0pt (20px), font weight: normal). Expected contrast ratio of 4.5:1","<b>Shieda Castillo<br></b>","https://dequeuniversity.com/rules/axe/4.11/color-contrast?application=axeAPI"
+"serious","link-name","https://fdotsafetyresources.com/alert-today/alert-today-alive-tomorrow","",".e-gallery-item.elementor-gallery-item.elementor-animated-content:nth-child(6)","1","Links must have discernible text","Ensure link text is descriptive and unique for repeated link components.","Fix all of the following:
+  Element is in tab order and does not have accessible text
+
+Fix any of the following:
+  Element does not have text that is visible to screen readers
+  aria-label attribute does not exist or is empty
+  aria-labelledby attribute does n...","<a class=""e-gallery-item eleme..."" href=""https://fdotsafetyre..."" data-elementor-open-...=""yes"" data-elementor-light...=""6e84baf"" data-elementor-light...=""d1d9d074-40bd-4c6f-b..."" data-e-action-hash=""#elementor-action%3A..."" data-original-outlin...="""" data-ori...","https://dequeuniversity.com/rules/axe/4.11/link-name?application=axeAPI"
+"serious","link-name","https://fdotsafetyresources.com/alert-today/alert-today-alive-tomorrow","",".e-gallery-item.elementor-gallery-item.elementor-animated-content:nth-child(7)","1","Links must have discernible text","Ensure link text is descriptive and unique for repeated link components.","Fix all of the following:
+  Element is in tab order and does not have accessible text
+
+Fix any of the following:
+  Element does not have text that is visible to screen readers
+  aria-label attribute does not exist or is empty
+  aria-labelledby attribute does n...","<a class=""e-gallery-item eleme..."" href=""https://fdotsafetyre..."" data-elementor-open-...=""yes"" data-elementor-light...=""6e84baf"" data-elementor-light...=""53c56b2a-bcd5-4c9b-9..."" data-e-action-hash=""#elementor-action%3A..."" data-original-outlin...="""" data-ori...","https://dequeuniversity.com/rules/axe/4.11/link-name?application=axeAPI"
+"serious","link-name","https://fdotsafetyresources.com/alert-today/alert-today-alive-tomorrow","",".e-gallery-item.elementor-gallery-item.elementor-animated-content:nth-child(8)","1","Links must have discernible text","Ensure link text is descriptive and unique for repeated link components.","Fix all of the following:
+  Element is in tab order and does not have accessible text
+
+Fix any of the following:
+  Element does not have text that is visible to screen readers
+  aria-label attribute does not exist or is empty
+  aria-labelledby attribute does n...","<a class=""e-gallery-item eleme..."" href=""https://fdotsafetyre..."" data-elementor-open-...=""yes"" data-elementor-light...=""6e84baf"" data-elementor-light...=""2e82d07f-bd04-42a8-b..."" data-e-action-hash=""#elementor-action%3A..."" data-original-outlin...="""" data-ori...","https://dequeuniversity.com/rules/axe/4.11/link-name?application=axeAPI"
+"serious","link-name","https://fdotsafetyresources.com/alert-today/alert-today-alive-tomorrow","","a[data-elementor-lightbox-title=""IMG_0239""]","1","Links must have discernible text","Ensure link text is descriptive and unique for repeated link components.","Fix all of the following:
+  Element is in tab order and does not have accessible text
+
+Fix any of the following:
+  Element does not have text that is visible to screen readers
+  aria-label attribute does not exist or is empty
+  aria-labelledby attribute does n...","<a class=""e-gallery-item eleme..."" href=""https://fdotsafetyre..."" data-elementor-open-...=""yes"" data-elementor-light...=""6e84baf"" data-elementor-light...=""IMG_0239"" data-e-action-hash=""#elementor-action%3A..."" data-original-outlin...="""" data-original-offset=""""...","https://dequeuniversity.com/rules/axe/4.11/link-name?application=axeAPI"
+"serious","link-name","https://fdotsafetyresources.com/alert-today/alert-today-alive-tomorrow","","a[data-elementor-lightbox-title=""IMG_0791""]","1","Links must have discernible text","Ensure link text is descriptive and unique for repeated link components.","Fix all of the following:
+  Element is in tab order and does not have accessible text
+
+Fix any of the following:
+  Element does not have text that is visible to screen readers
+  aria-label attribute does not exist or is empty
+  aria-labelledby attribute does n...","<a class=""e-gallery-item eleme..."" href=""https://fdotsafetyre..."" data-elementor-open-...=""yes"" data-elementor-light...=""6e84baf"" data-elementor-light...=""IMG_0791"" data-e-action-hash=""#elementor-action%3A..."" data-original-outlin...="""" data-original-offset=""""...","https://dequeuniversity.com/rules/axe/4.11/link-name?application=axeAPI"
+"serious","link-name","https://fdotsafetyresources.com/alert-today/alert-today-alive-tomorrow","","a[data-elementor-lightbox-title=""IMG_0795""]","1","Links must have discernible text","Ensure link text is descriptive and unique for repeated link components.","Fix all of the following:
+  Element is in tab order and does not have accessible text
+
+Fix any of the following:
+  Element does not have text that is visible to screen readers
+  aria-label attribute does not exist or is empty
+  aria-labelledby attribute does n...","<a class=""e-gallery-item eleme..."" href=""https://fdotsafetyre..."" data-elementor-open-...=""yes"" data-elementor-light...=""6e84baf"" data-elementor-light...=""IMG_0795"" data-e-action-hash=""#elementor-action%3A..."" data-original-outlin...="""" data-original-offset=""""...","https://dequeuniversity.com/rules/axe/4.11/link-name?application=axeAPI"
+"serious","link-name","https://fdotsafetyresources.com/alert-today/alert-today-alive-tomorrow","","a[data-elementor-lightbox-title=""IMG_0797""]","1","Links must have discernible text","Ensure link text is descriptive and unique for repeated link components.","Fix all of the following:
+  Element is in tab order and does not have accessible text
+
+Fix any of the following:
+  Element does not have text that is visible to screen readers
+  aria-label attribute does not exist or is empty
+  aria-labelledby attribute does n...","<a class=""e-gallery-item eleme..."" href=""https://fdotsafetyre..."" data-elementor-open-...=""yes"" data-elementor-light...=""6e84baf"" data-elementor-light...=""IMG_0797"" data-e-action-hash=""#elementor-action%3A..."" data-original-outlin...="""" data-original-offset=""""...","https://dequeuniversity.com/rules/axe/4.11/link-name?application=axeAPI"
+"serious","link-name","https://fdotsafetyresources.com/alert-today/alert-today-alive-tomorrow","","a[data-elementor-lightbox-title=""IMG_0799""]","1","Links must have discernible text","Ensure link text is descriptive and unique for repeated link components.","Fix all of the following:
+  Element is in tab order and does not have accessible text
+
+Fix any of the following:
+  Element does not have text that is visible to screen readers
+  aria-label attribute does not exist or is empty
+  aria-labelledby attribute does n...","<a class=""e-gallery-item eleme..."" href=""https://fdotsafetyre..."" data-elementor-open-...=""yes"" data-elementor-light...=""6e84baf"" data-elementor-light...=""IMG_0799"" data-e-action-hash=""#elementor-action%3A..."" data-original-outlin...="""" data-original-offset=""""...","https://dequeuniversity.com/rules/axe/4.11/link-name?application=axeAPI"
+"serious","link-name","https://fdotsafetyresources.com/alert-today/alert-today-alive-tomorrow","","a[data-elementor-lightbox-title=""IMG_0800""]","1","Links must have discernible text","Ensure link text is descriptive and unique for repeated link components.","Fix all of the following:
+  Element is in tab order and does not have accessible text
+
+Fix any of the following:
+  Element does not have text that is visible to screen readers
+  aria-label attribute does not exist or is empty
+  aria-labelledby attribute does n...","<a class=""e-gallery-item eleme..."" href=""https://fdotsafetyre..."" data-elementor-open-...=""yes"" data-elementor-light...=""6e84baf"" data-elementor-light...=""IMG_0800"" data-e-action-hash=""#elementor-action%3A..."" data-original-outlin...="""" data-original-offset=""""...","https://dequeuniversity.com/rules/axe/4.11/link-name?application=axeAPI"
+"serious","link-name","https://fdotsafetyresources.com/alert-today/alert-today-alive-tomorrow","","a[data-elementor-lightbox-title=""IMG_0803""]","1","Links must have discernible text","Ensure link text is descriptive and unique for repeated link components.","Fix all of the following:
+  Element is in tab order and does not have accessible text
+
+Fix any of the following:
+  Element does not have text that is visible to screen readers
+  aria-label attribute does not exist or is empty
+  aria-labelledby attribute does n...","<a class=""e-gallery-item eleme..."" href=""https://fdotsafetyre..."" data-elementor-open-...=""yes"" data-elementor-light...=""6e84baf"" data-elementor-light...=""IMG_0803"" data-e-action-hash=""#elementor-action%3A..."" data-original-outlin...="""" data-original-offset=""""...","https://dequeuniversity.com/rules/axe/4.11/link-name?application=axeAPI"
+"serious","link-name","https://fdotsafetyresources.com/alert-today/alert-today-alive-tomorrow","","a[data-elementor-lightbox-title=""IMG_0804""]","1","Links must have discernible text","Ensure link text is descriptive and unique for repeated link components.","Fix all of the following:
+  Element is in tab order and does not have accessible text
+
+Fix any of the following:
+  Element does not have text that is visible to screen readers
+  aria-label attribute does not exist or is empty
+  aria-labelledby attribute does n...","<a class=""e-gallery-item eleme..."" href=""https://fdotsafetyre..."" data-elementor-open-...=""yes"" data-elementor-light...=""6e84baf"" data-elementor-light...=""IMG_0804"" data-e-action-hash=""#elementor-action%3A..."" data-original-outlin...="""" data-original-offset=""""...","https://dequeuniversity.com/rules/axe/4.11/link-name?application=axeAPI"
+"serious","link-name","https://fdotsafetyresources.com/alert-today/alert-today-alive-tomorrow","","a[data-elementor-lightbox-title=""IMG_0806""]","1","Links must have discernible text","Ensure link text is descriptive and unique for repeated link components.","Fix all of the following:
+  Element is in tab order and does not have accessible text
+
+Fix any of the following:
+  Element does not have text that is visible to screen readers
+  aria-label attribute does not exist or is empty
+  aria-labelledby attribute does n...","<a class=""e-gallery-item eleme..."" href=""https://fdotsafetyre..."" data-elementor-open-...=""yes"" data-elementor-light...=""6e84baf"" data-elementor-light...=""IMG_0806"" data-e-action-hash=""#elementor-action%3A..."" data-original-outlin...="""" data-original-offset=""""...","https://dequeuniversity.com/rules/axe/4.11/link-name?application=axeAPI"
+"serious","link-name","https://fdotsafetyresources.com/alert-today/alert-today-alive-tomorrow","","a[data-elementor-lightbox-title=""IMG_0807""]","1","Links must have discernible text","Ensure link text is descriptive and unique for repeated link components.","Fix all of the following:
+  Element is in tab order and does not have accessible text
+
+Fix any of the following:
+  Element does not have text that is visible to screen readers
+  aria-label attribute does not exist or is empty
+  aria-labelledby attribute does n...","<a class=""e-gallery-item eleme..."" href=""https://fdotsafetyre..."" data-elementor-open-...=""yes"" data-elementor-light...=""6e84baf"" data-elementor-light...=""IMG_0807"" data-e-action-hash=""#elementor-action%3A..."" data-original-outlin...="""" data-original-offset=""""...","https://dequeuniversity.com/rules/axe/4.11/link-name?application=axeAPI"
+"serious","link-name","https://fdotsafetyresources.com/alert-today/alert-today-alive-tomorrow","","a[data-elementor-lightbox-title=""IMG_0808""]","1","Links must have discernible text","Ensure link text is descriptive and unique for repeated link components.","Fix all of the following:
+  Element is in tab order and does not have accessible text
+
+Fix any of the following:
+  Element does not have text that is visible to screen readers
+  aria-label attribute does not exist or is empty
+  aria-labelledby attribute does n...","<a class=""e-gallery-item eleme..."" href=""https://fdotsafetyre..."" data-elementor-open-...=""yes"" data-elementor-light...=""6e84baf"" data-elementor-light...=""IMG_0808"" data-e-action-hash=""#elementor-action%3A..."" data-original-outlin...="""" data-original-offset=""""...","https://dequeuniversity.com/rules/axe/4.11/link-name?application=axeAPI"
+"serious","link-name","https://fdotsafetyresources.com/alert-today/alert-today-alive-tomorrow","","a[data-elementor-lightbox-title=""IMG_0809""]","1","Links must have discernible text","Ensure link text is descriptive and unique for repeated link components.","Fix all of the following:
+  Element is in tab order and does not have accessible text
+
+Fix any of the following:
+  Element does not have text that is visible to screen readers
+  aria-label attribute does not exist or is empty
+  aria-labelledby attribute does n...","<a class=""e-gallery-item eleme..."" href=""https://fdotsafetyre..."" data-elementor-open-...=""yes"" data-elementor-light...=""6e84baf"" data-elementor-light...=""IMG_0809"" data-e-action-hash=""#elementor-action%3A..."" data-original-outlin...="""" data-original-offset=""""...","https://dequeuniversity.com/rules/axe/4.11/link-name?application=axeAPI"
+"serious","link-name","https://fdotsafetyresources.com/alert-today/alert-today-alive-tomorrow","","a[data-elementor-lightbox-title=""IMG_0810""]","1","Links must have discernible text","Ensure link text is descriptive and unique for repeated link components.","Fix all of the following:
+  Element is in tab order and does not have accessible text
+
+Fix any of the following:
+  Element does not have text that is visible to screen readers
+  aria-label attribute does not exist or is empty
+  aria-labelledby attribute does n...","<a class=""e-gallery-item eleme..."" href=""https://fdotsafetyre..."" data-elementor-open-...=""yes"" data-elementor-light...=""6e84baf"" data-elementor-light...=""IMG_0810"" data-e-action-hash=""#elementor-action%3A..."" data-original-outlin...="""" data-original-offset=""""...","https://dequeuniversity.com/rules/axe/4.11/link-name?application=axeAPI"
+"serious","link-name","https://fdotsafetyresources.com/alert-today/alert-today-alive-tomorrow","","a[data-elementor-lightbox-title=""IMG_0852""]","1","Links must have discernible text","Ensure link text is descriptive and unique for repeated link components.","Fix all of the following:
+  Element is in tab order and does not have accessible text
+
+Fix any of the following:
+  Element does not have text that is visible to screen readers
+  aria-label attribute does not exist or is empty
+  aria-labelledby attribute does n...","<a class=""e-gallery-item eleme..."" href=""https://fdotsafetyre..."" data-elementor-open-...=""yes"" data-elementor-light...=""6e84baf"" data-elementor-light...=""IMG_0852"" data-e-action-hash=""#elementor-action%3A..."" data-original-outlin...="""" data-original-offset=""""...","https://dequeuniversity.com/rules/axe/4.11/link-name?application=axeAPI"
+"serious","link-name","https://fdotsafetyresources.com/alert-today/alert-today-alive-tomorrow","","a[data-elementor-lightbox-title=""IMG_0853""]","1","Links must have discernible text","Ensure link text is descriptive and unique for repeated link components.","Fix all of the following:
+  Element is in tab order and does not have accessible text
+
+Fix any of the following:
+  Element does not have text that is visible to screen readers
+  aria-label attribute does not exist or is empty
+  aria-labelledby attribute does n...","<a class=""e-gallery-item eleme..."" href=""https://fdotsafetyre..."" data-elementor-open-...=""yes"" data-elementor-light...=""6e84baf"" data-elementor-light...=""IMG_0853"" data-e-action-hash=""#elementor-action%3A..."" data-original-outlin...="""" data-original-offset=""""...","https://dequeuniversity.com/rules/axe/4.11/link-name?application=axeAPI"
+"serious","link-name","https://fdotsafetyresources.com/alert-today/alert-today-alive-tomorrow","","a[data-elementor-lightbox-title=""IMG_0855""]","1","Links must have discernible text","Ensure link text is descriptive and unique for repeated link components.","Fix all of the following:
+  Element is in tab order and does not have accessible text
+
+Fix any of the following:
+  Element does not have text that is visible to screen readers
+  aria-label attribute does not exist or is empty
+  aria-labelledby attribute does n...","<a class=""e-gallery-item eleme..."" href=""https://fdotsafetyre..."" data-elementor-open-...=""yes"" data-elementor-light...=""6e84baf"" data-elementor-light...=""IMG_0855"" data-e-action-hash=""#elementor-action%3A..."" data-original-outlin...="""" data-original-offset=""""...","https://dequeuniversity.com/rules/axe/4.11/link-name?application=axeAPI"
+"serious","link-name","https://fdotsafetyresources.com/alert-today/alert-today-alive-tomorrow","","a[data-elementor-lightbox-title=""IMG_0857""]","1","Links must have discernible text","Ensure link text is descriptive and unique for repeated link components.","Fix all of the following:
+  Element is in tab order and does not have accessible text
+
+Fix any of the following:
+  Element does not have text that is visible to screen readers
+  aria-label attribute does not exist or is empty
+  aria-labelledby attribute does n...","<a class=""e-gallery-item eleme..."" href=""https://fdotsafetyre..."" data-elementor-open-...=""yes"" data-elementor-light...=""6e84baf"" data-elementor-light...=""IMG_0857"" data-e-action-hash=""#elementor-action%3A..."" data-original-outlin...="""" data-original-offset=""""...","https://dequeuniversity.com/rules/axe/4.11/link-name?application=axeAPI"
+"serious","link-name","https://fdotsafetyresources.com/alert-today/alert-today-alive-tomorrow","","a[data-elementor-lightbox-title=""IMG_0858""]","1","Links must have discernible text","Ensure link text is descriptive and unique for repeated link components.","Fix all of the following:
+  Element is in tab order and does not have accessible text
+
+Fix any of the following:
+  Element does not have text that is visible to screen readers
+  aria-label attribute does not exist or is empty
+  aria-labelledby attribute does n...","<a class=""e-gallery-item eleme..."" href=""https://fdotsafetyre..."" data-elementor-open-...=""yes"" data-elementor-light...=""6e84baf"" data-elementor-light...=""IMG_0858"" data-e-action-hash=""#elementor-action%3A..."" data-original-outlin...="""" data-original-offset=""""...","https://dequeuniversity.com/rules/axe/4.11/link-name?application=axeAPI"
+"serious","link-name","https://fdotsafetyresources.com/alert-today/alert-today-alive-tomorrow","","a[data-elementor-lightbox-title=""IMG_0861""]","1","Links must have discernible text","Ensure link text is descriptive and unique for repeated link components.","Fix all of the following:
+  Element is in tab order and does not have accessible text
+
+Fix any of the following:
+  Element does not have text that is visible to screen readers
+  aria-label attribute does not exist or is empty
+  aria-labelledby attribute does n...","<a class=""e-gallery-item eleme..."" href=""https://fdotsafetyre..."" data-elementor-open-...=""yes"" data-elementor-light...=""6e84baf"" data-elementor-light...=""IMG_0861"" data-e-action-hash=""#elementor-action%3A..."" data-original-outlin...="""" data-original-offset=""""...","https://dequeuniversity.com/rules/axe/4.11/link-name?application=axeAPI"
+"serious","link-name","https://fdotsafetyresources.com/alert-today/alert-today-alive-tomorrow","","a[data-elementor-lightbox-title=""IMG_0862""]","1","Links must have discernible text","Ensure link text is descriptive and unique for repeated link components.","Fix all of the following:
+  Element is in tab order and does not have accessible text
+
+Fix any of the following:
+  Element does not have text that is visible to screen readers
+  aria-label attribute does not exist or is empty
+  aria-labelledby attribute does n...","<a class=""e-gallery-item eleme..."" href=""https://fdotsafetyre..."" data-elementor-open-...=""yes"" data-elementor-light...=""6e84baf"" data-elementor-light...=""IMG_0862"" data-e-action-hash=""#elementor-action%3A..."" data-original-outlin...="""" data-original-offset=""""...","https://dequeuniversity.com/rules/axe/4.11/link-name?application=axeAPI"
+"serious","link-name","https://fdotsafetyresources.com/alert-today/alert-today-alive-tomorrow","","a[data-elementor-lightbox-title=""IMG_0872""]","1","Links must have discernible text","Ensure link text is descriptive and unique for repeated link components.","Fix all of the following:
+  Element is in tab order and does not have accessible text
+
+Fix any of the following:
+  Element does not have text that is visible to screen readers
+  aria-label attribute does not exist or is empty
+  aria-labelledby attribute does n...","<a class=""e-gallery-item eleme..."" href=""https://fdotsafetyre..."" data-elementor-open-...=""yes"" data-elementor-light...=""6e84baf"" data-elementor-light...=""IMG_0872"" data-e-action-hash=""#elementor-action%3A..."" data-original-outlin...="""" data-original-offset=""""...","https://dequeuniversity.com/rules/axe/4.11/link-name?application=axeAPI"
+"serious","link-name","https://fdotsafetyresources.com/alert-today/alert-today-alive-tomorrow","","a[data-elementor-lightbox-title=""IMG_5371""]","1","Links must have discernible text","Ensure link text is descriptive and unique for repeated link components.","Fix all of the following:
+  Element is in tab order and does not have accessible text
+
+Fix any of the following:
+  Element does not have text that is visible to screen readers
+  aria-label attribute does not exist or is empty
+  aria-labelledby attribute does n...","<a class=""e-gallery-item eleme..."" href=""https://fdotsafetyre..."" data-elementor-open-...=""yes"" data-elementor-light...=""6e84baf"" data-elementor-light...=""IMG_5371"" data-e-action-hash=""#elementor-action%3A..."" data-original-outlin...="""" data-original-offset=""""...","https://dequeuniversity.com/rules/axe/4.11/link-name?application=axeAPI"
+"serious","link-name","https://fdotsafetyresources.com/alert-today/alert-today-alive-tomorrow","","a[data-elementor-lightbox-title=""IMG_5376""]","1","Links must have discernible text","Ensure link text is descriptive and unique for repeated link components.","Fix all of the following:
+  Element is in tab order and does not have accessible text
+
+Fix any of the following:
+  Element does not have text that is visible to screen readers
+  aria-label attribute does not exist or is empty
+  aria-labelledby attribute does n...","<a class=""e-gallery-item eleme..."" href=""https://fdotsafetyre..."" data-elementor-open-...=""yes"" data-elementor-light...=""6e84baf"" data-elementor-light...=""IMG_5376"" data-e-action-hash=""#elementor-action%3A..."" data-original-outlin...="""" data-original-offset=""""...","https://dequeuniversity.com/rules/axe/4.11/link-name?application=axeAPI"
+"serious","link-name","https://fdotsafetyresources.com/alert-today/alert-today-alive-tomorrow","","a[data-elementor-lightbox-title=""IMG_5379""]","1","Links must have discernible text","Ensure link text is descriptive and unique for repeated link components.","Fix all of the following:
+  Element is in tab order and does not have accessible text
+
+Fix any of the following:
+  Element does not have text that is visible to screen readers
+  aria-label attribute does not exist or is empty
+  aria-labelledby attribute does n...","<a class=""e-gallery-item eleme..."" href=""https://fdotsafetyre..."" data-elementor-open-...=""yes"" data-elementor-light...=""6e84baf"" data-elementor-light...=""IMG_5379"" data-e-action-hash=""#elementor-action%3A..."" data-original-outlin...="""" data-original-offset=""""...","https://dequeuniversity.com/rules/axe/4.11/link-name?application=axeAPI"
+"serious","link-name","https://fdotsafetyresources.com/alert-today/alert-today-alive-tomorrow","","a[data-elementor-lightbox-title=""IMG_5390""]","1","Links must have discernible text","Ensure link text is descriptive and unique for repeated link components.","Fix all of the following:
+  Element is in tab order and does not have accessible text
+
+Fix any of the following:
+  Element does not have text that is visible to screen readers
+  aria-label attribute does not exist or is empty
+  aria-labelledby attribute does n...","<a class=""e-gallery-item eleme..."" href=""https://fdotsafetyre..."" data-elementor-open-...=""yes"" data-elementor-light...=""6e84baf"" data-elementor-light...=""IMG_5390"" data-e-action-hash=""#elementor-action%3A..."" data-original-outlin...="""" data-original-offset=""""...","https://dequeuniversity.com/rules/axe/4.11/link-name?application=axeAPI"
+"serious","link-name","https://fdotsafetyresources.com/current-campaigns/ride-smart-florida","","a[data-elementor-lightbox-title=""IMG_0622""]","1","Links must have discernible text","Ensure link text is descriptive and unique for repeated link components.","Fix all of the following:
+  Element is in tab order and does not have accessible text
+
+Fix any of the following:
+  Element does not have text that is visible to screen readers
+  aria-label attribute does not exist or is empty
+  aria-labelledby attribute does n...","<a class=""e-gallery-item eleme..."" href=""https://fdotsafetyre..."" data-elementor-open-...=""yes"" data-elementor-light...=""175dda6"" data-elementor-light...=""IMG_0622"" data-e-action-hash=""#elementor-action%3A..."" data-original-outlin...="""" data-original-offset=""""...","https://dequeuniversity.com/rules/axe/4.11/link-name?application=axeAPI"
+"serious","link-name","https://fdotsafetyresources.com/current-campaigns/ride-smart-florida","","a[data-elementor-lightbox-title=""IMG_0659""]","1","Links must have discernible text","Ensure link text is descriptive and unique for repeated link components.","Fix all of the following:
+  Element is in tab order and does not have accessible text
+
+Fix any of the following:
+  Element does not have text that is visible to screen readers
+  aria-label attribute does not exist or is empty
+  aria-labelledby attribute does n...","<a class=""e-gallery-item eleme..."" href=""https://fdotsafetyre..."" data-elementor-open-...=""yes"" data-elementor-light...=""175dda6"" data-elementor-light...=""IMG_0659"" data-e-action-hash=""#elementor-action%3A..."" data-original-outlin...="""" data-original-offset=""""...","https://dequeuniversity.com/rules/axe/4.11/link-name?application=axeAPI"
+"serious","link-name","https://fdotsafetyresources.com/current-campaigns/ride-smart-florida","","a[data-elementor-lightbox-title=""IMG_0672""]","1","Links must have discernible text","Ensure link text is descriptive and unique for repeated link components.","Fix all of the following:
+  Element is in tab order and does not have accessible text
+
+Fix any of the following:
+  Element does not have text that is visible to screen readers
+  aria-label attribute does not exist or is empty
+  aria-labelledby attribute does n...","<a class=""e-gallery-item eleme..."" href=""https://fdotsafetyre..."" data-elementor-open-...=""yes"" data-elementor-light...=""175dda6"" data-elementor-light...=""IMG_0672"" data-e-action-hash=""#elementor-action%3A..."" data-original-outlin...="""" data-original-offset=""""...","https://dequeuniversity.com/rules/axe/4.11/link-name?application=axeAPI"
+"serious","link-name","https://fdotsafetyresources.com/current-campaigns/ride-smart-florida","","a[data-elementor-lightbox-title=""IMG_0692""]","1","Links must have discernible text","Ensure link text is descriptive and unique for repeated link components.","Fix all of the following:
+  Element is in tab order and does not have accessible text
+
+Fix any of the following:
+  Element does not have text that is visible to screen readers
+  aria-label attribute does not exist or is empty
+  aria-labelledby attribute does n...","<a class=""e-gallery-item eleme..."" href=""https://fdotsafetyre..."" data-elementor-open-...=""yes"" data-elementor-light...=""175dda6"" data-elementor-light...=""IMG_0692"" data-e-action-hash=""#elementor-action%3A..."" data-original-outlin...="""" data-original-offset=""""...","https://dequeuniversity.com/rules/axe/4.11/link-name?application=axeAPI"
+"serious","link-name","https://fdotsafetyresources.com/current-campaigns/ride-smart-florida","","a[data-elementor-lightbox-title=""IMG_0693""]","1","Links must have discernible text","Ensure link text is descriptive and unique for repeated link components.","Fix all of the following:
+  Element is in tab order and does not have accessible text
+
+Fix any of the following:
+  Element does not have text that is visible to screen readers
+  aria-label attribute does not exist or is empty
+  aria-labelledby attribute does n...","<a class=""e-gallery-item eleme..."" href=""https://fdotsafetyre..."" data-elementor-open-...=""yes"" data-elementor-light...=""175dda6"" data-elementor-light...=""IMG_0693"" data-e-action-hash=""#elementor-action%3A..."" data-original-outlin...="""" data-original-offset=""""...","https://dequeuniversity.com/rules/axe/4.11/link-name?application=axeAPI"
+"serious","link-name","https://fdotsafetyresources.com/current-campaigns/ride-smart-florida","","a[data-elementor-lightbox-title=""IMG_8960""]","1","Links must have discernible text","Ensure link text is descriptive and unique for repeated link components.","Fix all of the following:
+  Element is in tab order and does not have accessible text
+
+Fix any of the following:
+  Element does not have text that is visible to screen readers
+  aria-label attribute does not exist or is empty
+  aria-labelledby attribute does n...","<a class=""e-gallery-item eleme..."" href=""https://fdotsafetyre..."" data-elementor-open-...=""yes"" data-elementor-light...=""175dda6"" data-elementor-light...=""IMG_8960"" data-e-action-hash=""#elementor-action%3A..."" data-original-outlin...="""" data-original-offset=""""...","https://dequeuniversity.com/rules/axe/4.11/link-name?application=axeAPI"
+"serious","link-name","https://fdotsafetyresources.com/drivesafe/drive-safe-campaign","",".e-gallery-item.elementor-gallery-item.elementor-animated-content:nth-child(1)","1","Links must have discernible text","Ensure link text is descriptive and unique for repeated link components.","Fix all of the following:
+  Element is in tab order and does not have accessible text
+
+Fix any of the following:
+  Element does not have text that is visible to screen readers
+  aria-label attribute does not exist or is empty
+  aria-labelledby attribute does n...","<a class=""e-gallery-item eleme..."" href=""https://fdotsafetyre..."" data-elementor-open-...=""yes"" data-elementor-light...=""2246f1c"" data-elementor-light...=""ATAT Miami Dade Coll..."" data-e-action-hash=""#elementor-action%3A..."" data-original-outlin...="""" data-ori...","https://dequeuniversity.com/rules/axe/4.11/link-name?application=axeAPI"
+"serious","link-name","https://fdotsafetyresources.com/drivesafe/drive-safe-campaign","",".e-gallery-item.elementor-gallery-item.elementor-animated-content:nth-child(2)","1","Links must have discernible text","Ensure link text is descriptive and unique for repeated link components.","Fix all of the following:
+  Element is in tab order and does not have accessible text
+
+Fix any of the following:
+  Element does not have text that is visible to screen readers
+  aria-label attribute does not exist or is empty
+  aria-labelledby attribute does n...","<a class=""e-gallery-item eleme..."" href=""https://fdotsafetyre..."" data-elementor-open-...=""yes"" data-elementor-light...=""2246f1c"" data-elementor-light...=""ATAT Miami Dade N Ca..."" data-e-action-hash=""#elementor-action%3A..."" data-original-outlin...="""" data-ori...","https://dequeuniversity.com/rules/axe/4.11/link-name?application=axeAPI"
+"serious","link-name","https://fdotsafetyresources.com/putitdown/national-distracted-driver-awareness","","a[data-elementor-lightbox-title=""2025-02-15_094520866""]","1","Links must have discernible text","Ensure link text is descriptive and unique for repeated link components.","Fix all of the following:
+  Element is in tab order and does not have accessible text
+
+Fix any of the following:
+  Element does not have text that is visible to screen readers
+  aria-label attribute does not exist or is empty
+  aria-labelledby attribute does n...","<a class=""e-gallery-item eleme..."" href=""https://fdotsafetyre..."" data-elementor-open-...=""yes"" data-elementor-light...=""b10bf5e"" data-elementor-light...=""2025-02-15_094520866"" data-e-action-hash=""#elementor-action%3A..."" data-original-outlin...="""" data-origin...","https://dequeuniversity.com/rules/axe/4.11/link-name?application=axeAPI"
+"serious","link-name","https://fdotsafetyresources.com/putitdown/national-distracted-driver-awareness","","a[data-elementor-lightbox-title=""2025-02-15_102225113""]","1","Links must have discernible text","Ensure link text is descriptive and unique for repeated link components.","Fix all of the following:
+  Element is in tab order and does not have accessible text
+
+Fix any of the following:
+  Element does not have text that is visible to screen readers
+  aria-label attribute does not exist or is empty
+  aria-labelledby attribute does n...","<a class=""e-gallery-item eleme..."" href=""https://fdotsafetyre..."" data-elementor-open-...=""yes"" data-elementor-light...=""b10bf5e"" data-elementor-light...=""2025-02-15_102225113"" data-e-action-hash=""#elementor-action%3A..."" data-original-outlin...="""" data-origin...","https://dequeuniversity.com/rules/axe/4.11/link-name?application=axeAPI"
+"serious","link-name","https://fdotsafetyresources.com/putitdown/national-distracted-driver-awareness","","a[data-elementor-lightbox-title=""2025-02-15_104939365""]","1","Links must have discernible text","Ensure link text is descriptive and unique for repeated link components.","Fix all of the following:
+  Element is in tab order and does not have accessible text
+
+Fix any of the following:
+  Element does not have text that is visible to screen readers
+  aria-label attribute does not exist or is empty
+  aria-labelledby attribute does n...","<a class=""e-gallery-item eleme..."" href=""https://fdotsafetyre..."" data-elementor-open-...=""yes"" data-elementor-light...=""b10bf5e"" data-elementor-light...=""2025-02-15_104939365"" data-e-action-hash=""#elementor-action%3A..."" data-original-outlin...="""" data-origin...","https://dequeuniversity.com/rules/axe/4.11/link-name?application=axeAPI"
+"serious","link-name","https://fdotsafetyresources.com/putitdown/national-distracted-driver-awareness","","a[data-elementor-lightbox-title=""2025-02-15_112529311""]","1","Links must have discernible text","Ensure link text is descriptive and unique for repeated link components.","Fix all of the following:
+  Element is in tab order and does not have accessible text
+
+Fix any of the following:
+  Element does not have text that is visible to screen readers
+  aria-label attribute does not exist or is empty
+  aria-labelledby attribute does n...","<a class=""e-gallery-item eleme..."" href=""https://fdotsafetyre..."" data-elementor-open-...=""yes"" data-elementor-light...=""b10bf5e"" data-elementor-light...=""2025-02-15_112529311"" data-e-action-hash=""#elementor-action%3A..."" data-original-outlin...="""" data-origin...","https://dequeuniversity.com/rules/axe/4.11/link-name?application=axeAPI"
+"serious","role-img-alt","https://fdotsafetyresources.com/","",".swiper-slide-bg","1","[role=""img""] elements must have alternative text","Add meaningful alternative text for informative images and remove redundant alt text on decorative images.","Fix any of the following:
+  aria-label attribute does not exist or is empty
+  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty
+  Element has no title attribute","<div class=""swiper-slide-bg elementor-ken-burns--active"" role=""img"" aria-label=""""></div>","https://dequeuniversity.com/rules/axe/4.11/role-img-alt?application=axeAPI"
+"serious","role-img-alt","https://fdotsafetyresources.com/alert-today/alert-today-alive-tomorrow","",".e-gallery-item.elementor-gallery-item.elementor-animated-content:nth-child(6) > div[data-height=""225""][data-width=""300""][aria-label=""""]","1","[role=""img""] elements must have alternative text","Add meaningful alternative text for informative images and remove redundant alt text on decorative images.","Fix any of the following:
+  aria-label attribute does not exist or is empty
+  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty
+  Element has no title attribute","<div class=""e-gallery-image elementor-gallery-item__image"" data-thumbnail=""https://fdotsafetyresources.com/wp-content/uploads/2024/04/d1d9d074-40bd-4c6f-b8b3-eb4b805ed9cf-300x225.jpg"" data-width=""300"" data-height=""225"" aria-label="""" role=""img""></div>","https://dequeuniversity.com/rules/axe/4.11/role-img-alt?application=axeAPI"
+"serious","role-img-alt","https://fdotsafetyresources.com/alert-today/alert-today-alive-tomorrow","",".e-gallery-item.elementor-gallery-item.elementor-animated-content:nth-child(7) > div[data-height=""225""][data-width=""300""][aria-label=""""]","1","[role=""img""] elements must have alternative text","Add meaningful alternative text for informative images and remove redundant alt text on decorative images.","Fix any of the following:
+  aria-label attribute does not exist or is empty
+  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty
+  Element has no title attribute","<div class=""e-gallery-image elementor-gallery-item__image"" data-thumbnail=""https://fdotsafetyresources.com/wp-content/uploads/2024/04/53c56b2a-bcd5-4c9b-9eb1-042477112367-300x225.jpg"" data-width=""300"" data-height=""225"" aria-label="""" role=""img""></div>","https://dequeuniversity.com/rules/axe/4.11/role-img-alt?application=axeAPI"
+"serious","role-img-alt","https://fdotsafetyresources.com/alert-today/alert-today-alive-tomorrow","",".e-gallery-item.elementor-gallery-item.elementor-animated-content:nth-child(8) > div[data-height=""225""][data-width=""300""][aria-label=""""]","1","[role=""img""] elements must have alternative text","Add meaningful alternative text for informative images and remove redundant alt text on decorative images.","Fix any of the following:
+  aria-label attribute does not exist or is empty
+  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty
+  Element has no title attribute","<div class=""e-gallery-image elementor-gallery-item__image"" data-thumbnail=""https://fdotsafetyresources.com/wp-content/uploads/2024/04/2e82d07f-bd04-42a8-b8a5-12a7d257c1fb-300x225.jpg"" data-width=""300"" data-height=""225"" aria-label="""" role=""img""></div>","https://dequeuniversity.com/rules/axe/4.11/role-img-alt?application=axeAPI"
+"serious","role-img-alt","https://fdotsafetyresources.com/alert-today/alert-today-alive-tomorrow","","a[data-elementor-lightbox-title=""IMG_0239""] > div[data-height=""225""][data-width=""300""][aria-label=""""]","1","[role=""img""] elements must have alternative text","Add meaningful alternative text for informative images and remove redundant alt text on decorative images.","Fix any of the following:
+  aria-label attribute does not exist or is empty
+  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty
+  Element has no title attribute","<div class=""e-gallery-image elementor-gallery-item__image"" data-thumbnail=""https://fdotsafetyresources.com/wp-content/uploads/2025/08/IMG_0239-300x225.jpeg"" data-width=""300"" data-height=""225"" aria-label="""" role=""img""></div>","https://dequeuniversity.com/rules/axe/4.11/role-img-alt?application=axeAPI"
+"serious","role-img-alt","https://fdotsafetyresources.com/alert-today/alert-today-alive-tomorrow","","a[data-elementor-lightbox-title=""IMG_0791""] > div[data-height=""225""][data-width=""300""][aria-label=""""]","1","[role=""img""] elements must have alternative text","Add meaningful alternative text for informative images and remove redundant alt text on decorative images.","Fix any of the following:
+  aria-label attribute does not exist or is empty
+  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty
+  Element has no title attribute","<div class=""e-gallery-image elementor-gallery-item__image"" data-thumbnail=""https://fdotsafetyresources.com/wp-content/uploads/2025/07/IMG_0791-300x225.jpeg"" data-width=""300"" data-height=""225"" aria-label="""" role=""img""></div>","https://dequeuniversity.com/rules/axe/4.11/role-img-alt?application=axeAPI"
+"serious","role-img-alt","https://fdotsafetyresources.com/alert-today/alert-today-alive-tomorrow","","a[data-elementor-lightbox-title=""IMG_0795""] > div[data-width=""225""][data-height=""300""][aria-label=""""]","1","[role=""img""] elements must have alternative text","Add meaningful alternative text for informative images and remove redundant alt text on decorative images.","Fix any of the following:
+  aria-label attribute does not exist or is empty
+  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty
+  Element has no title attribute","<div class=""e-gallery-image elementor-gallery-item__image"" data-thumbnail=""https://fdotsafetyresources.com/wp-content/uploads/2025/07/IMG_0795-225x300.jpeg"" data-width=""225"" data-height=""300"" aria-label="""" role=""img""></div>","https://dequeuniversity.com/rules/axe/4.11/role-img-alt?application=axeAPI"
+"serious","role-img-alt","https://fdotsafetyresources.com/alert-today/alert-today-alive-tomorrow","","a[data-elementor-lightbox-title=""IMG_0797""] > div[data-width=""225""][data-height=""300""][aria-label=""""]","1","[role=""img""] elements must have alternative text","Add meaningful alternative text for informative images and remove redundant alt text on decorative images.","Fix any of the following:
+  aria-label attribute does not exist or is empty
+  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty
+  Element has no title attribute","<div class=""e-gallery-image elementor-gallery-item__image"" data-thumbnail=""https://fdotsafetyresources.com/wp-content/uploads/2025/07/IMG_0797-225x300.jpeg"" data-width=""225"" data-height=""300"" aria-label="""" role=""img""></div>","https://dequeuniversity.com/rules/axe/4.11/role-img-alt?application=axeAPI"
+"serious","role-img-alt","https://fdotsafetyresources.com/alert-today/alert-today-alive-tomorrow","","a[data-elementor-lightbox-title=""IMG_0799""] > div[data-width=""225""][data-height=""300""][aria-label=""""]","1","[role=""img""] elements must have alternative text","Add meaningful alternative text for informative images and remove redundant alt text on decorative images.","Fix any of the following:
+  aria-label attribute does not exist or is empty
+  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty
+  Element has no title attribute","<div class=""e-gallery-image elementor-gallery-item__image"" data-thumbnail=""https://fdotsafetyresources.com/wp-content/uploads/2025/07/IMG_0799-225x300.jpeg"" data-width=""225"" data-height=""300"" aria-label="""" role=""img""></div>","https://dequeuniversity.com/rules/axe/4.11/role-img-alt?application=axeAPI"
+"serious","role-img-alt","https://fdotsafetyresources.com/alert-today/alert-today-alive-tomorrow","","a[data-elementor-lightbox-title=""IMG_0800""] > div[data-width=""225""][data-height=""300""][aria-label=""""]","1","[role=""img""] elements must have alternative text","Add meaningful alternative text for informative images and remove redundant alt text on decorative images.","Fix any of the following:
+  aria-label attribute does not exist or is empty
+  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty
+  Element has no title attribute","<div class=""e-gallery-image elementor-gallery-item__image"" data-thumbnail=""https://fdotsafetyresources.com/wp-content/uploads/2025/07/IMG_0800-225x300.jpeg"" data-width=""225"" data-height=""300"" aria-label="""" role=""img""></div>","https://dequeuniversity.com/rules/axe/4.11/role-img-alt?application=axeAPI"
+"serious","role-img-alt","https://fdotsafetyresources.com/alert-today/alert-today-alive-tomorrow","","a[data-elementor-lightbox-title=""IMG_0803""] > div[data-width=""225""][data-height=""300""][aria-label=""""]","1","[role=""img""] elements must have alternative text","Add meaningful alternative text for informative images and remove redundant alt text on decorative images.","Fix any of the following:
+  aria-label attribute does not exist or is empty
+  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty
+  Element has no title attribute","<div class=""e-gallery-image elementor-gallery-item__image"" data-thumbnail=""https://fdotsafetyresources.com/wp-content/uploads/2025/07/IMG_0803-225x300.jpeg"" data-width=""225"" data-height=""300"" aria-label="""" role=""img""></div>","https://dequeuniversity.com/rules/axe/4.11/role-img-alt?application=axeAPI"
+"serious","role-img-alt","https://fdotsafetyresources.com/alert-today/alert-today-alive-tomorrow","","a[data-elementor-lightbox-title=""IMG_0804""] > div[data-width=""225""][data-height=""300""][aria-label=""""]","1","[role=""img""] elements must have alternative text","Add meaningful alternative text for informative images and remove redundant alt text on decorative images.","Fix any of the following:
+  aria-label attribute does not exist or is empty
+  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty
+  Element has no title attribute","<div class=""e-gallery-image elementor-gallery-item__image"" data-thumbnail=""https://fdotsafetyresources.com/wp-content/uploads/2025/07/IMG_0804-225x300.jpeg"" data-width=""225"" data-height=""300"" aria-label="""" role=""img""></div>","https://dequeuniversity.com/rules/axe/4.11/role-img-alt?application=axeAPI"
+"serious","role-img-alt","https://fdotsafetyresources.com/alert-today/alert-today-alive-tomorrow","","a[data-elementor-lightbox-title=""IMG_0806""] > div[data-width=""225""][data-height=""300""][aria-label=""""]","1","[role=""img""] elements must have alternative text","Add meaningful alternative text for informative images and remove redundant alt text on decorative images.","Fix any of the following:
+  aria-label attribute does not exist or is empty
+  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty
+  Element has no title attribute","<div class=""e-gallery-image elementor-gallery-item__image"" data-thumbnail=""https://fdotsafetyresources.com/wp-content/uploads/2025/07/IMG_0806-225x300.jpeg"" data-width=""225"" data-height=""300"" aria-label="""" role=""img""></div>","https://dequeuniversity.com/rules/axe/4.11/role-img-alt?application=axeAPI"
+"serious","role-img-alt","https://fdotsafetyresources.com/alert-today/alert-today-alive-tomorrow","","a[data-elementor-lightbox-title=""IMG_0807""] > div[data-width=""225""][data-height=""300""][aria-label=""""]","1","[role=""img""] elements must have alternative text","Add meaningful alternative text for informative images and remove redundant alt text on decorative images.","Fix any of the following:
+  aria-label attribute does not exist or is empty
+  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty
+  Element has no title attribute","<div class=""e-gallery-image elementor-gallery-item__image"" data-thumbnail=""https://fdotsafetyresources.com/wp-content/uploads/2025/07/IMG_0807-225x300.jpeg"" data-width=""225"" data-height=""300"" aria-label="""" role=""img""></div>","https://dequeuniversity.com/rules/axe/4.11/role-img-alt?application=axeAPI"
+"serious","role-img-alt","https://fdotsafetyresources.com/alert-today/alert-today-alive-tomorrow","","a[data-elementor-lightbox-title=""IMG_0808""] > div[data-width=""225""][data-height=""300""][aria-label=""""]","1","[role=""img""] elements must have alternative text","Add meaningful alternative text for informative images and remove redundant alt text on decorative images.","Fix any of the following:
+  aria-label attribute does not exist or is empty
+  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty
+  Element has no title attribute","<div class=""e-gallery-image elementor-gallery-item__image"" data-thumbnail=""https://fdotsafetyresources.com/wp-content/uploads/2025/07/IMG_0808-225x300.jpeg"" data-width=""225"" data-height=""300"" aria-label="""" role=""img""></div>","https://dequeuniversity.com/rules/axe/4.11/role-img-alt?application=axeAPI"
+"serious","role-img-alt","https://fdotsafetyresources.com/alert-today/alert-today-alive-tomorrow","","a[data-elementor-lightbox-title=""IMG_0809""] > div[data-width=""225""][data-height=""300""][aria-label=""""]","1","[role=""img""] elements must have alternative text","Add meaningful alternative text for informative images and remove redundant alt text on decorative images.","Fix any of the following:
+  aria-label attribute does not exist or is empty
+  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty
+  Element has no title attribute","<div class=""e-gallery-image elementor-gallery-item__image"" data-thumbnail=""https://fdotsafetyresources.com/wp-content/uploads/2025/07/IMG_0809-225x300.jpeg"" data-width=""225"" data-height=""300"" aria-label="""" role=""img""></div>","https://dequeuniversity.com/rules/axe/4.11/role-img-alt?application=axeAPI"
+"serious","role-img-alt","https://fdotsafetyresources.com/alert-today/alert-today-alive-tomorrow","","a[data-elementor-lightbox-title=""IMG_0810""] > div[data-width=""225""][data-height=""300""][aria-label=""""]","1","[role=""img""] elements must have alternative text","Add meaningful alternative text for informative images and remove redundant alt text on decorative images.","Fix any of the following:
+  aria-label attribute does not exist or is empty
+  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty
+  Element has no title attribute","<div class=""e-gallery-image elementor-gallery-item__image"" data-thumbnail=""https://fdotsafetyresources.com/wp-content/uploads/2025/07/IMG_0810-225x300.jpeg"" data-width=""225"" data-height=""300"" aria-label="""" role=""img""></div>","https://dequeuniversity.com/rules/axe/4.11/role-img-alt?application=axeAPI"
+"serious","role-img-alt","https://fdotsafetyresources.com/alert-today/alert-today-alive-tomorrow","","a[data-elementor-lightbox-title=""IMG_0852""] > div[data-width=""225""][data-height=""300""][aria-label=""""]","1","[role=""img""] elements must have alternative text","Add meaningful alternative text for informative images and remove redundant alt text on decorative images.","Fix any of the following:
+  aria-label attribute does not exist or is empty
+  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty
+  Element has no title attribute","<div class=""e-gallery-image elementor-gallery-item__image"" data-thumbnail=""https://fdotsafetyresources.com/wp-content/uploads/2025/08/IMG_0852-225x300.jpeg"" data-width=""225"" data-height=""300"" aria-label="""" role=""img""></div>","https://dequeuniversity.com/rules/axe/4.11/role-img-alt?application=axeAPI"
+"serious","role-img-alt","https://fdotsafetyresources.com/alert-today/alert-today-alive-tomorrow","","a[data-elementor-lightbox-title=""IMG_0853""] > div[data-width=""225""][data-height=""300""][aria-label=""""]","1","[role=""img""] elements must have alternative text","Add meaningful alternative text for informative images and remove redundant alt text on decorative images.","Fix any of the following:
+  aria-label attribute does not exist or is empty
+  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty
+  Element has no title attribute","<div class=""e-gallery-image elementor-gallery-item__image"" data-thumbnail=""https://fdotsafetyresources.com/wp-content/uploads/2025/08/IMG_0853-225x300.jpeg"" data-width=""225"" data-height=""300"" aria-label="""" role=""img""></div>","https://dequeuniversity.com/rules/axe/4.11/role-img-alt?application=axeAPI"
+"serious","role-img-alt","https://fdotsafetyresources.com/alert-today/alert-today-alive-tomorrow","","a[data-elementor-lightbox-title=""IMG_0855""] > div[data-height=""225""][data-width=""300""][aria-label=""""]","1","[role=""img""] elements must have alternative text","Add meaningful alternative text for informative images and remove redundant alt text on decorative images.","Fix any of the following:
+  aria-label attribute does not exist or is empty
+  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty
+  Element has no title attribute","<div class=""e-gallery-image elementor-gallery-item__image"" data-thumbnail=""https://fdotsafetyresources.com/wp-content/uploads/2025/08/IMG_0855-300x225.jpeg"" data-width=""300"" data-height=""225"" aria-label="""" role=""img""></div>","https://dequeuniversity.com/rules/axe/4.11/role-img-alt?application=axeAPI"
+"serious","role-img-alt","https://fdotsafetyresources.com/alert-today/alert-today-alive-tomorrow","","a[data-elementor-lightbox-title=""IMG_0857""] > div[data-width=""225""][data-height=""300""][aria-label=""""]","1","[role=""img""] elements must have alternative text","Add meaningful alternative text for informative images and remove redundant alt text on decorative images.","Fix any of the following:
+  aria-label attribute does not exist or is empty
+  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty
+  Element has no title attribute","<div class=""e-gallery-image elementor-gallery-item__image"" data-thumbnail=""https://fdotsafetyresources.com/wp-content/uploads/2025/08/IMG_0857-225x300.png"" data-width=""225"" data-height=""300"" aria-label="""" role=""img""></div>","https://dequeuniversity.com/rules/axe/4.11/role-img-alt?application=axeAPI"
+"serious","role-img-alt","https://fdotsafetyresources.com/alert-today/alert-today-alive-tomorrow","","a[data-elementor-lightbox-title=""IMG_0858""] > div[data-width=""225""][data-height=""300""][aria-label=""""]","1","[role=""img""] elements must have alternative text","Add meaningful alternative text for informative images and remove redundant alt text on decorative images.","Fix any of the following:
+  aria-label attribute does not exist or is empty
+  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty
+  Element has no title attribute","<div class=""e-gallery-image elementor-gallery-item__image"" data-thumbnail=""https://fdotsafetyresources.com/wp-content/uploads/2025/08/IMG_0858-225x300.jpeg"" data-width=""225"" data-height=""300"" aria-label="""" role=""img""></div>","https://dequeuniversity.com/rules/axe/4.11/role-img-alt?application=axeAPI"
+"serious","role-img-alt","https://fdotsafetyresources.com/alert-today/alert-today-alive-tomorrow","","a[data-elementor-lightbox-title=""IMG_0861""] > div[data-width=""225""][data-height=""300""][aria-label=""""]","1","[role=""img""] elements must have alternative text","Add meaningful alternative text for informative images and remove redundant alt text on decorative images.","Fix any of the following:
+  aria-label attribute does not exist or is empty
+  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty
+  Element has no title attribute","<div class=""e-gallery-image elementor-gallery-item__image"" data-thumbnail=""https://fdotsafetyresources.com/wp-content/uploads/2025/08/IMG_0861-225x300.jpeg"" data-width=""225"" data-height=""300"" aria-label="""" role=""img""></div>","https://dequeuniversity.com/rules/axe/4.11/role-img-alt?application=axeAPI"
+"serious","role-img-alt","https://fdotsafetyresources.com/alert-today/alert-today-alive-tomorrow","","a[data-elementor-lightbox-title=""IMG_0862""] > div[data-width=""225""][data-height=""300""][aria-label=""""]","1","[role=""img""] elements must have alternative text","Add meaningful alternative text for informative images and remove redundant alt text on decorative images.","Fix any of the following:
+  aria-label attribute does not exist or is empty
+  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty
+  Element has no title attribute","<div class=""e-gallery-image elementor-gallery-item__image"" data-thumbnail=""https://fdotsafetyresources.com/wp-content/uploads/2025/08/IMG_0862-225x300.jpeg"" data-width=""225"" data-height=""300"" aria-label="""" role=""img""></div>","https://dequeuniversity.com/rules/axe/4.11/role-img-alt?application=axeAPI"
+"serious","role-img-alt","https://fdotsafetyresources.com/alert-today/alert-today-alive-tomorrow","","a[data-elementor-lightbox-title=""IMG_0872""] > div[data-width=""225""][data-height=""300""][aria-label=""""]","1","[role=""img""] elements must have alternative text","Add meaningful alternative text for informative images and remove redundant alt text on decorative images.","Fix any of the following:
+  aria-label attribute does not exist or is empty
+  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty
+  Element has no title attribute","<div class=""e-gallery-image elementor-gallery-item__image"" data-thumbnail=""https://fdotsafetyresources.com/wp-content/uploads/2025/08/IMG_0872-225x300.jpeg"" data-width=""225"" data-height=""300"" aria-label="""" role=""img""></div>","https://dequeuniversity.com/rules/axe/4.11/role-img-alt?application=axeAPI"
+"serious","role-img-alt","https://fdotsafetyresources.com/alert-today/alert-today-alive-tomorrow","","a[data-elementor-lightbox-title=""IMG_5376""] > div[data-width=""225""][data-height=""300""][aria-label=""""]","1","[role=""img""] elements must have alternative text","Add meaningful alternative text for informative images and remove redundant alt text on decorative images.","Fix any of the following:
+  aria-label attribute does not exist or is empty
+  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty
+  Element has no title attribute","<div class=""e-gallery-image elementor-gallery-item__image"" data-thumbnail=""https://fdotsafetyresources.com/wp-content/uploads/2025/08/IMG_5376-225x300.jpeg"" data-width=""225"" data-height=""300"" aria-label="""" role=""img""></div>","https://dequeuniversity.com/rules/axe/4.11/role-img-alt?application=axeAPI"
+"serious","role-img-alt","https://fdotsafetyresources.com/alert-today/alert-today-alive-tomorrow","","a[data-elementor-lightbox-title=""IMG_5379""] > div[data-width=""225""][data-height=""300""][aria-label=""""]","1","[role=""img""] elements must have alternative text","Add meaningful alternative text for informative images and remove redundant alt text on decorative images.","Fix any of the following:
+  aria-label attribute does not exist or is empty
+  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty
+  Element has no title attribute","<div class=""e-gallery-image elementor-gallery-item__image"" data-thumbnail=""https://fdotsafetyresources.com/wp-content/uploads/2025/08/IMG_5379-225x300.jpeg"" data-width=""225"" data-height=""300"" aria-label="""" role=""img""></div>","https://dequeuniversity.com/rules/axe/4.11/role-img-alt?application=axeAPI"
+"serious","role-img-alt","https://fdotsafetyresources.com/alert-today/alert-today-alive-tomorrow","","a[data-elementor-lightbox-title=""IMG_5390""] > div[data-height=""225""][data-width=""300""][aria-label=""""]","1","[role=""img""] elements must have alternative text","Add meaningful alternative text for informative images and remove redundant alt text on decorative images.","Fix any of the following:
+  aria-label attribute does not exist or is empty
+  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty
+  Element has no title attribute","<div class=""e-gallery-image elementor-gallery-item__image"" data-thumbnail=""https://fdotsafetyresources.com/wp-content/uploads/2025/08/IMG_5390-300x225.jpeg"" data-width=""300"" data-height=""225"" aria-label="""" role=""img""></div>","https://dequeuniversity.com/rules/axe/4.11/role-img-alt?application=axeAPI"
+"serious","role-img-alt","https://fdotsafetyresources.com/alert-today/alert-today-alive-tomorrow","","div[data-height=""235""]","1","[role=""img""] elements must have alternative text","Add meaningful alternative text for informative images and remove redundant alt text on decorative images.","Fix any of the following:
+  aria-label attribute does not exist or is empty
+  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty
+  Element has no title attribute","<div class=""e-gallery-image elementor-gallery-item__image"" data-thumbnail=""https://fdotsafetyresources.com/wp-content/uploads/2025/08/IMG_5371-300x235.jpeg"" data-width=""300"" data-height=""235"" aria-label="""" role=""img""></div>","https://dequeuniversity.com/rules/axe/4.11/role-img-alt?application=axeAPI"
+"serious","role-img-alt","https://fdotsafetyresources.com/current-campaigns/ride-smart-florida","","a[data-elementor-lightbox-title=""IMG_0622""] > div[data-width=""225""][data-height=""300""][aria-label=""""]","1","[role=""img""] elements must have alternative text","Add meaningful alternative text for informative images and remove redundant alt text on decorative images.","Fix any of the following:
+  aria-label attribute does not exist or is empty
+  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty
+  Element has no title attribute","<div class=""e-gallery-image elementor-gallery-item__image"" data-thumbnail=""https://fdotsafetyresources.com/wp-content/uploads/2025/07/IMG_0622-225x300.jpeg"" data-width=""225"" data-height=""300"" aria-label="""" role=""img""></div>","https://dequeuniversity.com/rules/axe/4.11/role-img-alt?application=axeAPI"
+"serious","role-img-alt","https://fdotsafetyresources.com/current-campaigns/ride-smart-florida","","a[data-elementor-lightbox-title=""IMG_0659""] > div[data-width=""225""][data-height=""300""][aria-label=""""]","1","[role=""img""] elements must have alternative text","Add meaningful alternative text for informative images and remove redundant alt text on decorative images.","Fix any of the following:
+  aria-label attribute does not exist or is empty
+  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty
+  Element has no title attribute","<div class=""e-gallery-image elementor-gallery-item__image"" data-thumbnail=""https://fdotsafetyresources.com/wp-content/uploads/2025/07/IMG_0659-225x300.jpeg"" data-width=""225"" data-height=""300"" aria-label="""" role=""img""></div>","https://dequeuniversity.com/rules/axe/4.11/role-img-alt?application=axeAPI"
+"serious","role-img-alt","https://fdotsafetyresources.com/current-campaigns/ride-smart-florida","","a[data-elementor-lightbox-title=""IMG_0672""] > div[data-width=""225""][data-height=""300""][aria-label=""""]","1","[role=""img""] elements must have alternative text","Add meaningful alternative text for informative images and remove redundant alt text on decorative images.","Fix any of the following:
+  aria-label attribute does not exist or is empty
+  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty
+  Element has no title attribute","<div class=""e-gallery-image elementor-gallery-item__image"" data-thumbnail=""https://fdotsafetyresources.com/wp-content/uploads/2025/07/IMG_0672-225x300.jpeg"" data-width=""225"" data-height=""300"" aria-label="""" role=""img""></div>","https://dequeuniversity.com/rules/axe/4.11/role-img-alt?application=axeAPI"
+"serious","role-img-alt","https://fdotsafetyresources.com/current-campaigns/ride-smart-florida","","a[data-elementor-lightbox-title=""IMG_0692""] > div[data-width=""225""][data-height=""300""][aria-label=""""]","1","[role=""img""] elements must have alternative text","Add meaningful alternative text for informative images and remove redundant alt text on decorative images.","Fix any of the following:
+  aria-label attribute does not exist or is empty
+  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty
+  Element has no title attribute","<div class=""e-gallery-image elementor-gallery-item__image"" data-thumbnail=""https://fdotsafetyresources.com/wp-content/uploads/2025/07/IMG_0692-225x300.jpeg"" data-width=""225"" data-height=""300"" aria-label="""" role=""img""></div>","https://dequeuniversity.com/rules/axe/4.11/role-img-alt?application=axeAPI"
+"serious","role-img-alt","https://fdotsafetyresources.com/current-campaigns/ride-smart-florida","","a[data-elementor-lightbox-title=""IMG_8960""] > div[data-width=""225""][data-height=""300""][aria-label=""""]","1","[role=""img""] elements must have alternative text","Add meaningful alternative text for informative images and remove redundant alt text on decorative images.","Fix any of the following:
+  aria-label attribute does not exist or is empty
+  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty
+  Element has no title attribute","<div class=""e-gallery-image elementor-gallery-item__image"" data-thumbnail=""https://fdotsafetyresources.com/wp-content/uploads/2025/07/IMG_8960-225x300.jpeg"" data-width=""225"" data-height=""300"" aria-label="""" role=""img""></div>","https://dequeuniversity.com/rules/axe/4.11/role-img-alt?application=axeAPI"
+"serious","role-img-alt","https://fdotsafetyresources.com/current-campaigns/ride-smart-florida","","div[data-height=""169""]","1","[role=""img""] elements must have alternative text","Add meaningful alternative text for informative images and remove redundant alt text on decorative images.","Fix any of the following:
+  aria-label attribute does not exist or is empty
+  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty
+  Element has no title attribute","<div class=""e-gallery-image elementor-gallery-item__image"" data-thumbnail=""https://fdotsafetyresources.com/wp-content/uploads/2024/05/Ride-Smart-FL-Harley-Event-Information-300x169.jpg"" data-width=""300"" data-height=""169"" aria-label="""" role=""img""></div>","https://dequeuniversity.com/rules/axe/4.11/role-img-alt?application=axeAPI"
+"serious","role-img-alt","https://fdotsafetyresources.com/current-campaigns/ride-smart-florida","","div[data-height=""225""][data-width=""300""][aria-label=""""]","1","[role=""img""] elements must have alternative text","Add meaningful alternative text for informative images and remove redundant alt text on decorative images.","Fix any of the following:
+  aria-label attribute does not exist or is empty
+  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty
+  Element has no title attribute","<div class=""e-gallery-image elementor-gallery-item__image"" data-thumbnail=""https://fdotsafetyresources.com/wp-content/uploads/2025/07/IMG_0693-300x225.jpeg"" data-width=""300"" data-height=""225"" aria-label="""" role=""img""></div>","https://dequeuniversity.com/rules/axe/4.11/role-img-alt?application=axeAPI"
+"serious","role-img-alt","https://fdotsafetyresources.com/drivesafe/drive-safe-campaign","","div[data-height=""225""]","1","[role=""img""] elements must have alternative text","Add meaningful alternative text for informative images and remove redundant alt text on decorative images.","Fix any of the following:
+  aria-label attribute does not exist or is empty
+  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty
+  Element has no title attribute","<div class=""e-gallery-image elementor-gallery-item__image"" data-thumbnail=""https://fdotsafetyresources.com/wp-content/uploads/2024/05/ATAT-Miami-Dade-College-Sept.27-7-300x225.jpg"" data-width=""300"" data-height=""225"" aria-label="""" role=""img""></div>","https://dequeuniversity.com/rules/axe/4.11/role-img-alt?application=axeAPI"
+"serious","role-img-alt","https://fdotsafetyresources.com/drivesafe/drive-safe-campaign","","div[data-width=""225""][data-height=""300""][aria-label=""""]","1","[role=""img""] elements must have alternative text","Add meaningful alternative text for informative images and remove redundant alt text on decorative images.","Fix any of the following:
+  aria-label attribute does not exist or is empty
+  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty
+  Element has no title attribute","<div class=""e-gallery-image elementor-gallery-item__image"" data-thumbnail=""https://fdotsafetyresources.com/wp-content/uploads/2024/05/ATAT-Miami-Dade-N-Campus-Sep.26-8-225x300.jpg"" data-width=""225"" data-height=""300"" aria-label="""" role=""img""></div>","https://dequeuniversity.com/rules/axe/4.11/role-img-alt?application=axeAPI"
+"serious","role-img-alt","https://fdotsafetyresources.com/putitdown/national-distracted-driver-awareness","","a[data-elementor-lightbox-title=""2025-02-15_094520866""] > .e-gallery-image.elementor-gallery-item__image[data-width=""1200""]","1","[role=""img""] elements must have alternative text","Add meaningful alternative text for informative images and remove redundant alt text on decorative images.","Fix any of the following:
+  aria-label attribute does not exist or is empty
+  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty
+  Element has no title attribute","<div class=""e-gallery-image elementor-gallery-item__image"" data-thumbnail=""https://fdotsafetyresources.com/wp-content/uploads/2025/02/2025-02-15_094520866.jpg"" data-width=""1200"" data-height=""1800"" aria-label="""" role=""img""></div>","https://dequeuniversity.com/rules/axe/4.11/role-img-alt?application=axeAPI"
+"serious","role-img-alt","https://fdotsafetyresources.com/putitdown/national-distracted-driver-awareness","","a[data-elementor-lightbox-title=""2025-02-15_102225113""] > .e-gallery-image.elementor-gallery-item__image[data-width=""1200""]","1","[role=""img""] elements must have alternative text","Add meaningful alternative text for informative images and remove redundant alt text on decorative images.","Fix any of the following:
+  aria-label attribute does not exist or is empty
+  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty
+  Element has no title attribute","<div class=""e-gallery-image elementor-gallery-item__image"" data-thumbnail=""https://fdotsafetyresources.com/wp-content/uploads/2025/02/2025-02-15_102225113.jpg"" data-width=""1200"" data-height=""1800"" aria-label="""" role=""img""></div>","https://dequeuniversity.com/rules/axe/4.11/role-img-alt?application=axeAPI"
+"serious","role-img-alt","https://fdotsafetyresources.com/putitdown/national-distracted-driver-awareness","","a[data-elementor-lightbox-title=""2025-02-15_104939365""] > .e-gallery-image.elementor-gallery-item__image[data-width=""1200""]","1","[role=""img""] elements must have alternative text","Add meaningful alternative text for informative images and remove redundant alt text on decorative images.","Fix any of the following:
+  aria-label attribute does not exist or is empty
+  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty
+  Element has no title attribute","<div class=""e-gallery-image elementor-gallery-item__image"" data-thumbnail=""https://fdotsafetyresources.com/wp-content/uploads/2025/02/2025-02-15_104939365.jpg"" data-width=""1200"" data-height=""1800"" aria-label="""" role=""img""></div>","https://dequeuniversity.com/rules/axe/4.11/role-img-alt?application=axeAPI"
+"serious","role-img-alt","https://fdotsafetyresources.com/putitdown/national-distracted-driver-awareness","","a[data-elementor-lightbox-title=""2025-02-15_112529311""] > .e-gallery-image.elementor-gallery-item__image[data-width=""1200""]","1","[role=""img""] elements must have alternative text","Add meaningful alternative text for informative images and remove redundant alt text on decorative images.","Fix any of the following:
+  aria-label attribute does not exist or is empty
+  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty
+  Element has no title attribute","<div class=""e-gallery-image elementor-gallery-item__image"" data-thumbnail=""https://fdotsafetyresources.com/wp-content/uploads/2025/02/2025-02-15_112529311.jpg"" data-width=""1200"" data-height=""1800"" aria-label="""" role=""img""></div>","https://dequeuniversity.com/rules/axe/4.11/role-img-alt?application=axeAPI"
+"serious","role-img-alt","https://www.fdotsafetyresources.com/","",".swiper-slide-bg","1","[role=""img""] elements must have alternative text","Add meaningful alternative text for informative images and remove redundant alt text on decorative images.","Fix any of the following:
+  aria-label attribute does not exist or is empty
+  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty
+  Element has no title attribute","<div class=""swiper-slide-bg"" role=""img"" aria-label=""""></div>","https://dequeuniversity.com/rules/axe/4.11/role-img-alt?application=axeAPI"

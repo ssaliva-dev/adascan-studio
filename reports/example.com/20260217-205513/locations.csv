@@ -1,0 +1,5 @@
+severity,rule_id,page_url,state_label,selector_path,occurrences,rule_summary,fix_guidance,failure_summary,html_snippet,rule_help_url
+"moderate","landmark-one-main","https://example.com/","","html","1","Document should have one main landmark","Define one consistent page landmark structure (header, nav, main, footer) in the base layout template.","Fix all of the following:
+  Document does not have a main landmark","<html lang=""en"">","https://dequeuniversity.com/rules/axe/4.11/landmark-one-main?application=axeAPI"
+"moderate","region","https://example.com/","","div","1","All page content should be contained by landmarks","Wrap repeated content blocks in semantic landmark regions in the shared layout/component wrappers.","Fix any of the following:
+  Some page content is not contained by landmarks","<div><h1>Example Domain</h1><p>This domain is for use in documentation examples without needing permission. Avoid use in operations.</p><p><a href=""https://iana.org/domains/example"">Learn more</a></p></div>","https://dequeuniversity.com/rules/axe/4.11/region?application=axeAPI"

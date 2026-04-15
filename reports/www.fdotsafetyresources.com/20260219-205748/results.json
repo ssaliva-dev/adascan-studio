@@ -1,0 +1,522 @@
+{
+  "metadata": {
+    "site": "https://www.fdotsafetyresources.com/",
+    "origin": "https://www.fdotsafetyresources.com",
+    "sitemapTried": "https://www.fdotsafetyresources.com/sitemap.xml",
+    "discoveryMode": "crawl",
+    "standard": "WCAG 2.2 AA",
+    "startedAt": "2026-02-20T01:57:39.903Z",
+    "finishedAt": "2026-02-20T01:57:48.102Z",
+    "maxPages": 2,
+    "concurrency": 1,
+    "effectiveConcurrency": 1,
+    "timeoutMs": 30000,
+    "ignoreRobots": false,
+    "deterministic": true,
+    "findingsFingerprint": "36aeba5054be541d",
+    "journeyScan": true,
+    "maxStatesPerPage": 3,
+    "automatedCoverageEstimate": 43,
+    "confidencePotentialWithManual": 65,
+    "toolVersions": {
+      "node": "v23.7.0",
+      "playwright": "1.58.2",
+      "axe-core": "4.11.1",
+      "fast-xml-parser": "4.5.3"
+    }
+  },
+  "pages": [
+    {
+      "url": "https://fdotsafetyresources.com/",
+      "title": "FDOT Safety Resources | Campaigning Safety Resources",
+      "statusCode": 200,
+      "loadMs": 668,
+      "error": null,
+      "statesScanned": 0,
+      "stateViolations": 0
+    },
+    {
+      "url": "https://www.fdotsafetyresources.com/",
+      "title": "FDOT Safety Resources | Campaigning Safety Resources",
+      "statusCode": 200,
+      "loadMs": 1629,
+      "error": null,
+      "statesScanned": 0,
+      "stateViolations": 0
+    }
+  ],
+  "violations": [
+    {
+      "url": "https://fdotsafetyresources.com/",
+      "ruleId": "aria-required-attr",
+      "impact": "critical",
+      "help": "Required ARIA attributes must be provided",
+      "description": "Ensure elements with ARIA roles have all required ARIA attributes",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.11/aria-required-attr?application=axeAPI",
+      "tags": [
+        "cat.aria",
+        "en-301-549",
+        "en-9.4.1.2",
+        "rgaa-7.1.1",
+        "rgaav4",
+        "wcag2a",
+        "wcag412"
+      ],
+      "nodes": [
+        {
+          "target": [
+            "p[role=\"heading\"]"
+          ],
+          "html": "<p style=\"text-align: center;\" role=\"heading\">",
+          "failureSummary": "Fix any of the following: Required ARIA attribute not present: aria-level",
+          "impact": "critical"
+        }
+      ]
+    },
+    {
+      "url": "https://www.fdotsafetyresources.com/",
+      "ruleId": "aria-required-attr",
+      "impact": "critical",
+      "help": "Required ARIA attributes must be provided",
+      "description": "Ensure elements with ARIA roles have all required ARIA attributes",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.11/aria-required-attr?application=axeAPI",
+      "tags": [
+        "cat.aria",
+        "en-301-549",
+        "en-9.4.1.2",
+        "rgaa-7.1.1",
+        "rgaav4",
+        "wcag2a",
+        "wcag412"
+      ],
+      "nodes": [
+        {
+          "target": [
+            "p[role=\"heading\"]"
+          ],
+          "html": "<p style=\"text-align: center;\" role=\"heading\">",
+          "failureSummary": "Fix any of the following: Required ARIA attribute not present: aria-level",
+          "impact": "critical"
+        }
+      ]
+    },
+    {
+      "url": "https://fdotsafetyresources.com/",
+      "ruleId": "aria-required-children",
+      "impact": "critical",
+      "help": "Certain ARIA roles must contain particular children",
+      "description": "Ensure elements with an ARIA role that require child roles contain them",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.11/aria-required-children?application=axeAPI",
+      "tags": [
+        "cat.aria",
+        "en-301-549",
+        "en-9.1.3.1",
+        "rgaa-9.3.1",
+        "rgaav4",
+        "wcag131",
+        "wcag2a"
+      ],
+      "nodes": [
+        {
+          "target": [
+            ".elementor-element-9c39ecb > .elementor-widget-container > .elementor-loop-container.elementor-grid[role=\"list\"]"
+          ],
+          "html": "<div class=\"elementor-loop-container elementor-grid\" role=\"list\">",
+          "failureSummary": "Fix any of the following: Element has children which are not allowed: a[tabindex], h3[tabindex]",
+          "impact": "critical"
+        },
+        {
+          "target": [
+            ".elementor-element-bc4fa15 > .elementor-widget-container > .elementor-loop-container.elementor-grid[role=\"list\"]"
+          ],
+          "html": "<div class=\"elementor-loop-container elementor-grid\" role=\"list\">",
+          "failureSummary": "Fix any of the following: Element has children which are not allowed: img[tabindex], h3[tabindex], a[tabindex]",
+          "impact": "critical"
+        }
+      ]
+    },
+    {
+      "url": "https://www.fdotsafetyresources.com/",
+      "ruleId": "aria-required-children",
+      "impact": "critical",
+      "help": "Certain ARIA roles must contain particular children",
+      "description": "Ensure elements with an ARIA role that require child roles contain them",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.11/aria-required-children?application=axeAPI",
+      "tags": [
+        "cat.aria",
+        "en-301-549",
+        "en-9.1.3.1",
+        "rgaa-9.3.1",
+        "rgaav4",
+        "wcag131",
+        "wcag2a"
+      ],
+      "nodes": [
+        {
+          "target": [
+            ".elementor-element-9c39ecb > .elementor-widget-container > .elementor-loop-container.elementor-grid[role=\"list\"]"
+          ],
+          "html": "<div class=\"elementor-loop-container elementor-grid\" role=\"list\">",
+          "failureSummary": "Fix any of the following: Element has children which are not allowed: a[tabindex], h3[tabindex]",
+          "impact": "critical"
+        },
+        {
+          "target": [
+            ".elementor-element-bc4fa15 > .elementor-widget-container > .elementor-loop-container.elementor-grid[role=\"list\"]"
+          ],
+          "html": "<div class=\"elementor-loop-container elementor-grid\" role=\"list\">",
+          "failureSummary": "Fix any of the following: Element has children which are not allowed: img[tabindex], h3[tabindex], a[tabindex]",
+          "impact": "critical"
+        }
+      ]
+    },
+    {
+      "url": "https://fdotsafetyresources.com/",
+      "ruleId": "role-img-alt",
+      "impact": "serious",
+      "help": "[role=\"img\"] elements must have alternative text",
+      "description": "Ensure [role=\"img\"] elements have alternative text",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.11/role-img-alt?application=axeAPI",
+      "tags": [
+        "act",
+        "cat.text-alternatives",
+        "en-301-549",
+        "en-9.1.1.1",
+        "rgaa-1.1.1",
+        "rgaav4",
+        "section508",
+        "section508.22.a",
+        "tt7.a",
+        "ttv5",
+        "wcag111",
+        "wcag2a"
+      ],
+      "nodes": [
+        {
+          "target": [
+            ".swiper-slide-bg"
+          ],
+          "html": "<div class=\"swiper-slide-bg elementor-ken-burns--active\" role=\"img\" aria-label=\"\"></div>",
+          "failureSummary": "Fix any of the following: aria-label attribute does not exist or is empty aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty Element has no title attribute",
+          "impact": "serious"
+        }
+      ]
+    },
+    {
+      "url": "https://www.fdotsafetyresources.com/",
+      "ruleId": "role-img-alt",
+      "impact": "serious",
+      "help": "[role=\"img\"] elements must have alternative text",
+      "description": "Ensure [role=\"img\"] elements have alternative text",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.11/role-img-alt?application=axeAPI",
+      "tags": [
+        "act",
+        "cat.text-alternatives",
+        "en-301-549",
+        "en-9.1.1.1",
+        "rgaa-1.1.1",
+        "rgaav4",
+        "section508",
+        "section508.22.a",
+        "tt7.a",
+        "ttv5",
+        "wcag111",
+        "wcag2a"
+      ],
+      "nodes": [
+        {
+          "target": [
+            ".swiper-slide-bg"
+          ],
+          "html": "<div class=\"swiper-slide-bg\" role=\"img\" aria-label=\"\"></div>",
+          "failureSummary": "Fix any of the following: aria-label attribute does not exist or is empty aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty Element has no title attribute",
+          "impact": "serious"
+        }
+      ]
+    }
+  ],
+  "groupedIssues": [
+    {
+      "ruleId": "aria-required-children",
+      "impact": "critical",
+      "help": "Certain ARIA roles must contain particular children",
+      "description": "Ensure elements with an ARIA role that require child roles contain them",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.11/aria-required-children?application=axeAPI",
+      "tags": [
+        "cat.aria",
+        "en-301-549",
+        "en-9.1.3.1",
+        "rgaa-9.3.1",
+        "rgaav4",
+        "wcag131",
+        "wcag2a"
+      ],
+      "wcagTags": [
+        "wcag131",
+        "wcag2a"
+      ],
+      "totalOccurrences": 4,
+      "pagesAffected": 2,
+      "pageCoverage": 1,
+      "topPages": [
+        {
+          "url": "https://fdotsafetyresources.com/",
+          "occurrences": 2
+        },
+        {
+          "url": "https://www.fdotsafetyresources.com/",
+          "occurrences": 2
+        }
+      ],
+      "occurrences": [
+        {
+          "url": "https://fdotsafetyresources.com/",
+          "selectors": [
+            ".elementor-element-9c39ecb > .elementor-widget-container > .elementor-loop-container.elementor-grid[role=\"list\"]"
+          ],
+          "html": "<div class=\"elementor-loop-container elementor-grid\" role=\"list\">",
+          "failureSummary": "Fix any of the following: Element has children which are not allowed: a[tabindex], h3[tabindex]"
+        },
+        {
+          "url": "https://fdotsafetyresources.com/",
+          "selectors": [
+            ".elementor-element-bc4fa15 > .elementor-widget-container > .elementor-loop-container.elementor-grid[role=\"list\"]"
+          ],
+          "html": "<div class=\"elementor-loop-container elementor-grid\" role=\"list\">",
+          "failureSummary": "Fix any of the following: Element has children which are not allowed: img[tabindex], h3[tabindex], a[tabindex]"
+        },
+        {
+          "url": "https://www.fdotsafetyresources.com/",
+          "selectors": [
+            ".elementor-element-9c39ecb > .elementor-widget-container > .elementor-loop-container.elementor-grid[role=\"list\"]"
+          ],
+          "html": "<div class=\"elementor-loop-container elementor-grid\" role=\"list\">",
+          "failureSummary": "Fix any of the following: Element has children which are not allowed: a[tabindex], h3[tabindex]"
+        },
+        {
+          "url": "https://www.fdotsafetyresources.com/",
+          "selectors": [
+            ".elementor-element-bc4fa15 > .elementor-widget-container > .elementor-loop-container.elementor-grid[role=\"list\"]"
+          ],
+          "html": "<div class=\"elementor-loop-container elementor-grid\" role=\"list\">",
+          "failureSummary": "Fix any of the following: Element has children which are not allowed: img[tabindex], h3[tabindex], a[tabindex]"
+        }
+      ]
+    },
+    {
+      "ruleId": "aria-required-attr",
+      "impact": "critical",
+      "help": "Required ARIA attributes must be provided",
+      "description": "Ensure elements with ARIA roles have all required ARIA attributes",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.11/aria-required-attr?application=axeAPI",
+      "tags": [
+        "cat.aria",
+        "en-301-549",
+        "en-9.4.1.2",
+        "rgaa-7.1.1",
+        "rgaav4",
+        "wcag2a",
+        "wcag412"
+      ],
+      "wcagTags": [
+        "wcag2a",
+        "wcag412"
+      ],
+      "totalOccurrences": 2,
+      "pagesAffected": 2,
+      "pageCoverage": 1,
+      "topPages": [
+        {
+          "url": "https://fdotsafetyresources.com/",
+          "occurrences": 1
+        },
+        {
+          "url": "https://www.fdotsafetyresources.com/",
+          "occurrences": 1
+        }
+      ],
+      "occurrences": [
+        {
+          "url": "https://fdotsafetyresources.com/",
+          "selectors": [
+            "p[role=\"heading\"]"
+          ],
+          "html": "<p style=\"text-align: center;\" role=\"heading\">",
+          "failureSummary": "Fix any of the following: Required ARIA attribute not present: aria-level"
+        },
+        {
+          "url": "https://www.fdotsafetyresources.com/",
+          "selectors": [
+            "p[role=\"heading\"]"
+          ],
+          "html": "<p style=\"text-align: center;\" role=\"heading\">",
+          "failureSummary": "Fix any of the following: Required ARIA attribute not present: aria-level"
+        }
+      ]
+    },
+    {
+      "ruleId": "role-img-alt",
+      "impact": "serious",
+      "help": "[role=\"img\"] elements must have alternative text",
+      "description": "Ensure [role=\"img\"] elements have alternative text",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.11/role-img-alt?application=axeAPI",
+      "tags": [
+        "act",
+        "cat.text-alternatives",
+        "en-301-549",
+        "en-9.1.1.1",
+        "rgaa-1.1.1",
+        "rgaav4",
+        "section508",
+        "section508.22.a",
+        "tt7.a",
+        "ttv5",
+        "wcag111",
+        "wcag2a"
+      ],
+      "wcagTags": [
+        "wcag111",
+        "wcag2a"
+      ],
+      "totalOccurrences": 2,
+      "pagesAffected": 2,
+      "pageCoverage": 1,
+      "topPages": [
+        {
+          "url": "https://fdotsafetyresources.com/",
+          "occurrences": 1
+        },
+        {
+          "url": "https://www.fdotsafetyresources.com/",
+          "occurrences": 1
+        }
+      ],
+      "occurrences": [
+        {
+          "url": "https://fdotsafetyresources.com/",
+          "selectors": [
+            ".swiper-slide-bg"
+          ],
+          "html": "<div class=\"swiper-slide-bg elementor-ken-burns--active\" role=\"img\" aria-label=\"\"></div>",
+          "failureSummary": "Fix any of the following: aria-label attribute does not exist or is empty aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty Element has no title attribute"
+        },
+        {
+          "url": "https://www.fdotsafetyresources.com/",
+          "selectors": [
+            ".swiper-slide-bg"
+          ],
+          "html": "<div class=\"swiper-slide-bg\" role=\"img\" aria-label=\"\"></div>",
+          "failureSummary": "Fix any of the following: aria-label attribute does not exist or is empty aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty Element has no title attribute"
+        }
+      ]
+    }
+  ],
+  "score": 77,
+  "fixOnce": [
+    {
+      "ruleId": "aria-required-children",
+      "impact": "critical",
+      "pagesAffected": 2,
+      "pageCoverage": 1,
+      "totalOccurrences": 4,
+      "sharedPattern": "main/content",
+      "estimatedImpact": "Likely removes ~4 occurrence(s) across 2 page(s).",
+      "guidance": "Fix this once in the shared main/content template/component, then regression-test affected page types."
+    }
+  ],
+  "fixFirst": [
+    {
+      "ruleId": "aria-required-attr",
+      "impact": "critical",
+      "pagesAffected": 2,
+      "totalOccurrences": 2,
+      "priorityScore": 40,
+      "guidance": "Add missing ARIA attributes where custom roles are used, or replace custom roles with native HTML elements.",
+      "help": "Required ARIA attributes must be provided",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.11/aria-required-attr?application=axeAPI"
+    },
+    {
+      "ruleId": "role-img-alt",
+      "impact": "serious",
+      "pagesAffected": 2,
+      "totalOccurrences": 2,
+      "priorityScore": 24,
+      "guidance": "Add meaningful alternative text for informative images and remove redundant alt text on decorative images.",
+      "help": "[role=\"img\"] elements must have alternative text",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.11/role-img-alt?application=axeAPI"
+    }
+  ],
+  "journeySummary": {
+    "pagesWithStateScans": 0,
+    "statesScanned": 0,
+    "stateViolations": 0
+  },
+  "manualChecklist": [
+    {
+      "id": "keyboard-nav",
+      "title": "Keyboard-only Navigation",
+      "why": "Automation cannot fully validate natural tab order and workflow usability.",
+      "howToTest": "Tab through top navigation, menus, forms, and CTA buttons on key pages. Confirm logical order and no keyboard traps.",
+      "sampleUrls": [
+        "https://fdotsafetyresources.com/",
+        "https://www.fdotsafetyresources.com/"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "screen-reader",
+      "title": "Screen Reader Smoke Test",
+      "why": "Semantic correctness does not guarantee understandable spoken output.",
+      "howToTest": "Using NVDA/JAWS/VoiceOver, verify page title, heading structure, landmark announcements, link names, and form labels.",
+      "sampleUrls": [
+        "https://fdotsafetyresources.com/",
+        "https://www.fdotsafetyresources.com/"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "focus-visible",
+      "title": "Visible Focus Indicator",
+      "why": "Focus visibility quality often requires visual/manual verification.",
+      "howToTest": "Tab through interactive components and verify focus ring contrast, persistence, and clarity on all themes/components.",
+      "sampleUrls": [
+        "https://fdotsafetyresources.com/",
+        "https://www.fdotsafetyresources.com/"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "forms-errors",
+      "title": "Forms, Validation, and Error Recovery",
+      "why": "Error messaging quality and recovery paths are not fully machine-detectable.",
+      "howToTest": "Submit forms with invalid input and verify clear error text, field association, focus movement, and correction flow.",
+      "sampleUrls": [
+        "https://fdotsafetyresources.com/",
+        "https://www.fdotsafetyresources.com/"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "dynamic-content",
+      "title": "Dynamic UI States (menus/modals/accordions)",
+      "why": "Interaction states may still have accessibility issues beyond initial page load.",
+      "howToTest": "Open/close menus, modals, tabs, and accordions. Verify focus trap/return, escape behavior, and state announcements.",
+      "sampleUrls": [
+        "https://fdotsafetyresources.com/",
+        "https://www.fdotsafetyresources.com/"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "meaning-quality",
+      "title": "Content Meaning Quality",
+      "why": "Alt text accuracy, instruction clarity, and wording quality require human judgment.",
+      "howToTest": "Review images, link text, headings, and instructions for clarity, context, and avoidance of ambiguous wording.",
+      "sampleUrls": [
+        "https://fdotsafetyresources.com/",
+        "https://www.fdotsafetyresources.com/"
+      ],
+      "status": "pending"
+    }
+  ]
+}

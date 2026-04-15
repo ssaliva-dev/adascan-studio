@@ -1,0 +1,347 @@
+{
+  "metadata": {
+    "site": "https://www.fdotsafetyresources.com/",
+    "origin": "https://www.fdotsafetyresources.com",
+    "sitemapTried": "https://www.fdotsafetyresources.com/sitemap.xml",
+    "discoveryMode": "crawl",
+    "startedAt": "2026-02-17T20:27:31.210Z",
+    "finishedAt": "2026-02-17T20:27:36.243Z",
+    "maxPages": 50,
+    "concurrency": 3,
+    "timeoutMs": 30000,
+    "ignoreRobots": false,
+    "toolVersions": {
+      "node": "v23.7.0",
+      "playwright": "1.58.2",
+      "axe-core": "4.11.1",
+      "fast-xml-parser": "4.5.3"
+    }
+  },
+  "pages": [
+    {
+      "url": "https://www.fdotsafetyresources.com/",
+      "title": "FDOT Safety Resources | Campaigning Safety Resources",
+      "statusCode": 200,
+      "loadMs": 1729,
+      "error": null
+    }
+  ],
+  "violations": [
+    {
+      "url": "https://www.fdotsafetyresources.com/",
+      "ruleId": "aria-required-attr",
+      "impact": "critical",
+      "help": "Required ARIA attributes must be provided",
+      "description": "Ensure elements with ARIA roles have all required ARIA attributes",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.11/aria-required-attr?application=axeAPI",
+      "tags": [
+        "cat.aria",
+        "wcag2a",
+        "wcag412",
+        "EN-301-549",
+        "EN-9.4.1.2",
+        "RGAAv4",
+        "RGAA-7.1.1"
+      ],
+      "nodes": [
+        {
+          "target": [
+            "p[role=\"heading\"]"
+          ],
+          "html": "<p style=\"text-align: center;\" role=\"heading\">",
+          "failureSummary": "Fix any of the following:\n  Required ARIA attribute not present: aria-level",
+          "impact": "critical"
+        }
+      ]
+    },
+    {
+      "url": "https://www.fdotsafetyresources.com/",
+      "ruleId": "aria-required-children",
+      "impact": "critical",
+      "help": "Certain ARIA roles must contain particular children",
+      "description": "Ensure elements with an ARIA role that require child roles contain them",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.11/aria-required-children?application=axeAPI",
+      "tags": [
+        "cat.aria",
+        "wcag2a",
+        "wcag131",
+        "EN-301-549",
+        "EN-9.1.3.1",
+        "RGAAv4",
+        "RGAA-9.3.1"
+      ],
+      "nodes": [
+        {
+          "target": [
+            ".elementor-element-bc4fa15 > .elementor-widget-container > .elementor-loop-container.elementor-grid[role=\"list\"]"
+          ],
+          "html": "<div class=\"elementor-loop-container elementor-grid\" role=\"list\">",
+          "failureSummary": "Fix any of the following:\n  Element has children which are not allowed: img[tabindex], h3[tabindex], a[tabindex]",
+          "impact": "critical"
+        },
+        {
+          "target": [
+            ".elementor-element-9c39ecb > .elementor-widget-container > .elementor-loop-container.elementor-grid[role=\"list\"]"
+          ],
+          "html": "<div class=\"elementor-loop-container elementor-grid\" role=\"list\">",
+          "failureSummary": "Fix any of the following:\n  Element has children which are not allowed: a[tabindex], h3[tabindex]",
+          "impact": "critical"
+        }
+      ]
+    },
+    {
+      "url": "https://www.fdotsafetyresources.com/",
+      "ruleId": "landmark-one-main",
+      "impact": "moderate",
+      "help": "Document should have one main landmark",
+      "description": "Ensure the document has a main landmark",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.11/landmark-one-main?application=axeAPI",
+      "tags": [
+        "cat.semantics",
+        "best-practice"
+      ],
+      "nodes": [
+        {
+          "target": [
+            "html"
+          ],
+          "html": "<html lang=\"en-US\" dir=\"ltr\" class=\"desktop chrome\">",
+          "failureSummary": "Fix all of the following:\n  Document does not have a main landmark",
+          "impact": "moderate"
+        }
+      ]
+    },
+    {
+      "url": "https://www.fdotsafetyresources.com/",
+      "ruleId": "region",
+      "impact": "moderate",
+      "help": "All page content should be contained by landmarks",
+      "description": "Ensure all page content is contained by landmarks",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.11/region?application=axeAPI",
+      "tags": [
+        "cat.keyboard",
+        "best-practice",
+        "RGAAv4",
+        "RGAA-9.2.1"
+      ],
+      "nodes": [
+        {
+          "target": [
+            ".skip-link"
+          ],
+          "html": "<a href=\"#content\" class=\"skip-link screen-reader-text\" data-original-outline=\"\" data-original-offset=\"\" data-original-color=\"\" style=\"text-decoration: underline;\">Skip to the content</a>",
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks",
+          "impact": "moderate"
+        },
+        {
+          "target": [
+            ".elementor-element-21a9394"
+          ],
+          "html": "<div class=\"elementor-element elementor-element-21a9394 e-flex e-con-boxed e-con e-parent e-lazyloaded\" data-id=\"21a9394\" data-element_type=\"container\" data-e-type=\"container\">",
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks",
+          "impact": "moderate"
+        },
+        {
+          "target": [
+            ".elementor-element-bf0d2cc"
+          ],
+          "html": "<div class=\"elementor-element elementor-element-bf0d2cc e-flex e-con-boxed e-con e-parent e-lazyloaded\" data-id=\"bf0d2cc\" data-element_type=\"container\" data-e-type=\"container\">",
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks",
+          "impact": "moderate"
+        },
+        {
+          "target": [
+            ".elementor-element-af165e1"
+          ],
+          "html": "<div class=\"elementor-element elementor-element-af165e1 e-grid e-con-boxed e-con e-parent\" data-id=\"af165e1\" data-element_type=\"container\" data-e-type=\"container\">",
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks",
+          "impact": "moderate"
+        },
+        {
+          "target": [
+            ".elementor-element-38ba005"
+          ],
+          "html": "<div class=\"elementor-element elementor-element-38ba005 elementor-widget elementor-widget-heading\" data-id=\"38ba005\" data-element_type=\"widget\" data-e-type=\"widget\" data-widget_type=\"heading.default\">",
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks",
+          "impact": "moderate"
+        },
+        {
+          "target": [
+            ".e-loop-item-8269"
+          ],
+          "html": "<div data-elementor-type=\"loop-item\" data-elementor-id=\"2379\" class=\"elementor elementor-...\" data-elementor-post-...=\"elementor_library\" data-custom-edit-han...=\"1\">",
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks",
+          "impact": "moderate"
+        },
+        {
+          "target": [
+            ".e-loop-item-8267"
+          ],
+          "html": "<div data-elementor-type=\"loop-item\" data-elementor-id=\"2379\" class=\"elementor elementor-...\" data-elementor-post-...=\"elementor_library\" data-custom-edit-han...=\"1\">",
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks",
+          "impact": "moderate"
+        },
+        {
+          "target": [
+            ".e-loop-item-8265"
+          ],
+          "html": "<div data-elementor-type=\"loop-item\" data-elementor-id=\"2379\" class=\"elementor elementor-...\" data-elementor-post-...=\"elementor_library\" data-custom-edit-han...=\"1\">",
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks",
+          "impact": "moderate"
+        },
+        {
+          "target": [
+            ".elementor-element-bf8c8be"
+          ],
+          "html": "<div class=\"elementor-element elementor-element-bf8c8be elementor-widget elementor-widget-heading\" data-id=\"bf8c8be\" data-element_type=\"widget\" data-e-type=\"widget\" data-widget_type=\"heading.default\">",
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks",
+          "impact": "moderate"
+        },
+        {
+          "target": [
+            ".e-loop-item-3988"
+          ],
+          "html": "<div data-elementor-type=\"loop-item\" data-elementor-id=\"2377\" class=\"elementor elementor-...\" data-elementor-post-...=\"elementor_library\" data-custom-edit-han...=\"1\">",
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks",
+          "impact": "moderate"
+        },
+        {
+          "target": [
+            ".e-loop-item-2758"
+          ],
+          "html": "<div data-elementor-type=\"loop-item\" data-elementor-id=\"2377\" class=\"elementor elementor-...\" data-elementor-post-...=\"elementor_library\" data-custom-edit-han...=\"1\">",
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks",
+          "impact": "moderate"
+        },
+        {
+          "target": [
+            ".e-loop-item-2746"
+          ],
+          "html": "<div data-elementor-type=\"loop-item\" data-elementor-id=\"2377\" class=\"elementor elementor-...\" data-elementor-post-...=\"elementor_library\" data-custom-edit-han...=\"1\">",
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks",
+          "impact": "moderate"
+        },
+        {
+          "target": [
+            ".elementor-element-ce6a900"
+          ],
+          "html": "<div class=\"elementor-element elementor-element-ce6a900 e-flex e-con-boxed e-con e-parent\" data-id=\"ce6a900\" data-element_type=\"container\" data-e-type=\"container\">",
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks",
+          "impact": "moderate"
+        },
+        {
+          "target": [
+            ".elementor-element-88330c3"
+          ],
+          "html": "<div class=\"elementor-element elementor-element-88330c3 e-flex e-con-boxed e-con e-parent\" data-id=\"88330c3\" data-element_type=\"container\" data-e-type=\"container\">",
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks",
+          "impact": "moderate"
+        },
+        {
+          "target": [
+            ".elementor-element-10b5b03"
+          ],
+          "html": "<div class=\"elementor-element elementor-element-10b5b03 e-flex e-con-boxed e-con e-parent\" data-id=\"10b5b03\" data-element_type=\"container\" data-e-type=\"container\">",
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks",
+          "impact": "moderate"
+        },
+        {
+          "target": [
+            ".elementor-element-0c194d1"
+          ],
+          "html": "<div class=\"elementor-element elementor-element-0c194d1 e-flex e-con-boxed e-con e-parent\" data-id=\"0c194d1\" data-element_type=\"container\" data-e-type=\"container\">",
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks",
+          "impact": "moderate"
+        },
+        {
+          "target": [
+            ".elementor-element-d7252ac"
+          ],
+          "html": "<div class=\"elementor-element elementor-element-d7252ac e-flex e-con-boxed e-con e-parent\" data-id=\"d7252ac\" data-element_type=\"container\" data-e-type=\"container\">",
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks",
+          "impact": "moderate"
+        },
+        {
+          "target": [
+            ".elementor-element-15c9b0a"
+          ],
+          "html": "<div class=\"elementor-element elementor-element-15c9b0a e-con-full e-flex e-con e-child\" data-id=\"15c9b0a\" data-element_type=\"container\" data-e-type=\"container\">",
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks",
+          "impact": "moderate"
+        },
+        {
+          "target": [
+            ".elementor-element-d3e6c92"
+          ],
+          "html": "<div class=\"elementor-element elementor-element-d3e6c92 e-con-full e-flex e-con e-parent\" data-id=\"d3e6c92\" data-element_type=\"container\" data-e-type=\"container\" data-settings=\"{\"background_background\":\"classic\"}\">",
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks",
+          "impact": "moderate"
+        },
+        {
+          "target": [
+            ".edac-accessibility-statement"
+          ],
+          "html": "<p class=\"edac-accessibility-statement\">",
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks",
+          "impact": "moderate"
+        }
+      ]
+    },
+    {
+      "url": "https://www.fdotsafetyresources.com/",
+      "ruleId": "role-img-alt",
+      "impact": "serious",
+      "help": "[role=\"img\"] elements must have alternative text",
+      "description": "Ensure [role=\"img\"] elements have alternative text",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.11/role-img-alt?application=axeAPI",
+      "tags": [
+        "cat.text-alternatives",
+        "wcag2a",
+        "wcag111",
+        "section508",
+        "section508.22.a",
+        "TTv5",
+        "TT7.a",
+        "EN-301-549",
+        "EN-9.1.1.1",
+        "ACT",
+        "RGAAv4",
+        "RGAA-1.1.1"
+      ],
+      "nodes": [
+        {
+          "target": [
+            ".swiper-slide-bg"
+          ],
+          "html": "<div class=\"swiper-slide-bg\" role=\"img\" aria-label=\"\"></div>",
+          "failureSummary": "Fix any of the following:\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute",
+          "impact": "serious"
+        }
+      ]
+    },
+    {
+      "url": "https://www.fdotsafetyresources.com/",
+      "ruleId": "skip-link",
+      "impact": "moderate",
+      "help": "The skip-link target should exist and be focusable",
+      "description": "Ensure all skip links have a focusable target",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.11/skip-link?application=axeAPI",
+      "tags": [
+        "cat.keyboard",
+        "best-practice",
+        "RGAAv4",
+        "RGAA-12.7.1"
+      ],
+      "nodes": [
+        {
+          "target": [
+            ".skip-link"
+          ],
+          "html": "<a href=\"#content\" class=\"skip-link screen-reader-text\" data-original-outline=\"\" data-original-offset=\"\" data-original-color=\"\" style=\"text-decoration: underline;\">Skip to the content</a>",
+          "failureSummary": "Fix any of the following:\n  No skip link target",
+          "impact": "moderate"
+        }
+      ]
+    }
+  ]
+}

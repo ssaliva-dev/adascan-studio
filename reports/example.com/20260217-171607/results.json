@@ -1,0 +1,31 @@
+{
+  "metadata": {
+    "site": "https://example.com/",
+    "origin": "https://example.com",
+    "sitemapTried": "https://example.com/sitemap.xml",
+    "discoveryMode": "crawl",
+    "standard": "WCAG 2.2 AA",
+    "startedAt": "2026-02-17T22:16:05.227Z",
+    "finishedAt": "2026-02-17T22:16:07.201Z",
+    "maxPages": 1,
+    "concurrency": 1,
+    "timeoutMs": 15000,
+    "ignoreRobots": false,
+    "toolVersions": {
+      "node": "v23.7.0",
+      "playwright": "1.58.2",
+      "axe-core": "4.11.1",
+      "fast-xml-parser": "4.5.3"
+    }
+  },
+  "pages": [
+    {
+      "url": "https://example.com/",
+      "title": "Example Domain",
+      "statusCode": 200,
+      "loadMs": 499,
+      "error": null
+    }
+  ],
+  "violations": []
+}

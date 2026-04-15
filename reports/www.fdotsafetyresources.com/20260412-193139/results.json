@@ -1,0 +1,785 @@
+{
+  "metadata": {
+    "site": "http://www.fdotsafetyresources.com/",
+    "origin": "http://www.fdotsafetyresources.com",
+    "sitemapTried": "http://www.fdotsafetyresources.com/sitemap.xml",
+    "discoveryMode": "crawl",
+    "standard": "WCAG 2.2 AA",
+    "startedAt": "2026-04-12T19:30:43.041Z",
+    "finishedAt": "2026-04-12T19:31:39.041Z",
+    "maxPages": 50,
+    "concurrency": 3,
+    "effectiveConcurrency": 1,
+    "timeoutMs": 30000,
+    "ignoreRobots": false,
+    "deterministic": true,
+    "findingsFingerprint": "7e792513f1d30fb7",
+    "journeyScan": true,
+    "maxStatesPerPage": 3,
+    "automatedCoverageEstimate": 58,
+    "confidencePotentialWithManual": 80,
+    "toolVersions": {
+      "node": "v24.13.0",
+      "playwright": "1.58.2",
+      "axe-core": "4.11.1",
+      "fast-xml-parser": "4.5.3"
+    }
+  },
+  "pages": [
+    {
+      "url": "http://www.fdotsafetyresources.com/",
+      "title": "FDOT Safety Resources | Campaigning Safety Resources Website",
+      "statusCode": 200,
+      "loadMs": 1680,
+      "error": null,
+      "statesScanned": 0,
+      "stateViolations": 0
+    },
+    {
+      "url": "https://fdotsafetyresources.com/",
+      "title": "FDOT Safety Resources | Campaigning Safety Resources Website",
+      "statusCode": 200,
+      "loadMs": 204,
+      "error": null,
+      "statesScanned": 0,
+      "stateViolations": 0
+    },
+    {
+      "url": "https://fdotsafetyresources.com/alert-today/2024-e-blast-3",
+      "title": "2024 E-Blast | FDOT Safety Resources",
+      "statusCode": 200,
+      "loadMs": 455,
+      "error": null,
+      "statesScanned": 0,
+      "stateViolations": 0
+    },
+    {
+      "url": "https://fdotsafetyresources.com/alert-today/2024-posters",
+      "title": "2024 Posters | FDOT Safety Resources",
+      "statusCode": 200,
+      "loadMs": 422,
+      "error": null,
+      "statesScanned": 0,
+      "stateViolations": 0
+    },
+    {
+      "url": "https://fdotsafetyresources.com/alert-today/2024-tip-cards",
+      "title": "2024 Tip Cards | FDOT Safety Resources",
+      "statusCode": 200,
+      "loadMs": 422,
+      "error": null,
+      "statesScanned": 0,
+      "stateViolations": 0
+    },
+    {
+      "url": "https://fdotsafetyresources.com/alert-today/2025-eblast",
+      "title": "2025 Eblast | FDOT Safety Resources",
+      "statusCode": 200,
+      "loadMs": 430,
+      "error": null,
+      "statesScanned": 0,
+      "stateViolations": 0
+    },
+    {
+      "url": "https://fdotsafetyresources.com/alert-today/2025-posters",
+      "title": "2025 Posters | FDOT Safety Resources",
+      "statusCode": 200,
+      "loadMs": 439,
+      "error": null,
+      "statesScanned": 0,
+      "stateViolations": 0
+    },
+    {
+      "url": "https://fdotsafetyresources.com/alert-today/2025-press-release",
+      "title": "2025 Press Release | FDOT Safety Resources",
+      "statusCode": 200,
+      "loadMs": 396,
+      "error": null,
+      "statesScanned": 0,
+      "stateViolations": 0
+    },
+    {
+      "url": "https://fdotsafetyresources.com/alert-today/2025-social-media-post-schedule",
+      "title": "2025 Social Media Post & Schedule | FDOT Safety Resources",
+      "statusCode": 200,
+      "loadMs": 452,
+      "error": null,
+      "statesScanned": 0,
+      "stateViolations": 0
+    },
+    {
+      "url": "https://fdotsafetyresources.com/alert-today/2025-tip-cards",
+      "title": "2025 Tip Cards | FDOT Safety Resources",
+      "statusCode": 200,
+      "loadMs": 432,
+      "error": null,
+      "statesScanned": 0,
+      "stateViolations": 0
+    },
+    {
+      "url": "https://fdotsafetyresources.com/alert-today/alert-today-alive-tomorrow",
+      "title": "Alert Today Alive Tomorrow Campaign | FDOT Safety Resources",
+      "statusCode": 200,
+      "loadMs": 558,
+      "error": null,
+      "statesScanned": 0,
+      "stateViolations": 0
+    },
+    {
+      "url": "https://fdotsafetyresources.com/alert-today/alert-today-alive-tomorrow-campaign-summary-report-2023",
+      "title": "Alert Today, Alive Tomorrow Campaign Summary Report 2023 | FDOT Safety Resources",
+      "statusCode": 200,
+      "loadMs": 409,
+      "error": null,
+      "statesScanned": 0,
+      "stateViolations": 0
+    },
+    {
+      "url": "https://fdotsafetyresources.com/alert-today/alert-today-alive-tomorrow-campaign-summary-report-2024",
+      "title": "Alert Today, Alive Tomorrow Campaign Summary Report 2024 | FDOT Safety Resources",
+      "statusCode": 200,
+      "loadMs": 516,
+      "error": null,
+      "statesScanned": 0,
+      "stateViolations": 0
+    },
+    {
+      "url": "https://fdotsafetyresources.com/alert-today/campaign-summary-report-2025-2",
+      "title": "Campaign Summary Report 2025 | FDOT Safety Resources",
+      "statusCode": 200,
+      "loadMs": 493,
+      "error": null,
+      "statesScanned": 0,
+      "stateViolations": 0
+    },
+    {
+      "url": "https://fdotsafetyresources.com/alert-today/digital-ads",
+      "title": "Digital Ads | FDOT Safety Resources",
+      "statusCode": 200,
+      "loadMs": 686,
+      "error": null,
+      "statesScanned": 0,
+      "stateViolations": 0
+    },
+    {
+      "url": "https://fdotsafetyresources.com/alert-today/e-blast-2023",
+      "title": "E-blast 2023 | FDOT Safety Resources",
+      "statusCode": 200,
+      "loadMs": 483,
+      "error": null,
+      "statesScanned": 0,
+      "stateViolations": 0
+    },
+    {
+      "url": "https://fdotsafetyresources.com/alert-today/eblast-2-7",
+      "title": "E-Blasts | FDOT Safety Resources",
+      "statusCode": 200,
+      "loadMs": 433,
+      "error": null,
+      "statesScanned": 0,
+      "stateViolations": 0
+    },
+    {
+      "url": "https://fdotsafetyresources.com/alert-today/event-calendars",
+      "title": "Event Calendars | FDOT Safety Resources",
+      "statusCode": 200,
+      "loadMs": 425,
+      "error": null,
+      "statesScanned": 0,
+      "stateViolations": 0
+    },
+    {
+      "url": "https://fdotsafetyresources.com/alert-today/press-release-2",
+      "title": "Press Release | FDOT Safety Resources",
+      "statusCode": 200,
+      "loadMs": 439,
+      "error": null,
+      "statesScanned": 0,
+      "stateViolations": 0
+    },
+    {
+      "url": "https://fdotsafetyresources.com/alert-today/press-release-2023",
+      "title": "Press Release 2023 | FDOT Safety Resources",
+      "statusCode": 200,
+      "loadMs": 493,
+      "error": null,
+      "statesScanned": 0,
+      "stateViolations": 0
+    },
+    {
+      "url": "https://fdotsafetyresources.com/alert-today/press-release-2024",
+      "title": "Press Release 2024 | FDOT Safety Resources",
+      "statusCode": 200,
+      "loadMs": 443,
+      "error": null,
+      "statesScanned": 0,
+      "stateViolations": 0
+    },
+    {
+      "url": "https://fdotsafetyresources.com/alert-today/psa-3",
+      "title": "PSA | FDOT Safety Resources",
+      "statusCode": 200,
+      "loadMs": 943,
+      "error": null,
+      "statesScanned": 0,
+      "stateViolations": 0
+    },
+    {
+      "url": "https://fdotsafetyresources.com/alert-today/social-media-2023",
+      "title": "Social Media 2023 | FDOT Safety Resources",
+      "statusCode": 200,
+      "loadMs": 411,
+      "error": null,
+      "statesScanned": 0,
+      "stateViolations": 0
+    },
+    {
+      "url": "https://fdotsafetyresources.com/alert-today/social-media-post-schedule-2024",
+      "title": "Social Media Post & Schedule 2024 | FDOT Safety Resources",
+      "statusCode": 200,
+      "loadMs": 416,
+      "error": null,
+      "statesScanned": 0,
+      "stateViolations": 0
+    },
+    {
+      "url": "https://fdotsafetyresources.com/alert-today/social-media-posts",
+      "title": "Social Media Posts & Schedules | FDOT Safety Resources",
+      "statusCode": 200,
+      "loadMs": 421,
+      "error": null,
+      "statesScanned": 0,
+      "stateViolations": 0
+    },
+    {
+      "url": "https://fdotsafetyresources.com/alert-today/summary-reports",
+      "title": "Summary Reports | FDOT Safety Resources",
+      "statusCode": 200,
+      "loadMs": 428,
+      "error": null,
+      "statesScanned": 0,
+      "stateViolations": 0
+    },
+    {
+      "url": "https://fdotsafetyresources.com/alert-today/tip-card",
+      "title": "Tip Cards | FDOT Safety Resources",
+      "statusCode": 200,
+      "loadMs": 407,
+      "error": null,
+      "statesScanned": 0,
+      "stateViolations": 0
+    },
+    {
+      "url": "https://fdotsafetyresources.com/alert-today/yield-to-pedestrians-when-making-left-or-right-hand-turns",
+      "title": "Posters | FDOT Safety Resources",
+      "statusCode": 200,
+      "loadMs": 428,
+      "error": null,
+      "statesScanned": 0,
+      "stateViolations": 0
+    },
+    {
+      "url": "https://fdotsafetyresources.com/become-a-fdot-district-six-partner",
+      "title": "Become a FDOT District Six Partner | FDOT Safety Resources",
+      "statusCode": 200,
+      "loadMs": 469,
+      "error": null,
+      "statesScanned": 0,
+      "stateViolations": 0
+    },
+    {
+      "url": "https://fdotsafetyresources.com/campaigns",
+      "title": "Campaigns | FDOT Safety Resources",
+      "statusCode": 200,
+      "loadMs": 441,
+      "error": null,
+      "statesScanned": 0,
+      "stateViolations": 0
+    },
+    {
+      "url": "https://fdotsafetyresources.com/contact",
+      "title": "Contact | FDOT Safety Resources",
+      "statusCode": 200,
+      "loadMs": 466,
+      "error": null,
+      "statesScanned": 0,
+      "stateViolations": 0
+    },
+    {
+      "url": "https://fdotsafetyresources.com/ctst",
+      "title": "Community Traffic Safety Team (CTST) | FDOT Safety Resources",
+      "statusCode": 200,
+      "loadMs": 551,
+      "error": null,
+      "statesScanned": 0,
+      "stateViolations": 0
+    },
+    {
+      "url": "https://fdotsafetyresources.com/ctst/community-traffic-safety-team-ctst",
+      "title": "Community Traffic Safety Team (CTST) | FDOT Safety Resources",
+      "statusCode": 200,
+      "loadMs": 1405,
+      "error": null,
+      "statesScanned": 0,
+      "stateViolations": 0
+    },
+    {
+      "url": "https://fdotsafetyresources.com/ctst/ctst-interactive-map",
+      "title": "Interactive CTST & Transportation Projects Map | FDOT Safety Resources",
+      "statusCode": 200,
+      "loadMs": 479,
+      "error": null,
+      "statesScanned": 0,
+      "stateViolations": 0
+    },
+    {
+      "url": "https://fdotsafetyresources.com/current-campaigns/operation-s-t-r-i-d-e",
+      "title": "Operation S.T.R.I.D.E. | FDOT Safety Resources",
+      "statusCode": 200,
+      "loadMs": 430,
+      "error": null,
+      "statesScanned": 0,
+      "stateViolations": 0
+    },
+    {
+      "url": "https://fdotsafetyresources.com/current-campaigns/ride-smart-florida",
+      "title": "Ride Smart Florida | FDOT Safety Resources",
+      "statusCode": 200,
+      "loadMs": 465,
+      "error": null,
+      "statesScanned": 0,
+      "stateViolations": 0
+    },
+    {
+      "url": "https://fdotsafetyresources.com/drivesafe/2023-campaign-summary-reports",
+      "title": "2023 Campaign Summary Reports | FDOT Safety Resources",
+      "statusCode": 200,
+      "loadMs": 440,
+      "error": null,
+      "statesScanned": 0,
+      "stateViolations": 0
+    },
+    {
+      "url": "https://fdotsafetyresources.com/drivesafe/2023-e-blast",
+      "title": "2023 E-Blast | FDOT Safety Resources",
+      "statusCode": 200,
+      "loadMs": 522,
+      "error": null,
+      "statesScanned": 0,
+      "stateViolations": 0
+    },
+    {
+      "url": "https://fdotsafetyresources.com/drivesafe/2024-campaign-summary-reports",
+      "title": "2024 Campaign Summary Reports | FDOT Safety Resources",
+      "statusCode": 200,
+      "loadMs": 712,
+      "error": null,
+      "statesScanned": 0,
+      "stateViolations": 0
+    },
+    {
+      "url": "https://fdotsafetyresources.com/drivesafe/2024-e-blast",
+      "title": "2024 E-Blast | FDOT Safety Resources",
+      "statusCode": 200,
+      "loadMs": 415,
+      "error": null,
+      "statesScanned": 0,
+      "stateViolations": 0
+    },
+    {
+      "url": "https://fdotsafetyresources.com/drivesafe/2024-kick-off-meeting",
+      "title": "2024 Kick-Off Meeting | FDOT Safety Resources",
+      "statusCode": 200,
+      "loadMs": 463,
+      "error": null,
+      "statesScanned": 0,
+      "stateViolations": 0
+    },
+    {
+      "url": "https://fdotsafetyresources.com/drivesafe/banners",
+      "title": "Banners | FDOT Safety Resources",
+      "statusCode": 200,
+      "loadMs": 504,
+      "error": null,
+      "statesScanned": 0,
+      "stateViolations": 0
+    },
+    {
+      "url": "https://fdotsafetyresources.com/drivesafe/banners/%20",
+      "title": "Banners | FDOT Safety Resources",
+      "statusCode": 200,
+      "loadMs": 425,
+      "error": null,
+      "statesScanned": 0,
+      "stateViolations": 0
+    },
+    {
+      "url": "https://fdotsafetyresources.com/drivesafe/campaign-summary-reports-2",
+      "title": "Campaign Summary Reports | FDOT Safety Resources",
+      "statusCode": 200,
+      "loadMs": 413,
+      "error": null,
+      "statesScanned": 0,
+      "stateViolations": 0
+    },
+    {
+      "url": "https://fdotsafetyresources.com/drivesafe/drive-safe-2023-press-release",
+      "title": "Drive Safe 2023 Press Release | FDOT Safety Resources",
+      "statusCode": 200,
+      "loadMs": 481,
+      "error": null,
+      "statesScanned": 0,
+      "stateViolations": 0
+    },
+    {
+      "url": "https://fdotsafetyresources.com/drivesafe/drive-safe-2024-press-release",
+      "title": "Drive Safe 2024 Press Release | FDOT Safety Resources",
+      "statusCode": 200,
+      "loadMs": 395,
+      "error": null,
+      "statesScanned": 0,
+      "stateViolations": 0
+    },
+    {
+      "url": "https://fdotsafetyresources.com/drivesafe/drive-safe-campaign",
+      "title": "Drive Safe Campaign | FDOT Safety Resources",
+      "statusCode": 200,
+      "loadMs": 479,
+      "error": null,
+      "statesScanned": 0,
+      "stateViolations": 0
+    },
+    {
+      "url": "https://fdotsafetyresources.com/drivesafe/e-blast",
+      "title": "Kick-Off Meetings | FDOT Safety Resources",
+      "statusCode": 200,
+      "loadMs": 495,
+      "error": null,
+      "statesScanned": 0,
+      "stateViolations": 0
+    },
+    {
+      "url": "https://fdotsafetyresources.com/drivesafe/e-blast-2",
+      "title": "E-Blast | FDOT Safety Resources",
+      "statusCode": 200,
+      "loadMs": 428,
+      "error": null,
+      "statesScanned": 0,
+      "stateViolations": 0
+    },
+    {
+      "url": "https://fdotsafetyresources.com/drivesafe/press-release",
+      "title": "Press Release | FDOT Safety Resources",
+      "statusCode": 200,
+      "loadMs": 429,
+      "error": null,
+      "statesScanned": 0,
+      "stateViolations": 0
+    }
+  ],
+  "violations": [
+    {
+      "url": "https://fdotsafetyresources.com/become-a-fdot-district-six-partner",
+      "ruleId": "link-name",
+      "impact": "serious",
+      "help": "Links must have discernible text",
+      "description": "Ensure links have discernible text",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.11/link-name?application=axeAPI",
+      "tags": [
+        "act",
+        "cat.name-role-value",
+        "en-301-549",
+        "en-9.2.4.4",
+        "en-9.4.1.2",
+        "rgaa-6.2.1",
+        "rgaav4",
+        "section508",
+        "section508.22.a",
+        "tt6.a",
+        "ttv5",
+        "wcag244",
+        "wcag2a",
+        "wcag412"
+      ],
+      "nodes": [
+        {
+          "target": [
+            ".powered-by"
+          ],
+          "html": "<a class=\"powered-by edac-removed-target-blank\" href=\"http://formcraft-wp.com?source=pb\" data-original-outline=\"\" data-original-offset=\"\" data-original-color=\"\" style=\"text-decoration: underline;\"></a>",
+          "failureSummary": "Fix all of the following: Element is in tab order and does not have accessible text Fix any of the following: Element does not have text that is visible to screen readers aria-label attribute does not exist or is empty aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty Element has no title attribute",
+          "impact": "serious"
+        }
+      ]
+    },
+    {
+      "url": "https://fdotsafetyresources.com/alert-today/alert-today-alive-tomorrow",
+      "ruleId": "target-size",
+      "impact": "serious",
+      "help": "All touch targets must be 24px large, or leave sufficient space",
+      "description": "Ensure touch targets have sufficient size and space",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.11/target-size?application=axeAPI",
+      "tags": [
+        "cat.sensory-and-visual-cues",
+        "wcag22aa",
+        "wcag258"
+      ],
+      "nodes": [
+        {
+          "target": [
+            ".elementor-element-286ecd1 > .elementor-widget-container > h2 > a[data-original-outline=\"\"][data-original-offset=\"\"][data-original-color=\"\"]"
+          ],
+          "html": "<a href=\"https://fdotsafetyresources.com/alert-today/tip-card/\" data-original-outline=\"\" data-original-offset=\"\" data-original-color=\"\" style=\"text-decoration: underline;\">Tip Cards</a>",
+          "failureSummary": "Fix any of the following: Target has insufficient size (70px by 16px, should be at least 24px by 24px) Target has insufficient space to its closest neighbors. Safe clickable space has a diameter of 16px instead of at least 24px.",
+          "impact": "serious"
+        },
+        {
+          "target": [
+            ".elementor-element-8c4fde6 > .elementor-widget-container > h2 > a[data-original-outline=\"\"][data-original-offset=\"\"][data-original-color=\"\"]"
+          ],
+          "html": "<a href=\"https://fdotsafetyresources.com/alert-today/eblast-2-7/\" data-original-outline=\"\" data-original-offset=\"\" data-original-color=\"\" style=\"text-decoration: underline;\">E-Blast</a>",
+          "failureSummary": "Fix any of the following: Target has insufficient size (54px by 16px, should be at least 24px by 24px) Target has insufficient space to its closest neighbors. Safe clickable space has a diameter of 16px instead of at least 24px.",
+          "impact": "serious"
+        }
+      ]
+    }
+  ],
+  "groupedIssues": [
+    {
+      "ruleId": "target-size",
+      "impact": "serious",
+      "help": "All touch targets must be 24px large, or leave sufficient space",
+      "description": "Ensure touch targets have sufficient size and space",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.11/target-size?application=axeAPI",
+      "tags": [
+        "cat.sensory-and-visual-cues",
+        "wcag22aa",
+        "wcag258"
+      ],
+      "wcagTags": [
+        "wcag22aa",
+        "wcag258"
+      ],
+      "totalOccurrences": 2,
+      "pagesAffected": 1,
+      "pageCoverage": 0.02,
+      "topPages": [
+        {
+          "url": "https://fdotsafetyresources.com/alert-today/alert-today-alive-tomorrow",
+          "occurrences": 2
+        }
+      ],
+      "occurrences": [
+        {
+          "url": "https://fdotsafetyresources.com/alert-today/alert-today-alive-tomorrow",
+          "selectors": [
+            ".elementor-element-286ecd1 > .elementor-widget-container > h2 > a[data-original-outline=\"\"][data-original-offset=\"\"][data-original-color=\"\"]"
+          ],
+          "html": "<a href=\"https://fdotsafetyresources.com/alert-today/tip-card/\" data-original-outline=\"\" data-original-offset=\"\" data-original-color=\"\" style=\"text-decoration: underline;\">Tip Cards</a>",
+          "failureSummary": "Fix any of the following: Target has insufficient size (70px by 16px, should be at least 24px by 24px) Target has insufficient space to its closest neighbors. Safe clickable space has a diameter of 16px instead of at least 24px."
+        },
+        {
+          "url": "https://fdotsafetyresources.com/alert-today/alert-today-alive-tomorrow",
+          "selectors": [
+            ".elementor-element-8c4fde6 > .elementor-widget-container > h2 > a[data-original-outline=\"\"][data-original-offset=\"\"][data-original-color=\"\"]"
+          ],
+          "html": "<a href=\"https://fdotsafetyresources.com/alert-today/eblast-2-7/\" data-original-outline=\"\" data-original-offset=\"\" data-original-color=\"\" style=\"text-decoration: underline;\">E-Blast</a>",
+          "failureSummary": "Fix any of the following: Target has insufficient size (54px by 16px, should be at least 24px by 24px) Target has insufficient space to its closest neighbors. Safe clickable space has a diameter of 16px instead of at least 24px."
+        }
+      ]
+    },
+    {
+      "ruleId": "link-name",
+      "impact": "serious",
+      "help": "Links must have discernible text",
+      "description": "Ensure links have discernible text",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.11/link-name?application=axeAPI",
+      "tags": [
+        "act",
+        "cat.name-role-value",
+        "en-301-549",
+        "en-9.2.4.4",
+        "en-9.4.1.2",
+        "rgaa-6.2.1",
+        "rgaav4",
+        "section508",
+        "section508.22.a",
+        "tt6.a",
+        "ttv5",
+        "wcag244",
+        "wcag2a",
+        "wcag412"
+      ],
+      "wcagTags": [
+        "wcag244",
+        "wcag2a",
+        "wcag412"
+      ],
+      "totalOccurrences": 1,
+      "pagesAffected": 1,
+      "pageCoverage": 0.02,
+      "topPages": [
+        {
+          "url": "https://fdotsafetyresources.com/become-a-fdot-district-six-partner",
+          "occurrences": 1
+        }
+      ],
+      "occurrences": [
+        {
+          "url": "https://fdotsafetyresources.com/become-a-fdot-district-six-partner",
+          "selectors": [
+            ".powered-by"
+          ],
+          "html": "<a class=\"powered-by edac-removed-target-blank\" href=\"http://formcraft-wp.com?source=pb\" data-original-outline=\"\" data-original-offset=\"\" data-original-color=\"\" style=\"text-decoration: underline;\"></a>",
+          "failureSummary": "Fix all of the following: Element is in tab order and does not have accessible text Fix any of the following: Element does not have text that is visible to screen readers aria-label attribute does not exist or is empty aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty Element has no title attribute"
+        }
+      ]
+    }
+  ],
+  "score": 98,
+  "fixOnce": [],
+  "fixFirst": [
+    {
+      "ruleId": "target-size",
+      "impact": "serious",
+      "pagesAffected": 1,
+      "totalOccurrences": 2,
+      "priorityScore": 12,
+      "guidance": "Resolve: All touch targets must be 24px large, or leave sufficient space. Apply fixes in reusable templates where possible.",
+      "help": "All touch targets must be 24px large, or leave sufficient space",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.11/target-size?application=axeAPI"
+    },
+    {
+      "ruleId": "link-name",
+      "impact": "serious",
+      "pagesAffected": 1,
+      "totalOccurrences": 1,
+      "priorityScore": 6,
+      "guidance": "Ensure link text is descriptive and unique for repeated link components.",
+      "help": "Links must have discernible text",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.11/link-name?application=axeAPI"
+    }
+  ],
+  "journeySummary": {
+    "pagesWithStateScans": 0,
+    "statesScanned": 0,
+    "stateViolations": 0
+  },
+  "waiverSummary": {
+    "enabled": false,
+    "sourcePath": null,
+    "rulesLoaded": 0,
+    "rulesExpired": 0,
+    "suppressedViolations": 0,
+    "suppressedOccurrences": 0,
+    "matchedRuleIds": []
+  },
+  "coverageSummary": {
+    "discoveryMode": "crawl",
+    "sitemapUrlsDiscovered": 0,
+    "crawlLinksDiscovered": 239,
+    "pagesQueued": 50,
+    "pagesScanned": 50,
+    "pagesErrored": 0,
+    "pagesBlockedByRobots": 0,
+    "queueExhausted": false,
+    "maxPagesReached": true
+  },
+  "manualChecklist": [
+    {
+      "id": "keyboard-nav",
+      "title": "Keyboard-only Navigation",
+      "why": "Automation cannot fully validate natural tab order and workflow usability.",
+      "howToTest": "Tab through top navigation, menus, forms, and CTA buttons on key pages. Confirm logical order and no keyboard traps.",
+      "sampleUrls": [
+        "http://www.fdotsafetyresources.com/",
+        "https://fdotsafetyresources.com/",
+        "https://fdotsafetyresources.com/alert-today/2024-e-blast-3",
+        "https://fdotsafetyresources.com/alert-today/2024-posters",
+        "https://fdotsafetyresources.com/alert-today/2024-tip-cards"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "screen-reader",
+      "title": "Screen Reader Smoke Test",
+      "why": "Semantic correctness does not guarantee understandable spoken output.",
+      "howToTest": "Using NVDA/JAWS/VoiceOver, verify page title, heading structure, landmark announcements, link names, and form labels.",
+      "sampleUrls": [
+        "http://www.fdotsafetyresources.com/",
+        "https://fdotsafetyresources.com/",
+        "https://fdotsafetyresources.com/alert-today/2024-e-blast-3",
+        "https://fdotsafetyresources.com/alert-today/2024-posters",
+        "https://fdotsafetyresources.com/alert-today/2024-tip-cards"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "focus-visible",
+      "title": "Visible Focus Indicator",
+      "why": "Focus visibility quality often requires visual/manual verification.",
+      "howToTest": "Tab through interactive components and verify focus ring contrast, persistence, and clarity on all themes/components.",
+      "sampleUrls": [
+        "http://www.fdotsafetyresources.com/",
+        "https://fdotsafetyresources.com/",
+        "https://fdotsafetyresources.com/alert-today/2024-e-blast-3",
+        "https://fdotsafetyresources.com/alert-today/2024-posters",
+        "https://fdotsafetyresources.com/alert-today/2024-tip-cards"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "forms-errors",
+      "title": "Forms, Validation, and Error Recovery",
+      "why": "Error messaging quality and recovery paths are not fully machine-detectable.",
+      "howToTest": "Submit forms with invalid input and verify clear error text, field association, focus movement, and correction flow.",
+      "sampleUrls": [
+        "http://www.fdotsafetyresources.com/",
+        "https://fdotsafetyresources.com/",
+        "https://fdotsafetyresources.com/alert-today/2024-e-blast-3",
+        "https://fdotsafetyresources.com/alert-today/2024-posters",
+        "https://fdotsafetyresources.com/alert-today/2024-tip-cards"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "dynamic-content",
+      "title": "Dynamic UI States (menus/modals/accordions)",
+      "why": "Interaction states may still have accessibility issues beyond initial page load.",
+      "howToTest": "Open/close menus, modals, tabs, and accordions. Verify focus trap/return, escape behavior, and state announcements.",
+      "sampleUrls": [
+        "http://www.fdotsafetyresources.com/",
+        "https://fdotsafetyresources.com/",
+        "https://fdotsafetyresources.com/alert-today/2024-e-blast-3",
+        "https://fdotsafetyresources.com/alert-today/2024-posters",
+        "https://fdotsafetyresources.com/alert-today/2024-tip-cards"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "meaning-quality",
+      "title": "Content Meaning Quality",
+      "why": "Alt text accuracy, instruction clarity, and wording quality require human judgment.",
+      "howToTest": "Review images, link text, headings, and instructions for clarity, context, and avoidance of ambiguous wording.",
+      "sampleUrls": [
+        "http://www.fdotsafetyresources.com/",
+        "https://fdotsafetyresources.com/",
+        "https://fdotsafetyresources.com/alert-today/2024-e-blast-3",
+        "https://fdotsafetyresources.com/alert-today/2024-posters",
+        "https://fdotsafetyresources.com/alert-today/2024-tip-cards"
+      ],
+      "status": "pending"
+    }
+  ],
+  "scanDelta": {
+    "status": "compared",
+    "previousRunId": "20260412-184404",
+    "previousFinishedAt": "2026-04-12T18:44:04.503Z",
+    "introducedRules": [],
+    "resolvedRules": [
+      "aria-required-children"
+    ],
+    "changedRules": [],
+    "unchangedRules": 2
+  }
+}

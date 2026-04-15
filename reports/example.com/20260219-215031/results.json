@@ -1,0 +1,140 @@
+{
+  "metadata": {
+    "site": "https://example.com/",
+    "origin": "https://example.com",
+    "sitemapTried": "https://example.com/sitemap.xml",
+    "discoveryMode": "crawl",
+    "standard": "WCAG 2.2 AA",
+    "startedAt": "2026-02-20T02:50:30.042Z",
+    "finishedAt": "2026-02-20T02:50:31.861Z",
+    "maxPages": 1,
+    "concurrency": 1,
+    "effectiveConcurrency": 1,
+    "timeoutMs": 20000,
+    "ignoreRobots": false,
+    "deterministic": true,
+    "findingsFingerprint": "e96da2c0d27db5a4",
+    "journeyScan": true,
+    "maxStatesPerPage": 3,
+    "automatedCoverageEstimate": 42,
+    "confidencePotentialWithManual": 64,
+    "toolVersions": {
+      "node": "v23.7.0",
+      "playwright": "1.58.2",
+      "axe-core": "4.11.1",
+      "fast-xml-parser": "4.5.3"
+    }
+  },
+  "pages": [
+    {
+      "url": "https://example.com/",
+      "title": "Example Domain",
+      "statusCode": 200,
+      "loadMs": 354,
+      "error": null,
+      "statesScanned": 0,
+      "stateViolations": 0
+    }
+  ],
+  "violations": [],
+  "groupedIssues": [],
+  "score": 100,
+  "fixOnce": [],
+  "fixFirst": [],
+  "journeySummary": {
+    "pagesWithStateScans": 0,
+    "statesScanned": 0,
+    "stateViolations": 0
+  },
+  "waiverSummary": {
+    "enabled": false,
+    "sourcePath": null,
+    "rulesLoaded": 0,
+    "rulesExpired": 0,
+    "suppressedViolations": 0,
+    "suppressedOccurrences": 0,
+    "matchedRuleIds": []
+  },
+  "coverageSummary": {
+    "discoveryMode": "crawl",
+    "sitemapUrlsDiscovered": 0,
+    "crawlLinksDiscovered": 0,
+    "pagesQueued": 1,
+    "pagesScanned": 1,
+    "pagesErrored": 0,
+    "pagesBlockedByRobots": 0,
+    "queueExhausted": false,
+    "maxPagesReached": true
+  },
+  "manualChecklist": [
+    {
+      "id": "keyboard-nav",
+      "title": "Keyboard-only Navigation",
+      "why": "Automation cannot fully validate natural tab order and workflow usability.",
+      "howToTest": "Tab through top navigation, menus, forms, and CTA buttons on key pages. Confirm logical order and no keyboard traps.",
+      "sampleUrls": [
+        "https://example.com/"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "screen-reader",
+      "title": "Screen Reader Smoke Test",
+      "why": "Semantic correctness does not guarantee understandable spoken output.",
+      "howToTest": "Using NVDA/JAWS/VoiceOver, verify page title, heading structure, landmark announcements, link names, and form labels.",
+      "sampleUrls": [
+        "https://example.com/"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "focus-visible",
+      "title": "Visible Focus Indicator",
+      "why": "Focus visibility quality often requires visual/manual verification.",
+      "howToTest": "Tab through interactive components and verify focus ring contrast, persistence, and clarity on all themes/components.",
+      "sampleUrls": [
+        "https://example.com/"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "forms-errors",
+      "title": "Forms, Validation, and Error Recovery",
+      "why": "Error messaging quality and recovery paths are not fully machine-detectable.",
+      "howToTest": "Submit forms with invalid input and verify clear error text, field association, focus movement, and correction flow.",
+      "sampleUrls": [
+        "https://example.com/"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "dynamic-content",
+      "title": "Dynamic UI States (menus/modals/accordions)",
+      "why": "Interaction states may still have accessibility issues beyond initial page load.",
+      "howToTest": "Open/close menus, modals, tabs, and accordions. Verify focus trap/return, escape behavior, and state announcements.",
+      "sampleUrls": [
+        "https://example.com/"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "meaning-quality",
+      "title": "Content Meaning Quality",
+      "why": "Alt text accuracy, instruction clarity, and wording quality require human judgment.",
+      "howToTest": "Review images, link text, headings, and instructions for clarity, context, and avoidance of ambiguous wording.",
+      "sampleUrls": [
+        "https://example.com/"
+      ],
+      "status": "pending"
+    }
+  ],
+  "scanDelta": {
+    "status": "compared",
+    "previousRunId": "20260219-203830",
+    "previousFinishedAt": "2026-02-20T01:38:30.175Z",
+    "introducedRules": [],
+    "resolvedRules": [],
+    "changedRules": [],
+    "unchangedRules": 0
+  }
+}

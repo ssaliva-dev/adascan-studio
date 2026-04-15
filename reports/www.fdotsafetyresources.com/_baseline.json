@@ -1,0 +1,27 @@
+{
+  "site": "https://www.fdotsafetyresources.com/",
+  "generatedAt": "2026-02-20T01:58:25.441Z",
+  "findingsFingerprint": "36aeba5054be541d",
+  "pagesScanned": 2,
+  "violationsCaptured": 6,
+  "rules": [
+    {
+      "ruleId": "aria-required-attr",
+      "impact": "critical",
+      "pagesAffected": 2,
+      "totalOccurrences": 2
+    },
+    {
+      "ruleId": "aria-required-children",
+      "impact": "critical",
+      "pagesAffected": 2,
+      "totalOccurrences": 4
+    },
+    {
+      "ruleId": "role-img-alt",
+      "impact": "serious",
+      "pagesAffected": 2,
+      "totalOccurrences": 2
+    }
+  ]
+}

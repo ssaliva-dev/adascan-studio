@@ -1,0 +1,196 @@
+{
+  "metadata": {
+    "site": "https://lifeextension.com/",
+    "origin": "https://lifeextension.com",
+    "sitemapTried": "https://lifeextension.com/sitemap.xml",
+    "discoveryMode": "crawl",
+    "standard": "WCAG 2.2 AA",
+    "startedAt": "2026-02-18T20:40:38.071Z",
+    "finishedAt": "2026-02-18T20:40:39.728Z",
+    "maxPages": 50,
+    "concurrency": 3,
+    "effectiveConcurrency": 1,
+    "timeoutMs": 30000,
+    "ignoreRobots": false,
+    "deterministic": true,
+    "findingsFingerprint": "c2a484d03f28a862",
+    "journeyScan": true,
+    "maxStatesPerPage": 3,
+    "automatedCoverageEstimate": 42,
+    "confidencePotentialWithManual": 64,
+    "toolVersions": {
+      "node": "v24.13.0",
+      "playwright": "1.58.2",
+      "axe-core": "4.11.1",
+      "fast-xml-parser": "4.5.3"
+    }
+  },
+  "pages": [
+    {
+      "url": "https://lifeextension.com/",
+      "title": "Access Denied",
+      "statusCode": 403,
+      "loadMs": 250,
+      "error": "HTTP 403",
+      "statesScanned": 0,
+      "stateViolations": 0
+    }
+  ],
+  "violations": [
+    {
+      "url": "https://lifeextension.com/",
+      "ruleId": "html-has-lang",
+      "impact": "serious",
+      "help": "<html> element must have a lang attribute",
+      "description": "Ensure every HTML document has a lang attribute",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.11/html-has-lang?application=axeAPI",
+      "tags": [
+        "act",
+        "cat.language",
+        "en-301-549",
+        "en-9.3.1.1",
+        "rgaa-8.3.1",
+        "rgaav4",
+        "tt11.a",
+        "ttv5",
+        "wcag2a",
+        "wcag311"
+      ],
+      "nodes": [
+        {
+          "target": [
+            "html"
+          ],
+          "html": "<html>",
+          "failureSummary": "Fix any of the following: The <html> element does not have a lang attribute",
+          "impact": "serious"
+        }
+      ]
+    }
+  ],
+  "groupedIssues": [
+    {
+      "ruleId": "html-has-lang",
+      "impact": "serious",
+      "help": "<html> element must have a lang attribute",
+      "description": "Ensure every HTML document has a lang attribute",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.11/html-has-lang?application=axeAPI",
+      "tags": [
+        "act",
+        "cat.language",
+        "en-301-549",
+        "en-9.3.1.1",
+        "rgaa-8.3.1",
+        "rgaav4",
+        "tt11.a",
+        "ttv5",
+        "wcag2a",
+        "wcag311"
+      ],
+      "wcagTags": [
+        "wcag2a",
+        "wcag311"
+      ],
+      "totalOccurrences": 1,
+      "pagesAffected": 1,
+      "pageCoverage": 1,
+      "topPages": [
+        {
+          "url": "https://lifeextension.com/",
+          "occurrences": 1
+        }
+      ],
+      "occurrences": [
+        {
+          "url": "https://lifeextension.com/",
+          "selectors": [
+            "html"
+          ],
+          "html": "<html>",
+          "failureSummary": "Fix any of the following: The <html> element does not have a lang attribute"
+        }
+      ]
+    }
+  ],
+  "score": 97,
+  "fixOnce": [],
+  "fixFirst": [
+    {
+      "ruleId": "html-has-lang",
+      "impact": "serious",
+      "pagesAffected": 1,
+      "totalOccurrences": 1,
+      "priorityScore": 6,
+      "guidance": "Resolve: <html> element must have a lang attribute. Apply fixes in reusable templates where possible.",
+      "help": "<html> element must have a lang attribute",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.11/html-has-lang?application=axeAPI"
+    }
+  ],
+  "journeySummary": {
+    "pagesWithStateScans": 0,
+    "statesScanned": 0,
+    "stateViolations": 0
+  },
+  "manualChecklist": [
+    {
+      "id": "keyboard-nav",
+      "title": "Keyboard-only Navigation",
+      "why": "Automation cannot fully validate natural tab order and workflow usability.",
+      "howToTest": "Tab through top navigation, menus, forms, and CTA buttons on key pages. Confirm logical order and no keyboard traps.",
+      "sampleUrls": [
+        "https://lifeextension.com/"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "screen-reader",
+      "title": "Screen Reader Smoke Test",
+      "why": "Semantic correctness does not guarantee understandable spoken output.",
+      "howToTest": "Using NVDA/JAWS/VoiceOver, verify page title, heading structure, landmark announcements, link names, and form labels.",
+      "sampleUrls": [
+        "https://lifeextension.com/"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "focus-visible",
+      "title": "Visible Focus Indicator",
+      "why": "Focus visibility quality often requires visual/manual verification.",
+      "howToTest": "Tab through interactive components and verify focus ring contrast, persistence, and clarity on all themes/components.",
+      "sampleUrls": [
+        "https://lifeextension.com/"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "forms-errors",
+      "title": "Forms, Validation, and Error Recovery",
+      "why": "Error messaging quality and recovery paths are not fully machine-detectable.",
+      "howToTest": "Submit forms with invalid input and verify clear error text, field association, focus movement, and correction flow.",
+      "sampleUrls": [
+        "https://lifeextension.com/"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "dynamic-content",
+      "title": "Dynamic UI States (menus/modals/accordions)",
+      "why": "Interaction states may still have accessibility issues beyond initial page load.",
+      "howToTest": "Open/close menus, modals, tabs, and accordions. Verify focus trap/return, escape behavior, and state announcements.",
+      "sampleUrls": [
+        "https://lifeextension.com/"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "meaning-quality",
+      "title": "Content Meaning Quality",
+      "why": "Alt text accuracy, instruction clarity, and wording quality require human judgment.",
+      "howToTest": "Review images, link text, headings, and instructions for clarity, context, and avoidance of ambiguous wording.",
+      "sampleUrls": [
+        "https://lifeextension.com/"
+      ],
+      "status": "pending"
+    }
+  ]
+}
