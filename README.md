@@ -196,3 +196,7 @@ Serve the report folder locally:
 ```bash
 npm run serve:reports -- --host 0.0.0.0 --port 4173 --dir ./reports
 ```
+
+## About the author
+
+ADAScan Studio is an independent project by Sean Saliva. For business workflow automation and custom software services, see [LogicAmp](https://logicamp.co/).
